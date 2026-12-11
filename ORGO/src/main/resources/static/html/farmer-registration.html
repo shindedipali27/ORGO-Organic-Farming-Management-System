@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#24262b">
+
+    <title>Farmer Registration | ORGO</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="/css/farmer-registration.css">
+
+</head>
+
+<body class="farmer-registration-page">
+
+    <header class="orgo-header">
+
+        <nav class="navbar navbar-expand-xl orgo-navbar" aria-label="Main navigation">
+
+            <div class="container-fluid orgo-nav-container">
+
+                <a class="navbar-brand orgo-brand" href="/html/index.html" aria-label="ORGO Home">
+
+                    <img src="/Images/logo.png" alt="" class="orgo-brand-logo" onerror="this.style.display='none'">
+
+                    <span>ORGO</span>
+
+                </a>
+
+                <button class="navbar-toggler orgo-toggler" type="button" data-bs-toggle="collapse"
+
+                        data-bs-target="#orgoFarmerNav" aria-controls="orgoFarmerNav"
+
+                        aria-expanded="false" aria-label="Toggle navigation">
+
+                    <span class="navbar-toggler-icon"></span>
+
+                </button>
+
+                <div class="collapse navbar-collapse" id="orgoFarmerNav">
+
+                    <ul class="navbar-nav orgo-main-links me-auto">
+
+                        <li class="nav-item"><a class="nav-link" href="/html/index.html">Home</a></li>
+
+                        <li class="nav-item"><a class="nav-link" href="/html/aboutus.html">About Us</a></li>
+
+                        <li class="nav-item dropdown orgo-shop-dropdown">
+
+                            <a class="nav-link dropdown-toggle" href="#" id="farmerShopDropdown" role="button"
+
+                               data-bs-toggle="dropdown" aria-expanded="false">Shop</a>
+
+                            <ul class="dropdown-menu orgo-shop-menu" aria-labelledby="farmerShopDropdown">
+
+                                <li><a class="dropdown-item" href="/html/fruits.html">Fruits</a></li>
+
+                                <li><a class="dropdown-item" href="/html/vegitables.html">Vegetables</a></li>
+
+                                <li><a class="dropdown-item" href="/html/seeds.html">Seeds</a></li>
+
+                                <li><a class="dropdown-item" href="/html/aggricultural.html">Agricultural Products</a></li>
+
+                            </ul>
+
+                        </li>
+
+                        <li class="nav-item"><a class="nav-link" href="/html/farming-guide.html">Farming Guide</a></li>
+
+                        <li class="nav-item"><a class="nav-link" href="/html/contact.html">Contact Us</a></li>
+
+                    </ul>
+
+                    <div class="orgo-nav-actions">
+
+                        <a class="nav-action" href="/html/cart.html">
+
+                            <i class="fa-solid fa-basket-shopping"></i><span>Cart</span><b class="nav-count" id="headerCartCount">0</b>
+
+                        </a>
+
+                        <a class="nav-action" href="/html/wishlist.html">
+
+                            <i class="fa-solid fa-heart"></i><span>Wishlist</span><b class="nav-count" id="headerWishlistCount">0</b>
+
+                        </a>
+
+                        <div class="dropdown">
+
+                            <button class="nav-action profile-action" type="button"
+
+                                    data-bs-toggle="dropdown" aria-expanded="false">
+
+                                <span>Profile</span><i class="fa-solid fa-user"></i>
+
+                            </button>
+
+                            <ul class="dropdown-menu dropdown-menu-end orgo-profile-menu">
+
+                                <li><a class="dropdown-item" href="/html/farmer-login.html"><i class="fa-solid fa-right-to-bracket"></i> Login</a></li>
+
+                                <li><a class="dropdown-item" href="/html/customer-registration.html"><i class="fa-solid fa-user-plus"></i> Customer Registration</a></li>
+
+                                <li><a class="dropdown-item active" href="/html/Registrationform.html"><i class="fa-solid fa-tractor"></i> Farmer Registration</a></li>
+
+                            </ul>
+
+                        </div>
+
+</div>
+
+                </div>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+    <main class="registration-main">
+
+        <section class="registration-layout" aria-labelledby="registrationTitle">
+
+            <aside class="registration-intro">
+
+                <p class="intro-kicker"><i class="fa-solid fa-seedling"></i> WELCOME TO ORGO</p>
+
+                <h1>Grow With ORGO.<br>Reach More.<br><span>Earn Better.</span></h1>
+
+                <p class="intro-description">
+
+                    Create your farmer account to showcase your farm produce, connect with customers,
+
+                    and grow your business through ORGO.
+
+                </p>
+
+                <div class="intro-benefits">
+
+                    <div class="benefit-item">
+
+                        <span class="benefit-icon"><i class="fa-solid fa-tractor"></i></span>
+
+                        <div><h2>Showcase Your Farm</h2><p>Introduce your farm and the crops you grow.</p></div>
+
+                    </div>
+
+                    <div class="benefit-item">
+
+                        <span class="benefit-icon"><i class="fa-solid fa-store"></i></span>
+
+                        <div><h2>Reach More Customers</h2><p>Make your farm-fresh produce easier to discover.</p></div>
+
+                    </div>
+
+                    <div class="benefit-item">
+
+                        <span class="benefit-icon"><i class="fa-solid fa-seedling"></i></span>
+
+                        <div><h2>Support Sustainable Farming</h2><p>Share your farming practices with the ORGO community.</p></div>
+
+                    </div>
+
+                    <div class="benefit-item">
+
+                        <span class="benefit-icon"><i class="fa-solid fa-chart-line"></i></span>
+
+                        <div><h2>Grow Your Business</h2><p>Keep your farm details organised in one place.</p></div>
+
+                    </div>
+
+                </div>
+
+            </aside>
+
+            <section class="registration-card">
+
+                <div class="registration-heading">
+
+                    <span class="heading-icon"><i class="fa-solid fa-tractor"></i></span>
+
+                    <div>
+
+                        <p class="heading-eyebrow">JOIN THE ORGO FARMER COMMUNITY</p>
+
+                        <h2 id="registrationTitle">Farmer <span>Registration</span></h2>
+
+                        <p>Enter your personal and farm details to create your ORGO account.</p>
+
+                    </div>
+
+                </div>
+
+                <div id="registrationMessage" class="registration-message" role="status" aria-live="polite" hidden></div>
+
+                <form id="farmerRegistrationForm" novalidate>
+
+                    <div class="form-grid">
+
+                        <div class="form-field">
+
+                            <label for="fullName">Full Name <span>*</span></label>
+
+                            <div class="input-wrap"><i class="fa-regular fa-user"></i>
+
+                                <input type="text" id="fullName" name="fullName" placeholder="Enter your full name"
+
+                                       autocomplete="name" minlength="2" maxlength="100" required>
+
+                            </div><small class="field-error" id="fullNameError"></small>
+
+                        </div>
+
+                        <div class="form-field">
+
+                            <label for="email">Email Address <span>*</span></label>
+
+                            <div class="input-wrap"><i class="fa-regular fa-envelope"></i>
+
+                                <input type="email" id="email" name="email" placeholder="Enter your email address"
+
+                                       autocomplete="email" maxlength="150" required>
+
+                            </div><small class="field-error" id="emailError"></small>
+
+                        </div>
+
+                        <div class="form-field">
+
+                            <label for="phone">Mobile Number <span>*</span></label>
+
+                            <div class="input-wrap phone-wrap"><span class="country-code">+91</span>
+
+                                <input type="tel" id="phone" name="phone" placeholder="10-digit mobile number"
+
+                                       autocomplete="tel-national" inputmode="numeric" pattern="[6-9][0-9]{9}"
+
+                                       minlength="10" maxlength="10" required>
+
+                            </div><small class="field-error" id="phoneError"></small>
+
+                        </div>
+
+                        <div class="form-field">
+
+                            <label for="address">Residential Address <span>*</span></label>
+
+                            <div class="input-wrap textarea-wrap"><i class="fa-solid fa-location-dot"></i>
+
+                                <textarea id="address" name="address" placeholder="House/Area, Village, Taluka, District, PIN Code"
+
+                                          autocomplete="street-address" minlength="5" maxlength="300" rows="2" required></textarea>
+
+                            </div><small class="field-error" id="addressError"></small>
+
+                        </div>
+
+                        <div class="form-field">
+
+                            <label for="farmName">Farm Name <span>*</span></label>
+
+                            <div class="input-wrap"><i class="fa-solid fa-tractor"></i>
+
+                                <input type="text" id="farmName" name="farmName" placeholder="Enter your farm name"
+
+                                       minlength="2" maxlength="120" required>
+
+                            </div><small class="field-error" id="farmNameError"></small>
+
+                        </div>
+
+                        <div class="form-field">
+
+                            <label for="farmLocation">Farm Location <span>*</span></label>
+
+                            <div class="input-wrap"><i class="fa-solid fa-map-location-dot"></i>
+
+                                <input type="text" id="farmLocation" name="farmLocation" placeholder="Village, Taluka, District"
+
+                                       maxlength="250" required>
+
+                            </div><small class="field-error" id="farmLocationError"></small>
+
+                        </div>
+
+                        <div class="form-field">
+
+                            <label for="landArea">Land Area <span>*</span></label>
+
+                            <div class="input-wrap"><i class="fa-solid fa-ruler-combined"></i>
+
+                                <input type="number" id="landArea" name="landArea" placeholder="Enter land area"
+
+                                       min="0.01" max="1000000" step="any" required>
+
+                            </div><small class="field-error" id="landAreaError"></small>
+
+                        </div>
+
+                        <div class="form-field">
+
+                            <label for="landUnit">Land Unit <span>*</span></label>
+
+                            <div class="input-wrap select-wrap"><i class="fa-solid fa-layer-group"></i>
+
+                                <select id="landUnit" name="landUnit" required>
+
+                                    <option value="">Select unit</option>
+
+                                    <option value="acre">Acre</option>
+
+                                    <option value="hectare">Hectare</option>
+
+                                    <option value="guntha">Guntha</option>
+
+                                    <option value="bigha">Bigha</option>
+
+                                </select>
+
+                            </div><small class="field-error" id="landUnitError"></small>
+
+                        </div>
+
+                        <div class="form-field">
+
+                            <label for="farmingType">Farming Method <span>*</span></label>
+
+                            <div class="input-wrap select-wrap"><i class="fa-solid fa-leaf"></i>
+
+                                <select id="farmingType" name="farmingType" required>
+
+                                    <option value="">Select farming method</option>
+
+                                    <option value="organic">Organic</option>
+
+                                    <option value="natural">Natural</option>
+
+                                    <option value="conventional">Conventional</option>
+
+                                    <option value="mixed">Mixed</option>
+
+                                </select>
+
+                            </div><small class="field-error" id="farmingTypeError"></small>
+
+                        </div>
+
+                        <div class="form-field">
+
+                            <label for="mainCrops">Main Crops <span>*</span></label>
+
+                            <div class="input-wrap"><i class="fa-solid fa-wheat-awn"></i>
+
+                                <input type="text" id="mainCrops" name="mainCrops" placeholder="e.g. Tomato, Onion, Grapes"
+
+                                       maxlength="300" required>
+
+                            </div><small class="field-error" id="mainCropsError"></small>
+
+                        </div>
+
+                        <div class="form-field">
+
+                            <label for="password">Password <span>*</span></label>
+
+                            <div class="input-wrap"><i class="fa-solid fa-lock"></i>
+
+                                <input type="password" id="password" name="password" placeholder="At least 8 characters"
+
+                                       autocomplete="new-password" minlength="8" maxlength="72" required>
+
+                                <button type="button" class="password-toggle" data-password-target="password" aria-label="Show password" aria-pressed="false">
+
+                                    <i class="fa-regular fa-eye"></i>
+
+                                </button>
+
+                            </div><small class="field-error" id="passwordError"></small>
+
+                        </div>
+
+                        <div class="form-field">
+
+                            <label for="confirmPassword">Confirm Password <span>*</span></label>
+
+                            <div class="input-wrap"><i class="fa-solid fa-shield-halved"></i>
+
+                                <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Re-enter your password"
+
+                                       autocomplete="new-password" minlength="8" maxlength="72" required>
+
+                                <button type="button" class="password-toggle" data-password-target="confirmPassword" aria-label="Show confirm password" aria-pressed="false">
+
+                                    <i class="fa-regular fa-eye"></i>
+
+                                </button>
+
+                            </div><small class="field-error" id="confirmPasswordError"></small>
+
+                        </div>
+
+
+                        <div class="form-field gender-field">
+                            <label for="gender">Gender <span>*</span></label>
+                            <div class="input-wrap select-wrap">
+                                <i class="fa-solid fa-venus-mars"></i>
+                                <select id="gender" name="gender" required>
+                                    <option value="">Select gender</option>
+                                    <option value="MALE">Male</option>
+                                    <option value="FEMALE">Female</option>
+                                    <option value="OTHER">Other</option>
+                                    <option value="PREFER_NOT_TO_SAY">Prefer not to say</option>
+                                </select>
+                            </div>
+                            <small class="field-error" id="genderError"></small>
+                        </div>
+                    </div>
+
+                    <div class="secure-note">
+
+                        <i class="fa-solid fa-shield-halved"></i>
+
+                        <div><strong>Farmer Account Security</strong><p>Your details are intended for your ORGO account and farm profile.</p></div>
+
+                    </div>
+
+                    <div class="terms-row">
+
+                        <input type="checkbox" id="acceptTerms" name="acceptTerms" required>
+
+                        <label for="acceptTerms">I agree to the <a href="/html/terms.html">Terms &amp; Conditions</a> and
+
+                            <a href="/html/privacy-policy.html">Privacy Policy</a>.</label>
+
+                    </div>
+
+                    <small class="field-error terms-error" id="termsError"></small>
+
+                    <button type="submit" id="registerButton" class="register-button">
+
+                        <span class="register-button-text">Create Farmer Account</span><i class="fa-solid fa-arrow-right"></i>
+
+                    </button>
+
+                    <div class="login-row"><span>Already registered?</span>
+
+                        <a class="login-link" href="/html/farmer-login.html"><i class="fa-solid fa-right-to-bracket"></i> Login Here</a>
+
+                    </div>
+
+                    <p class="farmer-row"><i class="fa-solid fa-basket-shopping"></i> Shopping as a customer?
+
+                        <a href="/html/customer-registration.html">Create Customer Account</a>
+
+                    </p>
+
+                </form>
+
+            </section>
+
+        </section>
+
+    </main>
+
+    <section class="slogo" aria-label="ORGO closing message">
+
+        <div class="slogan">
+
+            <div class="content"><div class="heading2">
+
+                <h1>GROWING A HEALTHIER FUTURE TOGETHER</h1>
+
+                <p>Join ORGO to showcase your farm produce, connect with customers, and support a healthier, more sustainable food system.</p>
+
+                <a href="/html/Products.html" class="btn btn-outline-white search_btn">Explore ORGO Marketplace</a>
+
+            </div></div>
+
+        </div>
+
+    </section>
+
+    <footer class="orgo-footer">
+
+        <div class="ft"><div class="fter">
+
+            <div class="s9">
+
+                <div class="logofooter"><img src="/Images/logo.png" alt="ORGO Logo" class="footer-logo-img"><span>ORGO</span></div>
+
+                <p>Organic Farming Management Software connecting farmers, customers and administrators through one integrated platform.</p>
+
+                <div class="footer-tagline">Rooted in Nature, Nourishing Lives.</div>
+
+                <div class="social-icons">
+
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+
+                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+
+                </div>
+
+            </div>
+
+            <div class="best-category"><h2>Best Category</h2><ul>
+
+                <li>Fresh Fruits</li><li>Vegetables</li><li>Seeds</li><li>Agricultural Products</li>
+
+            </ul></div>
+
+            <div class="imp-links"><h2>Important Links</h2><ul>
+
+                <li><a href="/html/index.html#intro">Home</a></li><li><a href="/html/aboutus.html">About Us</a></li>
+
+                <li><a href="/html/Products.html">Our Products</a></li><li><a href="/html/farming-guide.html">Farming Guide</a></li>
+
+                <li><a href="/html/contact.html">Contact Us</a></li>
+
+            </ul></div>
+
+            <div class="contact-us"><h2>Contact Us</h2><ul>
+
+                <li><span>Platform:</span> ORGO Organic Farming</li><li><span>Email:</span> orgo@gmail.com</li>
+
+                <li><span>Location:</span> Pune, Maharashtra</li><li><span>Support:</span> Farmer &amp; Customer Help</li>
+
+            </ul></div>
+
+        </div>
+
+        <div class="copy"><hr><p>© <span id="footerYear">2026</span> <span>ORGO</span> — Organic Farming Management Software. All rights reserved.</p></div>
+
+        </div>
+
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="/js/farmer-registration.js"></script>
+
+</body>
+
+</html>

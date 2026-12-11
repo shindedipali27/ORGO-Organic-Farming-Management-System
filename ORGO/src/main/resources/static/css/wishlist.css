@@ -1,0 +1,42 @@
+body{background:#f7f8f4;color:#252a2e;padding-top:76px}
+
+
+
+
+
+
+.wishlist-wrap{max-width:1200px;margin:38px auto;padding:0 18px}
+.wishlist-head{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:24px}
+.wishlist-head h1{font-weight:800;color:#252a2e}
+.wishlist-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(235px,1fr));gap:20px}
+.wish-card{background:#fff;border:1px solid #dfe7d8;border-radius:14px;overflow:hidden;box-shadow:0 5px 18px #0000000a}
+.wish-image{height:180px;background:#f3f5ef;display:flex;align-items:center;justify-content:center;padding:12px}
+.wish-image img{max-width:100%;max-height:100%;object-fit:contain}
+.wish-body{padding:16px}.wish-body h3{font-size:18px;font-weight:700}
+.wish-price{color:#276b21;font-size:20px;font-weight:800}
+.wish-actions{display:flex;gap:8px;margin-top:14px}.wish-actions button{flex:1}
+.empty{padding:55px 20px;text-align:center;background:#fff;border:1px dashed #ccd7c4;border-radius:14px}
+.empty i{font-size:42px;color:#9bc52e;margin-bottom:12px}.wish-status{margin:14px 0;color:#66715e}
+.orgo-toast{position:fixed;right:22px;bottom:22px;background:#242629;color:#fff;padding:12px 18px;border-radius:9px;z-index:9999;box-shadow:0 4px 18px #0003}
+@media(max-width:650px){.wishlist-head{align-items:flex-start;flex-direction:column}}
+
+/* Wishlist page uses the shared Home navbar, without the Search control. */
+body { padding-top: 76px !important; }
+.wishlist-wrap { margin-top: 38px; }
+#mainHeader .profile,
+#mainHeader ul#orgo-profile-menu {
+  background: #24272c !important;
+  color: #f3f5ef !important;
+  border: 1px solid #424a3b !important;
+}
+#mainHeader .profile .dropdown-item,
+#mainHeader ul#orgo-profile-menu .dropdown-item {
+  color: #f3f5ef !important;
+  background: transparent !important;
+  font-size: 16px;
+}
+#mainHeader .profile .dropdown-item:hover,
+#mainHeader ul#orgo-profile-menu .dropdown-item:hover {
+  color: #d9f29a !important;
+  background: #353c2c !important;
+}

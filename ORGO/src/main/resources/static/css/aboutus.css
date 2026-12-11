@@ -1,0 +1,9987 @@
+/* =========================================================
+
+
+
+   ORGO ABOUT US PAGE
+
+
+
+   File: aboutus.css
+
+
+
+   Theme: Organic Green + Charcoal + Natural White
+
+
+
+========================================================= */
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================================
+
+
+
+   01\. ROOT VARIABLES & RESET
+
+
+
+========================================================= */
+
+
+
+
+
+
+
+:root {
+
+
+
+    --orgo-green: #84b82e;
+
+
+
+    --orgo-green-dark: #527c20;
+
+
+
+    --orgo-green-light: #eaf2df;
+
+
+
+    --orgo-green-pale: #f5f8ef;
+
+
+
+
+
+
+
+    --orgo-dark: #24262b;
+
+
+
+    --orgo-deep-green: #203b29;
+
+
+
+    --orgo-heading: #263b2c;
+
+
+
+    --orgo-text: #505c51;
+
+
+
+    --orgo-muted: #7b857b;
+
+
+
+    --orgo-white: #ffffff;
+
+
+
+    --orgo-border: #e1e7dc;
+
+
+
+
+
+
+
+    --orgo-font: "DM Sans", sans-serif;
+
+
+
+    --orgo-display-font: "Playfair Display", serif;
+
+
+
+
+
+
+
+    --orgo-transition: 0.3s ease;
+
+
+
+    --orgo-shadow: 0 12px 35px rgba(31, 53, 34, 0.09);
+
+
+
+}
+
+
+
+
+
+
+
+* {
+
+
+
+    margin: 0;
+
+
+
+    padding: 0;
+
+
+
+    box-sizing: border-box;
+
+
+
+}
+
+
+
+
+
+
+
+html {
+
+
+
+    scroll-behavior: smooth;
+
+
+
+    scroll-padding-top: 85px;
+
+
+
+}
+
+
+
+
+
+
+
+body {
+
+
+
+    width: 100%;
+
+
+
+    min-height: 100vh;
+
+
+
+    overflow-x: hidden;
+
+
+
+    color: var(--orgo-text);
+
+
+
+    background: var(--orgo-white);
+
+
+
+    font-family: var(--orgo-font);
+
+
+
+    font-size: 14px;
+
+
+
+    line-height: 1.7;
+
+
+
+}
+
+
+
+
+
+
+
+body,
+
+
+
+button,
+
+
+
+input,
+
+
+
+textarea,
+
+
+
+select {
+
+
+
+    font-family: var(--orgo-font);
+
+
+
+}
+
+
+
+
+
+
+
+button,
+
+
+
+a {
+
+
+
+    -webkit-tap-highlight-color: transparent;
+
+
+
+}
+
+
+
+
+
+
+
+button {
+
+
+
+    font-size: inherit;
+
+
+
+}
+
+
+
+
+
+
+
+a {
+
+
+
+    color: inherit;
+
+
+
+}
+
+
+
+
+
+
+
+img {
+
+
+
+    display: block;
+
+
+
+    max-width: 100%;
+
+
+
+}
+
+
+
+
+
+
+
+ul {
+
+
+
+    list-style: none;
+
+
+
+}
+
+
+
+
+
+
+
+button:focus-visible,
+
+
+
+a:focus-visible {
+
+
+
+    outline: 3px solid #a3e635;
+
+
+
+    outline-offset: 4px;
+
+
+
+}
+
+
+
+
+
+
+
+.container {
+
+
+
+    width: min(1180px, 90%);
+
+
+
+    margin: 0 auto;
+
+
+
+}
+
+
+
+
+
+
+
+section {
+
+
+
+    position: relative;
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================================
+
+
+
+   02\. NAVBAR
+
+
+
+========================================================= */
+
+
+
+
+
+
+
+.about-header {
+
+
+
+    position: sticky;
+
+
+
+    top: 0;
+
+
+
+    z-index: 1000;
+
+
+
+    width: 100%;
+
+
+
+    background: var(--orgo-dark);
+
+
+
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.12);
+
+
+
+}
+
+
+
+
+
+
+
+.about-navbar {
+
+
+
+    width: min(1400px, 94%);
+
+
+
+    min-height: 76px;
+
+
+
+    margin: 0 auto;
+
+
+
+    display: flex;
+
+
+
+    align-items: center;
+
+
+
+    justify-content: space-between;
+
+
+
+    gap: 28px;
+
+
+
+}
+
+
+
+
+
+
+
+/* Brand */
+
+
+
+
+
+
+
+.about-brand {
+
+
+
+    display: inline-flex;
+
+
+
+    align-items: center;
+
+
+
+    gap: 8px;
+
+
+
+    flex-shrink: 0;
+
+
+
+    color: #f1f5f9;
+
+
+
+    text-decoration: none;
+
+
+
+}
+
+
+
+
+
+
+
+.about-brand img {
+
+
+
+    width: 42px;
+
+
+
+    height: 42px;
+
+
+
+    object-fit: contain;
+
+
+
+}
+
+
+
+
+
+
+
+.about-brand span {
+
+
+
+    color: #eaf0f5;
+
+
+
+    font-size: 27px;
+
+
+
+    font-weight: 800;
+
+
+
+    letter-spacing: 0.5px;
+
+
+
+}
+
+
+
+
+
+
+
+/* Navigation links */
+
+
+
+
+
+
+
+.about-nav-links {
+
+
+
+    display: flex;
+
+
+
+    align-items: center;
+
+
+
+    justify-content: center;
+
+
+
+    gap: 27px;
+
+
+
+}
+
+
+
+
+
+
+
+.about-nav-links a {
+
+
+
+    position: relative;
+
+
+
+    padding: 10px 0;
+
+
+
+    color: #e2e8f0;
+
+
+
+    font-size: 13px;
+
+
+
+    font-weight: 500;
+
+
+
+    text-decoration: none;
+
+
+
+    transition: color var(--orgo-transition);
+
+
+
+}
+
+
+
+
+
+
+
+.about-nav-links a::after {
+
+
+
+    content: "";
+
+
+
+    position: absolute;
+
+
+
+    left: 0;
+
+
+
+    bottom: 3px;
+
+
+
+    width: 0;
+
+
+
+    height: 2px;
+
+
+
+    background: var(--orgo-green);
+
+
+
+    transition: width var(--orgo-transition);
+
+
+
+}
+
+
+
+
+
+
+
+.about-nav-links a:hover,
+
+
+
+.about-nav-links a.active {
+
+
+
+    color: #a3d94c;
+
+
+
+}
+
+
+
+
+
+
+
+.about-nav-links a:hover::after,
+
+
+
+.about-nav-links a.active::after {
+
+
+
+    width: 100%;
+
+
+
+}
+
+
+
+
+
+
+
+/* Login button */
+
+
+
+
+
+
+
+.about-login {
+
+
+
+    display: inline-flex;
+
+
+
+    align-items: center;
+
+
+
+    justify-content: center;
+
+
+
+    gap: 8px;
+
+
+
+    padding: 10px 16px;
+
+
+
+    color: #f1f5f9;
+
+
+
+    background: transparent;
+
+
+
+    border: 1px solid var(--orgo-green-dark);
+
+
+
+    border-radius: 6px;
+
+
+
+    font-size: 12px;
+
+
+
+    font-weight: 600;
+
+
+
+    text-decoration: none;
+
+
+
+    white-space: nowrap;
+
+
+
+    transition:
+
+
+
+        background var(--orgo-transition),
+
+
+
+        color var(--orgo-transition),
+
+
+
+        border-color var(--orgo-transition);
+
+
+
+}
+
+
+
+
+
+
+
+.about-login:hover {
+
+
+
+    color: var(--orgo-dark);
+
+
+
+    background: var(--orgo-green);
+
+
+
+    border-color: var(--orgo-green);
+
+
+
+}
+
+
+
+
+
+
+
+/* Mobile menu button */
+
+
+
+
+
+
+
+.about-menu-toggle {
+
+
+
+    display: none;
+
+
+
+    width: 41px;
+
+
+
+    height: 41px;
+
+
+
+    align-items: center;
+
+
+
+    justify-content: center;
+
+
+
+    color: #ffffff;
+
+
+
+    background: transparent;
+
+
+
+    border: 1px solid rgba(255, 255, 255, 0.22);
+
+
+
+    border-radius: 6px;
+
+
+
+    cursor: pointer;
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================================
+
+
+
+   03\. LEGACY HERO STYLES
+
+
+
+   Kept for compatibility with the original stylesheet.
+
+
+
+========================================================= */
+
+
+
+
+
+
+
+.about-hero {
+
+
+
+    position: relative;
+
+
+
+    min-height: 590px;
+
+
+
+    display: flex;
+
+
+
+    align-items: center;
+
+
+
+    overflow: hidden;
+
+
+
+    isolation: isolate;
+
+
+
+    background: #263b2c;
+
+
+
+}
+
+
+
+
+
+
+
+.hero-image {
+
+
+
+    position: absolute;
+
+
+
+    inset: 0;
+
+
+
+    z-index: -2;
+
+
+
+    background-image: url("/Images/about4.jpg");
+
+
+
+    background-position: center;
+
+
+
+    background-repeat: no-repeat;
+
+
+
+    background-size: cover;
+
+
+
+    transform: scale(1.01);
+
+
+
+    filter: brightness(1.3);
+
+
+
+}
+
+
+
+
+
+
+
+.hero-shade {
+
+
+
+    position: absolute;
+
+
+
+    inset: 0;
+
+
+
+    z-index: -1;
+
+
+
+    background: rgba(0, 0, 0, 0.03);
+
+
+
+    pointer-events: none;
+
+
+
+}
+
+
+
+
+
+
+
+.hero-inner {
+
+
+
+    position: relative;
+
+
+
+    width: min(1180px, 90%);
+
+
+
+    margin: 0 auto;
+
+
+
+    padding: 85px 0 105px;
+
+
+
+}
+
+
+
+
+
+
+
+.hero-copy {
+
+
+
+    max-width: 760px;
+
+
+
+    animation: orgoHeroEnter 0.8s ease both;
+
+
+
+}
+
+
+
+
+
+
+
+.hero-eyebrow {
+
+
+
+    display: inline-flex;
+
+
+
+    align-items: center;
+
+
+
+    gap: 11px;
+
+
+
+    margin-bottom: 25px;
+
+
+
+    color: #d9f2b5;
+
+
+
+    font-size: 11px;
+
+
+
+    font-weight: 700;
+
+
+
+    letter-spacing: 2.5px;
+
+
+
+}
+
+
+
+
+
+
+
+.eyebrow-line {
+
+
+
+    display: inline-block;
+
+
+
+    width: 35px;
+
+
+
+    height: 2px;
+
+
+
+    background: var(--orgo-green);
+
+
+
+}
+
+
+
+
+
+
+
+.hero-copy h1 {
+
+
+
+    max-width: 760px;
+
+
+
+    margin-bottom: 24px;
+
+
+
+    color: #ffffff;
+
+
+
+    font-family: var(--orgo-display-font);
+
+
+
+    font-size: clamp(43px, 5.8vw, 72px);
+
+
+
+    font-weight: 600;
+
+
+
+    letter-spacing: -1.3px;
+
+
+
+    line-height: 1.13;
+
+
+
+}
+
+
+
+
+
+
+
+.hero-copy h1 span,
+
+
+
+.hero-copy h1 em {
+
+
+
+    display: block;
+
+
+
+}
+
+
+
+
+
+
+
+.hero-copy h1 span {
+
+
+
+    color: #ffffff;
+
+
+
+}
+
+
+
+
+
+
+
+.hero-copy h1 em {
+
+
+
+    color: #b5db75;
+
+
+
+    font-weight: 500;
+
+
+
+}
+
+
+
+
+
+
+
+.hero-copy > p {
+
+
+
+    max-width: 570px;
+
+
+
+    margin-bottom: 32px;
+
+
+
+    color: #e3eadf;
+
+
+
+    font-size: 15px;
+
+
+
+    line-height: 1.95;
+
+
+
+}
+
+
+
+
+
+
+
+.hero-link {
+
+
+
+    display: inline-flex;
+
+
+
+    align-items: center;
+
+
+
+    gap: 13px;
+
+
+
+    padding-bottom: 8px;
+
+
+
+    color: #ffffff;
+
+
+
+    border-bottom: 1px solid rgba(190, 230, 143, 0.8);
+
+
+
+    font-size: 13px;
+
+
+
+    font-weight: 700;
+
+
+
+    text-decoration: none;
+
+
+
+    transition:
+
+
+
+        gap var(--orgo-transition),
+
+
+
+        color var(--orgo-transition);
+
+
+
+}
+
+
+
+
+
+
+
+.hero-link i {
+
+
+
+    color: #b5db75;
+
+
+
+    font-size: 13px;
+
+
+
+}
+
+
+
+
+
+
+
+.hero-link:hover {
+
+
+
+    gap: 20px;
+
+
+
+    color: #c9f49a;
+
+
+
+}
+
+
+
+
+
+
+
+.hero-note {
+
+
+
+    position: absolute;
+
+
+
+    right: 0;
+
+
+
+    bottom: 108px;
+
+
+
+    display: flex;
+
+
+
+    align-items: center;
+
+
+
+    gap: 13px;
+
+
+
+    padding: 16px 19px;
+
+
+
+    color: #ffffff;
+
+
+
+    background: rgba(22, 42, 26, 0.58);
+
+
+
+    border: 1px solid rgba(255, 255, 255, 0.22);
+
+
+
+    border-radius: 7px;
+
+
+
+    backdrop-filter: blur(8px);
+
+
+
+}
+
+
+
+
+
+
+
+.hero-note > i {
+
+
+
+    color: #b5db75;
+
+
+
+    font-size: 24px;
+
+
+
+}
+
+
+
+
+
+
+
+.hero-note span {
+
+
+
+    font-family: var(--orgo-display-font);
+
+
+
+    font-size: 15px;
+
+
+
+    line-height: 1.5;
+
+
+
+}
+
+
+
+
+
+
+
+.hero-bottom-label {
+
+
+
+    position: absolute;
+
+
+
+    right: 5%;
+
+
+
+    bottom: 23px;
+
+
+
+    display: flex;
+
+
+
+    align-items: center;
+
+
+
+    gap: 12px;
+
+
+
+    color: rgba(255, 255, 255, 0.85);
+
+
+
+    font-size: 10px;
+
+
+
+    font-weight: 700;
+
+
+
+    letter-spacing: 2px;
+
+
+
+}
+
+
+
+
+
+
+
+.label-dot {
+
+
+
+    width: 5px;
+
+
+
+    height: 5px;
+
+
+
+    background: var(--orgo-green);
+
+
+
+    border-radius: 50%;
+
+
+
+}
+
+
+
+/* =========================================================
+
+
+
+   04\. OUR STORY
+
+
+
+========================================================= */
+
+
+
+
+
+
+
+.story-section {
+
+
+
+    padding: 105px 0;
+
+
+
+    background: #ffffff;
+
+
+
+}
+
+
+
+
+
+
+
+.story-container {
+
+
+
+    width: min(1160px, 88%);
+
+
+
+    margin: 0 auto;
+
+
+
+    display: grid;
+
+
+
+    grid-template-columns: 0.95fr 1.05fr;
+
+
+
+    align-items: center;
+
+
+
+    gap: 90px;
+
+
+
+}
+
+
+
+
+
+
+
+/* Story visual */
+
+
+
+
+
+
+
+.story-visual {
+
+
+
+    position: relative;
+
+
+
+    min-width: 0;
+
+
+
+    padding: 0 20px 22px 0;
+
+
+
+}
+
+
+
+
+
+
+
+.story-main-image {
+
+
+
+    width: 100%;
+
+
+
+    height: 465px;
+
+
+
+    object-fit: cover;
+
+
+
+    object-position: center;
+
+
+
+    border-radius: 4px 90px 4px 4px;
+
+
+
+    box-shadow: var(--orgo-shadow);
+
+
+
+}
+
+
+
+
+
+
+
+/* Caption overlapping image */
+
+
+
+
+
+
+
+.story-image-caption {
+
+
+
+    position: absolute;
+
+
+
+    right: -15px;
+
+
+
+    bottom: 48px;
+
+
+
+    display: flex;
+
+
+
+    align-items: center;
+
+
+
+    gap: 13px;
+
+
+
+    max-width: 290px;
+
+
+
+    padding: 17px 20px;
+
+
+
+    color: #ffffff;
+
+
+
+    background: var(--orgo-deep-green);
+
+
+
+    border-left: 4px solid var(--orgo-green);
+
+
+
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+
+
+
+}
+
+
+
+
+
+
+
+.caption-icon {
+
+
+
+    display: flex;
+
+
+
+    align-items: center;
+
+
+
+    justify-content: center;
+
+
+
+    flex-shrink: 0;
+
+
+
+    width: 39px;
+
+
+
+    height: 39px;
+
+
+
+    color: #253b20;
+
+
+
+    background: #c1e28c;
+
+
+
+    border-radius: 50%;
+
+
+
+    font-size: 17px;
+
+
+
+}
+
+
+
+
+
+
+
+.story-image-caption strong,
+
+
+
+.story-image-caption span:not(.caption-icon) {
+
+
+
+    display: block;
+
+
+
+}
+
+
+
+
+
+
+
+.story-image-caption strong {
+
+
+
+    margin-bottom: 3px;
+
+
+
+    font-size: 12px;
+
+
+
+    font-weight: 700;
+
+
+
+}
+
+
+
+
+
+
+
+.story-image-caption div > span {
+
+
+
+    color: #c9d9c7;
+
+
+
+    font-size: 10px;
+
+
+
+}
+
+
+
+
+
+
+
+/* Decorative image word */
+
+
+
+
+
+
+
+.story-side-word {
+
+
+
+    position: absolute;
+
+
+
+    left: -29px;
+
+
+
+    top: 40px;
+
+
+
+    color: #8fb55b;
+
+
+
+    font-size: 11px;
+
+
+
+    font-weight: 800;
+
+
+
+    letter-spacing: 4px;
+
+
+
+    writing-mode: vertical-rl;
+
+
+
+    transform: rotate(180deg);
+
+
+
+}
+
+
+
+
+
+
+
+/* Story content */
+
+
+
+
+
+
+
+.story-content {
+
+
+
+    min-width: 0;
+
+
+
+}
+
+
+
+
+
+
+
+.section-kicker {
+
+
+
+    display: inline-flex;
+
+
+
+    align-items: center;
+
+
+
+    gap: 10px;
+
+
+
+    margin-bottom: 19px;
+
+
+
+    color: var(--orgo-green-dark);
+
+
+
+    font-size: 11px;
+
+
+
+    font-weight: 800;
+
+
+
+    letter-spacing: 2.2px;
+
+
+
+}
+
+
+
+
+
+
+
+.section-kicker > span {
+
+
+
+    width: 29px;
+
+
+
+    height: 2px;
+
+
+
+    background: var(--orgo-green);
+
+
+
+}
+
+
+
+
+
+
+
+/* Shared section headings */
+
+
+
+
+
+
+
+.story-content h2,
+
+
+
+.journey-heading h2,
+
+
+
+.purpose-heading h2 {
+
+
+
+    margin-bottom: 23px;
+
+
+
+    color: var(--orgo-heading);
+
+
+
+    font-family: var(--orgo-display-font);
+
+
+
+    font-size: clamp(32px, 3.4vw, 44px);
+
+
+
+    font-weight: 600;
+
+
+
+    line-height: 1.28;
+
+
+
+    letter-spacing: -0.5px;
+
+
+
+}
+
+
+
+
+
+
+
+.story-content h2 em,
+
+
+
+.journey-heading h2 em,
+
+
+
+.purpose-heading h2 em {
+
+
+
+    color: var(--orgo-green-dark);
+
+
+
+    font-weight: 500;
+
+
+
+}
+
+
+
+
+
+
+
+.story-content > p {
+
+
+
+    margin-bottom: 17px;
+
+
+
+    color: var(--orgo-text);
+
+
+
+    font-size: 13px;
+
+
+
+    line-height: 2;
+
+
+
+}
+
+
+
+
+
+
+
+.story-content .story-intro {
+
+
+
+    color: #344a35;
+
+
+
+    font-size: 15px;
+
+
+
+    font-weight: 600;
+
+
+
+    line-height: 1.9;
+
+
+
+}
+
+
+
+
+
+
+
+/* Story signature */
+
+
+
+
+
+
+
+.story-signature {
+
+
+
+    display: flex;
+
+
+
+    align-items: center;
+
+
+
+    gap: 13px;
+
+
+
+    margin-top: 27px;
+
+
+
+    padding-top: 22px;
+
+
+
+    border-top: 1px solid var(--orgo-border);
+
+
+
+}
+
+
+
+
+
+
+
+.signature-mark {
+
+
+
+    display: flex;
+
+
+
+    align-items: center;
+
+
+
+    justify-content: center;
+
+
+
+    width: 45px;
+
+
+
+    height: 45px;
+
+
+
+    flex-shrink: 0;
+
+
+
+    color: var(--orgo-green-dark);
+
+
+
+    background: var(--orgo-green-light);
+
+
+
+    border-radius: 50%;
+
+
+
+    font-size: 20px;
+
+
+
+}
+
+
+
+
+
+
+
+.story-signature strong,
+
+
+
+.story-signature span:not(.signature-mark) {
+
+
+
+    display: block;
+
+
+
+}
+
+
+
+
+
+
+
+.story-signature strong {
+
+
+
+    color: var(--orgo-heading);
+
+
+
+    font-size: 13px;
+
+
+
+}
+
+
+
+
+
+
+
+.story-signature div > span {
+
+
+
+    margin-top: 3px;
+
+
+
+    color: var(--orgo-muted);
+
+
+
+    font-size: 11px;
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================================
+
+
+
+   05\. FARM-TO-CUSTOMER JOURNEY
+
+
+
+========================================================= */
+
+
+
+
+
+
+
+.journey-section {
+
+
+
+    padding: 100px 0;
+
+
+
+    background: #f3f6ee;
+
+
+
+}
+
+
+
+
+
+
+
+.journey-container {
+
+
+
+    width: min(1200px, 90%);
+
+
+
+    margin: 0 auto;
+
+
+
+}
+
+
+
+
+
+
+
+/* Heading row */
+
+
+
+
+
+
+
+.journey-heading {
+
+
+
+    display: grid;
+
+
+
+    grid-template-columns: 1fr 0.7fr;
+
+
+
+    align-items: end;
+
+
+
+    gap: 65px;
+
+
+
+    margin-bottom: 54px;
+
+
+
+}
+
+
+
+
+
+
+
+.journey-heading-left {
+
+
+
+    max-width: 580px;
+
+
+
+}
+
+
+
+
+
+
+
+.journey-heading h2 {
+
+
+
+    margin-bottom: 0;
+
+
+
+}
+
+
+
+
+
+
+
+.journey-heading > p {
+
+
+
+    max-width: 440px;
+
+
+
+    margin-left: auto;
+
+
+
+    padding-bottom: 5px;
+
+
+
+    color: var(--orgo-muted);
+
+
+
+    font-size: 13px;
+
+
+
+    line-height: 1.95;
+
+
+
+}
+
+
+
+
+
+
+
+/* Journey layout */
+
+
+
+
+
+
+
+.journey-flow {
+
+
+
+    display: grid;
+
+
+
+    grid-template-columns:
+
+
+
+        minmax(0, 1fr) 30px
+
+
+
+        minmax(0, 1fr) 30px
+
+
+
+        minmax(0, 1fr) 30px
+
+
+
+        minmax(0, 1fr);
+
+
+
+    align-items: center;
+
+
+
+    gap: 9px;
+
+
+
+}
+
+
+
+
+
+
+
+/* Journey step */
+
+
+
+
+
+
+
+.journey-step {
+
+
+
+    position: relative;
+
+
+
+    min-width: 0;
+
+
+
+    min-height: 275px;
+
+
+
+    padding: 25px 21px;
+
+
+
+    background: #ffffff;
+
+
+
+    border-top: 3px solid #c9dbb5;
+
+
+
+    border-bottom: 1px solid #e3e9dc;
+
+
+
+    transition:
+
+
+
+        border-color var(--orgo-transition),
+
+
+
+        transform var(--orgo-transition),
+
+
+
+        box-shadow var(--orgo-transition);
+
+
+
+}
+
+
+
+
+
+
+
+.journey-step:hover {
+
+
+
+    transform: translateY(-5px);
+
+
+
+    border-top-color: var(--orgo-green);
+
+
+
+    box-shadow: 0 13px 28px rgba(30, 55, 30, 0.08);
+
+
+
+}
+
+
+
+
+
+
+
+/* Journey number and icon */
+
+
+
+
+
+
+
+.journey-step-top {
+
+
+
+    display: flex;
+
+
+
+    align-items: center;
+
+
+
+    justify-content: space-between;
+
+
+
+    margin-bottom: 31px;
+
+
+
+}
+
+
+
+
+
+
+
+.journey-number {
+
+
+
+    color: #a6b99a;
+
+
+
+    font-family: var(--orgo-display-font);
+
+
+
+    font-size: 27px;
+
+
+
+    font-weight: 600;
+
+
+
+}
+
+
+
+
+
+
+
+.journey-icon {
+
+
+
+    display: flex;
+
+
+
+    align-items: center;
+
+
+
+    justify-content: center;
+
+
+
+    width: 48px;
+
+
+
+    height: 48px;
+
+
+
+    color: var(--orgo-green-dark);
+
+
+
+    background: var(--orgo-green-light);
+
+
+
+    border-radius: 50%;
+
+
+
+    font-size: 19px;
+
+
+
+}
+
+
+
+
+
+
+
+/* Journey text */
+
+
+
+
+
+
+
+.journey-step h3 {
+
+
+
+    margin-bottom: 12px;
+
+
+
+    color: var(--orgo-heading);
+
+
+
+    font-family: var(--orgo-display-font);
+
+
+
+    font-size: 19px;
+
+
+
+    font-weight: 600;
+
+
+
+    line-height: 1.4;
+
+
+
+}
+
+
+
+
+
+
+
+.journey-step > p {
+
+
+
+    margin-bottom: 22px;
+
+
+
+    color: var(--orgo-muted);
+
+
+
+    font-size: 11px;
+
+
+
+    line-height: 1.9;
+
+
+
+}
+
+
+
+
+
+
+
+.journey-tag {
+
+
+
+    display: inline-block;
+
+
+
+    padding: 5px 8px;
+
+
+
+    color: var(--orgo-green-dark);
+
+
+
+    background: #f0f5e8;
+
+
+
+    font-size: 9px;
+
+
+
+    font-weight: 800;
+
+
+
+    letter-spacing: 1.1px;
+
+
+
+}
+
+
+
+
+
+
+
+/* Connector between steps */
+
+
+
+
+
+
+
+.journey-connector {
+
+
+
+    display: flex;
+
+
+
+    align-items: center;
+
+
+
+    justify-content: center;
+
+
+
+    color: #7da74b;
+
+
+
+    font-size: 17px;
+
+
+
+}
+
+
+
+
+
+
+
+/* Journey note */
+
+
+
+
+
+
+
+.journey-footnote {
+
+
+
+    display: flex;
+
+
+
+    align-items: flex-start;
+
+
+
+    gap: 12px;
+
+
+
+    margin-top: 25px;
+
+
+
+    padding-top: 21px;
+
+
+
+    border-top: 1px solid #dce5d5;
+
+
+
+}
+
+
+
+
+
+
+
+.journey-footnote i {
+
+
+
+    margin-top: 4px;
+
+
+
+    color: var(--orgo-green-dark);
+
+
+
+    font-size: 14px;
+
+
+
+}
+
+
+
+
+
+
+
+.journey-footnote p {
+
+
+
+    color: var(--orgo-muted);
+
+
+
+    font-size: 11px;
+
+
+
+    line-height: 1.8;
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================================
+
+
+
+   06\. OUR PURPOSE
+
+
+
+========================================================= */
+
+
+
+
+
+
+
+/* =========================================================
+
+
+
+   09\. PURPOSE SECTION
+
+
+
+========================================================= */
+
+
+
+
+
+
+
+.purpose-section {
+
+
+
+    position: relative;
+
+
+
+    padding: 100px 0;
+
+
+
+    overflow: hidden;
+
+
+
+    background: #ffffff;
+
+
+
+}
+
+
+
+
+
+
+
+.purpose-container {
+
+
+
+    width: min(1160px, 90%);
+
+
+
+    margin: 0 auto;
+
+
+
+    display: grid;
+
+
+
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1fr);
+
+
+
+    align-items: center;
+
+
+
+    gap: clamp(50px, 8vw, 100px);
+
+
+
+}
+
+
+
+
+
+
+
+/* Purpose heading */
+
+
+
+
+
+
+
+.purpose-heading {
+
+
+
+    max-width: 470px;
+
+
+
+}
+
+
+
+
+
+
+
+.purpose-heading .section-kicker {
+
+
+
+    margin-bottom: 23px;
+
+
+
+}
+
+
+
+
+
+
+
+.purpose-heading h2 {
+
+
+
+    margin-bottom: 23px;
+
+
+
+    color: var(--orgo-heading);
+
+
+
+    font-family: var(--orgo-display-font);
+
+
+
+    font-size: clamp(36px, 4.2vw, 49px);
+
+
+
+    font-weight: 600;
+
+
+
+    letter-spacing: -0.8px;
+
+
+
+    line-height: 1.25;
+
+
+
+}
+
+
+
+
+
+
+
+.purpose-heading h2 em {
+
+
+
+    display: block;
+
+
+
+    color: var(--orgo-green-dark);
+
+
+
+    font-weight: 500;
+
+
+
+}
+
+
+
+
+
+
+
+.purpose-heading > p {
+
+
+
+    max-width: 430px;
+
+
+
+    color: var(--orgo-muted);
+
+
+
+    font-size: 13px;
+
+
+
+    line-height: 2;
+
+
+
+}
+
+
+
+
+
+
+
+/* Cards container */
+
+
+
+
+
+
+
+.purpose-points {
+
+
+
+    min-width: 0;
+
+
+
+    display: flex;
+
+
+
+    flex-direction: column;
+
+
+
+    gap: 10px;
+
+
+
+    border: none;
+
+
+
+}
+
+
+
+
+
+
+
+/* Individual card */
+
+
+
+
+
+
+
+.purpose-point {
+
+
+
+    box-sizing: border-box;
+
+
+
+    display: grid;
+
+
+
+    grid-template-columns: 43px minmax(0, 1fr) 18px;
+
+
+
+    align-items: center;
+
+
+
+    gap: 17px;
+
+
+
+
+
+
+
+    width: 100%;
+
+
+
+    margin: 0;
+
+
+
+    padding: 26px 15px;
+
+
+
+
+
+
+
+    color: inherit;
+
+
+
+    text-decoration: none;
+
+
+
+    cursor: pointer;
+
+
+
+
+
+
+
+    background: #f5f8ef;
+
+
+
+    border: 1px solid #dce5d3;
+
+
+
+    border-radius: 0;
+
+
+
+
+
+
+
+    outline: none;
+
+
+
+    box-shadow: none;
+
+
+
+
+
+
+
+    transition:
+
+
+
+        border-color 0.25s ease,
+
+
+
+        background-color 0.25s ease,
+
+
+
+        padding 0.25s ease;
+
+
+
+}
+
+
+
+
+
+
+
+/* Card number */
+
+
+
+
+
+
+
+.purpose-index {
+
+
+
+    display: inline-flex;
+
+
+
+    align-items: center;
+
+
+
+    justify-content: center;
+
+
+
+
+
+
+
+    width: 36px;
+
+
+
+    height: 36px;
+
+
+
+    flex-shrink: 0;
+
+
+
+
+
+
+
+    color: #ffffff;
+
+
+
+    background: var(--orgo-green-dark);
+
+
+
+    border-radius: 50%;
+
+
+
+
+
+
+
+    font-family: var(--orgo-display-font);
+
+
+
+    font-size: 14px;
+
+
+
+    font-weight: 600;
+
+
+
+}
+
+
+
+
+
+
+
+/* Card title */
+
+
+
+
+
+
+
+.purpose-point h3 {
+
+
+
+    margin: 0 0 7px;
+
+
+
+    color: var(--orgo-green-dark);
+
+
+
+    font-family: var(--orgo-display-font);
+
+
+
+    font-size: 21px;
+
+
+
+    font-weight: 600;
+
+
+
+    line-height: 1.4;
+
+
+
+}
+
+
+
+
+
+
+
+/* Card description */
+
+
+
+
+
+
+
+.purpose-point p {
+
+
+
+    margin: 0;
+
+
+
+    color: var(--orgo-muted);
+
+
+
+    font-size: 12px;
+
+
+
+    line-height: 1.9;
+
+
+
+}
+
+
+
+
+
+
+
+/* External link arrow */
+
+
+
+
+
+
+
+.purpose-point > i {
+
+
+
+    justify-self: end;
+
+
+
+    align-self: start;
+
+
+
+    margin-top: 5px;
+
+
+
+
+
+
+
+    color: var(--orgo-green-dark);
+
+
+
+    font-size: 13px;
+
+
+
+
+
+
+
+    transition: transform 0.25s ease;
+
+
+
+}
+
+
+
+
+
+
+
+/* Hover: subtle effect without extra borders */
+
+
+
+
+
+
+
+.purpose-point:hover {
+
+
+
+    padding-left: 19px;
+
+
+
+    padding-right: 19px;
+
+
+
+    background: #f0f5e8;
+
+
+
+    border-color: var(--orgo-green);
+
+
+
+}
+
+
+
+
+
+
+
+.purpose-point:hover > i {
+
+
+
+    transform: translate(2px, -2px);
+
+
+
+}
+
+
+
+
+
+
+
+/* Keyboard accessibility */
+
+
+
+
+
+
+
+.purpose-point:focus-visible {
+
+
+
+    outline: 2px solid var(--orgo-green);
+
+
+
+    outline-offset: 3px;
+
+
+
+}
+
+
+
+
+
+
+
+/* Tablet */
+
+
+
+
+
+
+
+@media (max-width: 768px) {
+
+
+
+
+
+
+
+    .purpose-section {
+
+
+
+        padding: 75px 0;
+
+
+
+    }
+
+
+
+
+
+
+
+    .purpose-container {
+
+
+
+        grid-template-columns: 1fr;
+
+
+
+        gap: 35px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .purpose-heading {
+
+
+
+        max-width: 650px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .purpose-heading > p {
+
+
+
+        max-width: 570px;
+
+
+
+    }
+
+
+
+}
+
+
+
+
+
+
+
+/* Mobile */
+
+
+
+
+
+
+
+@media (max-width: 480px) {
+
+
+
+
+
+
+
+    .purpose-section {
+
+
+
+        padding: 55px 0;
+
+
+
+    }
+
+
+
+
+
+
+
+    .purpose-container {
+
+
+
+        width: 90%;
+
+
+
+        gap: 28px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .purpose-heading h2 {
+
+
+
+        font-size: 32px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .purpose-heading > p {
+
+
+
+        font-size: 12px;
+
+
+
+        line-height: 1.9;
+
+
+
+    }
+
+
+
+
+
+
+
+    .purpose-point {
+
+
+
+        grid-template-columns: 36px minmax(0, 1fr) 14px;
+
+
+
+        gap: 12px;
+
+
+
+        padding: 22px 12px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .purpose-point:hover {
+
+
+
+        padding-left: 15px;
+
+
+
+        padding-right: 15px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .purpose-index {
+
+
+
+        width: 32px;
+
+
+
+        height: 32px;
+
+
+
+        font-size: 12px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .purpose-point h3 {
+
+
+
+        font-size: 19px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .purpose-point p {
+
+
+
+        font-size: 11px;
+
+
+
+        line-height: 1.8;
+
+
+
+    }
+
+
+
+}
+
+
+
+/* =========================================================
+
+
+
+   07\. CLOSING CTA
+
+
+
+========================================================= */
+
+
+
+
+
+
+
+/* =========================================================
+
+
+
+   ABOUT CLOSING SECTION
+
+
+
+========================================================= */
+
+
+
+.slogo {
+
+
+
+    width: 100%;
+
+
+
+    min-height: 360px;
+
+
+
+    padding: 30px 0;
+
+
+
+    background-image: url('/Images/strawberry-field.jpg');
+
+
+
+    background-position: center center;
+
+
+
+    background-size: cover;
+
+
+
+    background-repeat: no-repeat;
+
+
+
+    background-attachment: fixed;
+
+
+
+    position: relative;
+
+
+
+}
+
+
+
+
+
+
+
+.slogan {
+
+
+
+    min-height: 360px;
+
+
+
+    padding: 45px 20px;
+
+
+
+    display: flex;
+
+
+
+    align-items: center;
+
+
+
+    justify-content: center;
+
+
+
+    text-align: center;
+
+
+
+    background-color: rgba(0, 0, 0, 0.5);
+
+
+
+}
+
+
+
+
+
+
+
+.heading2 {
+
+
+
+    max-width: 1000px;
+
+
+
+    margin: 0 auto;
+
+
+
+}
+
+
+
+
+
+
+
+.heading2 .section-label {
+
+
+
+    display: block;
+
+
+
+    margin-bottom: 12px;
+
+
+
+    color: yellowgreen;
+
+
+
+    font-size: 13px;
+
+
+
+    font-weight: 800;
+
+
+
+    letter-spacing: 2px;
+
+
+
+}
+
+
+
+
+
+
+
+.heading2 h2 {
+
+
+
+    margin: 0 0 20px;
+
+
+
+    font-size: 30px;
+
+
+
+    line-height: 1.4;
+
+
+
+    color: rgb(197, 219, 238);
+
+
+
+    font-style: italic;
+
+
+
+    font-weight: bolder;
+
+
+
+    font-family: "Roboto", sans-serif;
+
+
+
+}
+
+
+
+
+
+
+
+.heading2 p {
+
+
+
+    max-width: 800px;
+
+
+
+    margin: 0 auto 25px;
+
+
+
+    font-size: 18px;
+
+
+
+    line-height: 1.8;
+
+
+
+    color: rgb(197, 219, 238);
+
+
+
+    font-family: "Roboto", sans-serif;
+
+
+
+}
+
+
+
+
+
+
+
+.heading2 .btn {
+
+
+
+    display: inline-flex;
+
+
+
+    align-items: center;
+
+
+
+    justify-content: center;
+
+
+
+    gap: 10px;
+
+
+
+    padding: 12px 25px;
+
+
+
+    color: rgb(197, 219, 238);
+
+
+
+    background-color: #24262b;
+
+
+
+    border: 1px solid rgb(197, 219, 238);
+
+
+
+    border-radius: 5px;
+
+
+
+    font-size: 18px;
+
+
+
+    text-transform: capitalize;
+
+
+
+    font-family: "Roboto", sans-serif;
+
+
+
+    text-decoration: none;
+
+
+
+    transition: 0.3s ease;
+
+
+
+}
+
+
+
+
+
+
+
+.heading2 .btn:hover {
+
+
+
+    color: #24262b;
+
+
+
+    background-color: yellowgreen;
+
+
+
+    border-color: yellowgreen;
+
+
+
+}
+
+
+
+
+
+
+
+.closing-text-link {
+
+
+
+	margin-left: 3%;
+
+
+
+display: inline-block;
+
+
+
+padding: 10px 0;
+
+
+
+
+
+
+
+color: #ffffff;
+
+
+
+border-bottom: 1px solid #c5dbee;
+
+
+
+
+
+
+
+font-family: "Roboto", sans-serif;
+
+
+
+font-size: 15px;
+
+
+
+text-decoration: none;
+
+
+
+
+
+
+
+transition: 0.3s ease;
+
+
+
+
+
+
+
+}
+
+
+
+
+
+
+
+.closing-text-link {
+
+
+
+color: yellowgreen;
+
+
+
+border-color: yellowgreen;
+
+
+
+}
+
+
+
+/* =========================================================
+
+
+
+   08\. FOOTER
+
+
+
+========================================================= */
+
+
+
+.orgo-footer {
+
+
+
+    width: 100%;
+
+
+
+    padding: 40px 0 18px;
+
+
+
+    background: #24262b;
+
+
+
+    color: rgb(197, 219, 238);
+
+
+
+    box-sizing: border-box;
+
+
+
+}
+
+
+
+
+
+
+
+.orgo-footer *,
+
+
+
+.orgo-footer *::before,
+
+
+
+.orgo-footer *::after {
+
+
+
+    box-sizing: border-box;
+
+
+
+}
+
+
+
+
+
+
+
+.orgo-footer .ft {
+
+
+
+    width: 100%;
+
+
+
+    max-width: 1400px;
+
+
+
+    margin: 0 auto;
+
+
+
+    padding: 0 6%;
+
+
+
+}
+
+
+
+
+
+
+
+.orgo-footer .fter {
+
+
+
+    display: grid;
+
+
+
+    grid-template-columns: 1.35fr 1fr 1fr 1.2fr;
+
+
+
+    gap: 35px;
+
+
+
+    align-items: start;
+
+
+
+    padding-bottom: 30px;
+
+
+
+}
+
+
+
+
+
+
+
+.orgo-footer .fter > div {
+
+
+
+    min-width: 0;
+
+
+
+}
+
+
+
+
+
+
+
+/* Brand and Footer Logo */
+
+
+
+
+
+
+
+.orgo-footer .s9 {
+
+
+
+    padding: 0;
+
+
+
+}
+
+
+
+
+
+
+
+.orgo-footer .logofooter {
+
+
+
+    display: flex;
+
+
+
+    align-items: center;
+
+
+
+    gap: 10px;
+
+
+
+    margin: 0 0 15px;
+
+
+
+    padding: 0;
+
+
+
+    color: rgb(197, 219, 238);
+
+
+
+    font-size: 36px;
+
+
+
+    font-weight: 800;
+
+
+
+    text-transform: uppercase;
+
+
+
+    letter-spacing: 1px;
+
+
+
+}
+
+
+
+
+
+
+
+/* ORGO Logo Image */
+
+
+
+.orgo-footer .footer-logo-img {
+
+
+
+    display: block;
+
+
+
+    width: 42px;
+
+
+
+    height: 42px;
+
+
+
+    object-fit: contain;
+
+
+
+    flex-shrink: 0;
+
+
+
+}
+
+
+
+
+
+
+
+.orgo-footer .logofooter span {
+
+
+
+    display: inline-block;
+
+
+
+    line-height: 1.2;
+
+
+
+}
+
+
+
+
+
+
+
+.orgo-footer .s9 p {
+
+
+
+    width: 100%;
+
+
+
+    max-width: 300px;
+
+
+
+    margin: 0 0 15px;
+
+
+
+    padding: 0;
+
+
+
+    color: #bbbbbb;
+
+
+
+    font-size: 14px;
+
+
+
+    line-height: 1.8;
+
+
+
+}
+
+
+
+
+
+
+
+.orgo-footer .footer-tagline {
+
+
+
+    margin: 0 0 18px;
+
+
+
+    color: yellowgreen;
+
+
+
+    font-size: 14px;
+
+
+
+    font-weight: 600;
+
+
+
+    line-height: 1.6;
+
+
+
+}
+
+
+
+
+
+
+
+/* Social Icons */
+
+
+
+
+
+
+
+.orgo-footer .social-icons {
+
+
+
+    display: flex;
+
+
+
+    flex-wrap: wrap;
+
+
+
+    gap: 10px;
+
+
+
+    margin: 0;
+
+
+
+    padding: 0;
+
+
+
+    font-size: 16px;
+
+
+
+    text-align: left;
+
+
+
+}
+
+
+
+
+
+
+
+.orgo-footer .social-icons a {
+
+
+
+    display: inline-flex;
+
+
+
+    align-items: center;
+
+
+
+    justify-content: center;
+
+
+
+    width: 40px;
+
+
+
+    height: 40px;
+
+
+
+    margin: 0;
+
+
+
+    padding: 0;
+
+
+
+    color: rgb(197, 219, 238);
+
+
+
+    background: rgba(255, 255, 255, 0.12);
+
+
+
+    border: 1px solid rgba(197, 219, 238, 0.35);
+
+
+
+    border-radius: 50%;
+
+
+
+    text-decoration: none;
+
+
+
+    transition: all 0.3s ease;
+
+
+
+}
+
+
+
+
+
+
+
+.orgo-footer .social-icons a:hover {
+
+
+
+    color: #24262b;
+
+
+
+    background: yellowgreen;
+
+
+
+    border-color: yellowgreen;
+
+
+
+}
+
+
+
+
+
+
+
+.orgo-footer .social-icons i {
+
+
+
+    display: inline;
+
+
+
+    width: auto;
+
+
+
+    height: auto;
+
+
+
+    margin: 0;
+
+
+
+    padding: 0;
+
+
+
+    color: inherit;
+
+
+
+    background: transparent;
+
+
+
+    border-radius: 0;
+
+
+
+    line-height: normal;
+
+
+
+    transition: none;
+
+
+
+}
+
+
+
+
+
+
+
+/* Footer Columns */
+
+
+
+
+
+
+
+.orgo-footer .best-category,
+
+
+
+.orgo-footer .imp-links,
+
+
+
+.orgo-footer .contact-us {
+
+
+
+    position: static;
+
+
+
+    margin: 0;
+
+
+
+    padding: 0;
+
+
+
+}
+
+
+
+
+
+
+
+.orgo-footer .best-category h2,
+
+
+
+.orgo-footer .imp-links h2,
+
+
+
+.orgo-footer .contact-us h2 {
+
+
+
+    position: relative;
+
+
+
+    margin: 0 0 22px;
+
+
+
+    padding-bottom: 10px;
+
+
+
+    color: rgb(197, 219, 238);
+
+
+
+    font-size: 21px;
+
+
+
+    font-weight: 700;
+
+
+
+    text-transform: capitalize;
+
+
+
+}
+
+
+
+
+
+
+
+.orgo-footer .best-category h2::after,
+
+
+
+.orgo-footer .imp-links h2::after,
+
+
+
+.orgo-footer .contact-us h2::after {
+
+
+
+    content: "";
+
+
+
+    position: absolute;
+
+
+
+    bottom: 0;
+
+
+
+    left: 0;
+
+
+
+    width: 42px;
+
+
+
+    height: 3px;
+
+
+
+    background: yellowgreen;
+
+
+
+    border-radius: 3px;
+
+
+
+}
+
+
+
+
+
+
+
+/* Footer Lists */
+
+
+
+
+
+
+
+.orgo-footer ul {
+
+
+
+    margin: 0;
+
+
+
+    padding: 0;
+
+
+
+    list-style: none;
+
+
+
+}
+
+
+
+
+
+
+
+.orgo-footer .best-category li,
+
+
+
+.orgo-footer .imp-links li,
+
+
+
+.orgo-footer .contact-us li {
+
+
+
+    margin: 0 0 13px;
+
+
+
+    color: rgb(197, 219, 238);
+
+
+
+    font-size: 14px;
+
+
+
+    line-height: 1.7;
+
+
+
+    overflow-wrap: anywhere;
+
+
+
+}
+
+
+
+
+
+
+
+.orgo-footer .best-category li,
+
+
+
+.orgo-footer .imp-links li {
+
+
+
+    text-transform: capitalize;
+
+
+
+}
+
+
+
+
+
+
+
+.orgo-footer .best-category li::before,
+
+
+
+.orgo-footer .imp-links li::before {
+
+
+
+    content: "›";
+
+
+
+    margin-right: 10px;
+
+
+
+    color: yellowgreen;
+
+
+
+    font-size: 20px;
+
+
+
+    font-weight: bold;
+
+
+
+}
+
+
+
+
+
+
+
+.orgo-footer .imp-links a {
+
+
+
+    color: rgb(197, 219, 238);
+
+
+
+    text-decoration: none;
+
+
+
+    transition: color 0.3s ease;
+
+
+
+}
+
+
+
+
+
+
+
+.orgo-footer .imp-links a:hover {
+
+
+
+    color: yellowgreen;
+
+
+
+    text-decoration: underline;
+
+
+
+}
+
+
+
+
+
+
+
+.orgo-footer .contact-us li span {
+
+
+
+    color: rgb(197, 219, 238);
+
+
+
+    font-weight: bold;
+
+
+
+}
+
+
+
+
+
+
+
+/* Copyright */
+
+
+
+
+
+
+
+.orgo-footer .copy {
+
+
+
+    width: 100%;
+
+
+
+    max-width: 100%;
+
+
+
+    margin: 0;
+
+
+
+    padding: 0;
+
+
+
+}
+
+
+
+
+
+
+
+.orgo-footer .copy hr {
+
+
+
+    margin: 0 0 18px;
+
+
+
+    border: 0;
+
+
+
+    border-top: 1px solid rgba(197, 219, 238, 0.22);
+
+
+
+}
+
+
+
+
+
+
+
+.orgo-footer .copy p {
+
+
+
+    margin: 0;
+
+
+
+    padding: 0;
+
+
+
+    color: rgb(197, 219, 238);
+
+
+
+    font-size: 13px;
+
+
+
+    line-height: 1.8;
+
+
+
+    text-align: center;
+
+
+
+    text-transform: none;
+
+
+
+}
+
+
+
+
+
+
+
+.orgo-footer .copy span {
+
+
+
+    color: yellowgreen;
+
+
+
+    font-weight: 700;
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================================
+
+
+
+   09\. ANIMATIONS
+
+
+
+========================================================= */
+
+
+
+
+
+
+
+@keyframes orgoHeroEnter {
+
+
+
+    from {
+
+
+
+        opacity: 0;
+
+
+
+        transform: translateY(22px);
+
+
+
+    }
+
+
+
+
+
+
+
+    to {
+
+
+
+        opacity: 1;
+
+
+
+        transform: translateY(0);
+
+
+
+    }
+
+
+
+}
+
+
+
+
+
+
+
+/* =========================================================
+
+
+
+   10\. LAPTOP RESPONSIVE
+
+
+
+========================================================= */
+
+
+
+
+
+
+
+@media (max-width: 1150px) {
+
+
+
+
+
+
+
+    .about-navbar {
+
+
+
+        gap: 18px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .about-nav-links {
+
+
+
+        gap: 18px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .about-nav-links a {
+
+
+
+        font-size: 12px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .about-brand img {
+
+
+
+        width: 37px;
+
+
+
+        height: 37px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .about-brand span {
+
+
+
+        font-size: 24px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .story-container {
+
+
+
+        gap: 55px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .journey-flow {
+
+
+
+        gap: 6px;
+
+
+
+        grid-template-columns:
+
+
+
+            minmax(0, 1fr) 22px
+
+
+
+            minmax(0, 1fr) 22px
+
+
+
+            minmax(0, 1fr) 22px
+
+
+
+            minmax(0, 1fr);
+
+
+
+    }
+
+
+
+
+
+
+
+    .journey-step {
+
+
+
+        padding: 22px 15px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .journey-step h3 {
+
+
+
+        font-size: 17px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .footer-grid {
+
+
+
+        gap: 27px;
+
+
+
+    }
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================================
+
+
+
+   11\. TABLET RESPONSIVE
+
+
+
+========================================================= */
+
+
+
+
+
+
+
+@media (max-width: 900px) {
+
+
+
+
+
+
+
+    /* Navbar */
+
+
+
+
+
+
+
+    .about-navbar {
+
+
+
+        min-height: 70px;
+
+
+
+        gap: 12px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .about-menu-toggle {
+
+
+
+        display: inline-flex;
+
+
+
+        align-items: center;
+
+
+
+        justify-content: center;
+
+
+
+        margin-left: auto;
+
+
+
+        order: 2;
+
+
+
+    }
+
+
+
+
+
+
+
+    .about-login {
+
+
+
+        order: 3;
+
+
+
+    }
+
+
+
+
+
+
+
+    .about-nav-links {
+
+
+
+        position: absolute;
+
+
+
+        top: 100%;
+
+
+
+        left: 0;
+
+
+
+        right: 0;
+
+
+
+        display: none;
+
+
+
+        flex-direction: column;
+
+
+
+        align-items: stretch;
+
+
+
+        gap: 0;
+
+
+
+        padding: 10px 5% 18px;
+
+
+
+        background: #24262b;
+
+
+
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+
+
+
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+
+
+
+    }
+
+
+
+
+
+
+
+    .about-nav-links.open {
+
+
+
+        display: flex;
+
+
+
+    }
+
+
+
+
+
+
+
+    .about-nav-links a {
+
+
+
+        padding: 12px 0;
+
+
+
+        font-size: 13px;
+
+
+
+        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+
+
+
+    }
+
+
+
+
+
+
+
+    .about-nav-links a::after {
+
+
+
+        display: none;
+
+
+
+    }
+
+
+
+
+
+
+
+
+
+
+
+    /* Legacy Hero */
+
+
+
+
+
+
+
+    .about-hero {
+
+
+
+        min-height: 540px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .hero-inner {
+
+
+
+        padding: 75px 0 100px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .hero-copy {
+
+
+
+        max-width: 680px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .hero-note {
+
+
+
+        right: 0;
+
+
+
+        bottom: 22px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .hero-bottom-label {
+
+
+
+        display: none;
+
+
+
+    }
+
+
+
+
+
+
+
+
+
+
+
+    /* Story */
+
+
+
+
+
+
+
+    .story-section {
+
+
+
+        padding: 80px 0;
+
+
+
+    }
+
+
+
+
+
+
+
+    .story-container {
+
+
+
+        grid-template-columns: 1fr;
+
+
+
+        gap: 50px;
+
+
+
+        max-width: 720px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .story-visual {
+
+
+
+        width: 100%;
+
+
+
+        max-width: 590px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .story-main-image {
+
+
+
+        height: 420px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .story-content h2 {
+
+
+
+        max-width: 600px;
+
+
+
+    }
+
+
+
+
+
+
+
+
+
+
+
+    /* Journey */
+
+
+
+
+
+
+
+    .journey-section {
+
+
+
+        padding: 80px 0;
+
+
+
+    }
+
+
+
+
+
+
+
+    .journey-heading {
+
+
+
+        grid-template-columns: 1fr;
+
+
+
+        gap: 20px;
+
+
+
+        margin-bottom: 35px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .journey-heading > p {
+
+
+
+        margin-left: 0;
+
+
+
+    }
+
+
+
+
+
+
+
+    .journey-flow {
+
+
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+
+
+        gap: 18px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .journey-step {
+
+
+
+        min-height: 255px;
+
+
+
+        padding: 25px 22px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .journey-connector {
+
+
+
+        display: none;
+
+
+
+    }
+
+
+
+
+
+
+
+
+
+
+
+    /* Purpose */
+
+
+
+
+
+
+
+    .purpose-section {
+
+
+
+        padding: 80px 0;
+
+
+
+    }
+
+
+
+
+
+
+
+    .purpose-container {
+
+
+
+        grid-template-columns: 1fr;
+
+
+
+        gap: 38px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .purpose-heading {
+
+
+
+        position: static;
+
+
+
+    }
+
+
+
+
+
+
+
+    .purpose-heading > p {
+
+
+
+        max-width: 620px;
+
+
+
+    }
+
+
+
+
+
+
+
+
+
+
+
+    /* Closing CTA */
+
+
+
+
+
+
+
+    .about-closing {
+
+
+
+        padding: 70px 5%;
+
+
+
+    }
+
+
+
+
+
+
+
+
+
+
+
+    /* Footer */
+
+
+
+
+
+
+
+    .footer-grid {
+
+
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+
+
+        gap: 35px 28px;
+
+
+
+    }
+
+
+
+}
+
+
+
+
+
+
+
+/* =========================================================
+
+
+
+   12\. MOBILE RESPONSIVE
+
+
+
+========================================================= */
+
+
+
+
+
+
+
+@media (max-width: 600px) {
+
+
+
+
+
+
+
+    body {
+
+
+
+        font-size: 13px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .container {
+
+
+
+        width: 90%;
+
+
+
+    }
+
+
+
+
+
+
+
+    /* Navbar */
+
+
+
+
+
+
+
+    .about-navbar {
+
+
+
+        width: 92%;
+
+
+
+        min-height: 65px;
+
+
+
+        gap: 9px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .about-brand {
+
+
+
+        gap: 6px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .about-brand img {
+
+
+
+        width: 33px;
+
+
+
+        height: 33px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .about-brand span {
+
+
+
+        font-size: 22px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .about-menu-toggle {
+
+
+
+        width: 37px;
+
+
+
+        height: 37px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .about-login {
+
+
+
+        gap: 6px;
+
+
+
+        padding: 8px 10px;
+
+
+
+        font-size: 11px;
+
+
+
+    }
+
+
+
+
+
+
+
+    /* Legacy Hero */
+
+
+
+
+
+
+
+    .about-hero {
+
+
+
+        min-height: 525px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .hero-image {
+
+
+
+        background-position: 58% center;
+
+
+
+    }
+
+
+
+
+
+
+
+    .hero-shade {
+
+
+
+        background: linear-gradient(
+
+
+
+            90deg,
+
+
+
+            rgba(16, 35, 22, 0.88),
+
+
+
+            rgba(16, 35, 22, 0.68)
+
+
+
+        );
+
+
+
+    }
+
+
+
+
+
+
+
+    .hero-inner {
+
+
+
+        width: 90%;
+
+
+
+        padding: 65px 0 105px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .hero-eyebrow {
+
+
+
+        gap: 8px;
+
+
+
+        margin-bottom: 20px;
+
+
+
+        font-size: 9px;
+
+
+
+        letter-spacing: 1.8px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .eyebrow-line {
+
+
+
+        width: 24px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .hero-copy h1 {
+
+
+
+        margin-bottom: 20px;
+
+
+
+        font-size: clamp(36px, 9vw, 48px);
+
+
+
+        letter-spacing: -0.6px;
+
+
+
+        line-height: 1.18;
+
+
+
+    }
+
+
+
+
+
+
+
+    .hero-copy > p {
+
+
+
+        max-width: 100%;
+
+
+
+        margin-bottom: 26px;
+
+
+
+        font-size: 13px;
+
+
+
+        line-height: 1.9;
+
+
+
+    }
+
+
+
+
+
+
+
+    .hero-link {
+
+
+
+        font-size: 12px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .hero-note {
+
+
+
+        right: auto;
+
+
+
+        left: 0;
+
+
+
+        bottom: 18px;
+
+
+
+        gap: 10px;
+
+
+
+        padding: 11px 14px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .hero-note > i {
+
+
+
+        font-size: 20px;
+
+
+
+    }
+
+
+
+
+
+
+
+    /* Story */
+
+
+
+
+
+
+
+    .story-section {
+
+
+
+        padding: 65px 0;
+
+
+
+    }
+
+
+
+
+
+
+
+    .story-container {
+
+
+
+        width: 90%;
+
+
+
+        gap: 38px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .story-visual {
+
+
+
+        padding: 0 12px 18px 0;
+
+
+
+    }
+
+
+
+
+
+
+
+    .story-main-image {
+
+
+
+        height: 330px;
+
+
+
+        border-radius: 4px 55px 4px 4px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .story-image-caption {
+
+
+
+        right: -5px;
+
+
+
+        bottom: 35px;
+
+
+
+        gap: 9px;
+
+
+
+        max-width: 255px;
+
+
+
+        padding: 12px 14px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .caption-icon {
+
+
+
+        width: 34px;
+
+
+
+        height: 34px;
+
+
+
+        font-size: 15px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .story-image-caption strong {
+
+
+
+        font-size: 11px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .story-image-caption div > span {
+
+
+
+        font-size: 9px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .story-side-word {
+
+
+
+        left: -14px;
+
+
+
+        top: 25px;
+
+
+
+        font-size: 9px;
+
+
+
+        letter-spacing: 3px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .section-kicker {
+
+
+
+        gap: 8px;
+
+
+
+        margin-bottom: 15px;
+
+
+
+        font-size: 10px;
+
+
+
+        letter-spacing: 1.8px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .section-kicker > span {
+
+
+
+        width: 23px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .story-content h2,
+
+
+
+    .journey-heading h2,
+
+
+
+    .purpose-heading h2 {
+
+
+
+        margin-bottom: 18px;
+
+
+
+        font-size: clamp(29px, 7.5vw, 36px);
+
+
+
+        line-height: 1.3;
+
+
+
+    }
+
+
+
+
+
+
+
+    .story-content > p {
+
+
+
+        margin-bottom: 14px;
+
+
+
+        font-size: 12px;
+
+
+
+        line-height: 1.9;
+
+
+
+    }
+
+
+
+
+
+
+
+    .story-content .story-intro {
+
+
+
+        font-size: 13px;
+
+
+
+        line-height: 1.85;
+
+
+
+    }
+
+
+
+
+
+
+
+    .story-signature {
+
+
+
+        gap: 10px;
+
+
+
+        margin-top: 22px;
+
+
+
+        padding-top: 18px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .signature-mark {
+
+
+
+        width: 39px;
+
+
+
+        height: 39px;
+
+
+
+        font-size: 17px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .story-signature strong {
+
+
+
+        font-size: 11px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .story-signature div > span {
+
+
+
+        font-size: 10px;
+
+
+
+    }
+
+
+
+
+
+
+
+    /* Journey */
+
+
+
+
+
+
+
+    .journey-section {
+
+
+
+        padding: 65px 0;
+
+
+
+    }
+
+
+
+
+
+
+
+    .journey-container {
+
+
+
+        width: 90%;
+
+
+
+    }
+
+
+
+
+
+
+
+    .journey-heading {
+
+
+
+        gap: 15px;
+
+
+
+        margin-bottom: 28px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .journey-heading > p {
+
+
+
+        font-size: 12px;
+
+
+
+        line-height: 1.9;
+
+
+
+    }
+
+
+
+
+
+
+
+    .journey-flow {
+
+
+
+        grid-template-columns: 1fr;
+
+
+
+        gap: 14px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .journey-step {
+
+
+
+        min-height: auto;
+
+
+
+        padding: 22px 20px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .journey-step-top {
+
+
+
+        margin-bottom: 20px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .journey-number {
+
+
+
+        font-size: 24px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .journey-icon {
+
+
+
+        width: 42px;
+
+
+
+        height: 42px;
+
+
+
+        font-size: 17px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .journey-step h3 {
+
+
+
+        margin-bottom: 9px;
+
+
+
+        font-size: 18px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .journey-step > p {
+
+
+
+        margin-bottom: 16px;
+
+
+
+        font-size: 11px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .journey-footnote {
+
+
+
+        gap: 9px;
+
+
+
+        margin-top: 20px;
+
+
+
+        padding-top: 17px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .journey-footnote p {
+
+
+
+        font-size: 10px;
+
+
+
+    }
+
+
+
+
+
+
+
+    /* Purpose */
+
+
+
+
+
+
+
+    .purpose-section {
+
+
+
+        padding: 65px 0;
+
+
+
+    }
+
+
+
+
+
+
+
+    .purpose-container {
+
+
+
+        width: 90%;
+
+
+
+        gap: 28px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .purpose-heading > p {
+
+
+
+        font-size: 12px;
+
+
+
+        line-height: 1.9;
+
+
+
+    }
+
+
+
+
+
+
+
+    .purpose-point {
+
+
+
+        grid-template-columns: 32px 1fr 15px;
+
+
+
+        gap: 10px;
+
+
+
+        padding: 21px 0;
+
+
+
+    }
+
+
+
+
+
+
+
+    .purpose-index {
+
+
+
+        font-size: 17px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .purpose-point h3 {
+
+
+
+        margin-bottom: 6px;
+
+
+
+        font-size: 18px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .purpose-point p {
+
+
+
+        font-size: 11px;
+
+
+
+    }
+
+
+
+
+
+
+
+    /* Closing CTA */
+
+
+
+
+
+
+
+    .about-closing {
+
+
+
+        min-height: 350px;
+
+
+
+        padding: 60px 6%;
+
+
+
+    }
+
+
+
+
+
+
+
+    .closing-kicker {
+
+
+
+        margin-bottom: 15px;
+
+
+
+        font-size: 9px;
+
+
+
+        letter-spacing: 2px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .closing-content h2 {
+
+
+
+        margin-bottom: 16px;
+
+
+
+        font-size: clamp(29px, 7.5vw, 37px);
+
+
+
+    }
+
+
+
+
+
+
+
+    .closing-content > p {
+
+
+
+        margin-bottom: 23px;
+
+
+
+        font-size: 12px;
+
+
+
+        line-height: 1.85;
+
+
+
+    }
+
+
+
+
+
+
+
+    .closing-actions {
+
+
+
+        gap: 17px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .closing-button {
+
+
+
+        min-height: 43px;
+
+
+
+        padding: 11px 17px;
+
+
+
+        font-size: 11px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .closing-text-link {
+
+
+
+        font-size: 11px;
+
+
+
+    }
+
+
+
+
+
+
+
+    /* Footer */
+
+
+
+
+
+
+
+    .orgo-footer {
+
+
+
+        padding-top: 35px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .footer-container {
+
+
+
+        width: 90%;
+
+
+
+    }
+
+
+
+
+
+
+
+    .footer-grid {
+
+
+
+        grid-template-columns: 1fr;
+
+
+
+        gap: 30px;
+
+
+
+        padding-bottom: 28px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .footer-logo {
+
+
+
+        font-size: 29px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .footer-logo img {
+
+
+
+        width: 36px;
+
+
+
+        height: 36px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .footer-brand > p {
+
+
+
+        max-width: 100%;
+
+
+
+        font-size: 12px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .footer-column h3 {
+
+
+
+        margin-bottom: 17px;
+
+
+
+        font-size: 17px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .footer-column ul {
+
+
+
+        gap: 10px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .footer-column li {
+
+
+
+        font-size: 12px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .footer-socials a {
+
+
+
+        width: 36px;
+
+
+
+        height: 36px;
+
+
+
+        font-size: 14px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .footer-bottom {
+
+
+
+        padding: 16px 0;
+
+
+
+    }
+
+
+
+
+
+
+
+    .footer-bottom p {
+
+
+
+        font-size: 10px;
+
+
+
+    }
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================================
+
+
+
+   13\. SMALL MOBILE SCREENS
+
+
+
+========================================================= */
+
+
+
+
+
+
+
+@media (max-width: 380px) {
+
+
+
+
+
+
+
+    .about-navbar {
+
+
+
+        width: 94%;
+
+
+
+        gap: 6px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .about-brand img {
+
+
+
+        width: 30px;
+
+
+
+        height: 30px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .about-brand span {
+
+
+
+        font-size: 20px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .about-login {
+
+
+
+        gap: 5px;
+
+
+
+        padding: 7px 8px;
+
+
+
+        font-size: 10px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .story-main-image {
+
+
+
+        height: 280px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .story-image-caption {
+
+
+
+        max-width: 225px;
+
+
+
+        padding: 10px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .story-image-caption strong {
+
+
+
+        font-size: 10px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .purpose-point {
+
+
+
+        grid-template-columns: 27px 1fr 13px;
+
+
+
+        gap: 8px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .closing-actions {
+
+
+
+        gap: 13px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .closing-button {
+
+
+
+        padding: 10px 13px;
+
+
+
+        font-size: 10px;
+
+
+
+    }
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================================
+
+
+
+   14\. ABOUT IMAGE SLIDER
+
+
+
+   No counter, dots, bottom line or pause button
+
+
+
+========================================================= */
+
+
+
+
+
+
+
+.about-slider-section {
+
+
+
+    position: relative;
+
+
+
+    width: 100%;
+
+
+
+    min-height: 570px;
+
+
+
+    overflow: hidden;
+
+
+
+    background: #203b29;
+
+
+
+}
+
+
+
+
+
+
+
+.about-slider {
+
+
+
+    position: relative;
+
+
+
+    width: 100%;
+
+
+
+    min-height: 570px;
+
+
+
+    overflow: hidden;
+
+
+
+}
+
+
+
+
+
+
+
+/* Individual slides */
+
+
+
+
+
+
+
+.about-slide {
+
+
+
+    position: absolute;
+
+
+
+    inset: 0;
+
+
+
+    z-index: 0;
+
+
+
+    display: flex;
+
+
+
+    align-items: center;
+
+
+
+    min-height: 570px;
+
+
+
+    overflow: hidden;
+
+
+
+    visibility: hidden;
+
+
+
+    opacity: 0;
+
+
+
+    pointer-events: none;
+
+
+
+    transition:
+
+
+
+        opacity 0.7s ease,
+
+
+
+        visibility 0.7s ease;
+
+
+
+}
+
+
+
+
+
+
+
+.about-slide.active {
+
+
+
+    z-index: 1;
+
+
+
+    visibility: visible;
+
+
+
+    opacity: 1;
+
+
+
+    pointer-events: auto;
+
+
+
+}
+
+
+
+
+
+
+
+/* Slide images */
+
+
+
+
+
+
+
+.about-slide .slide-image {
+
+
+
+    position: absolute;
+
+
+
+    inset: 0;
+
+
+
+    z-index: -2;
+
+
+
+    width: 100%;
+
+
+
+    height: 100%;
+
+
+
+    object-fit: cover;
+
+
+
+    object-position: center;
+
+
+
+    transform: scale(1.02);
+
+
+
+    transition: transform 5s ease;
+
+
+
+}
+
+
+
+
+
+
+
+.about-slide.active .slide-image {
+
+
+
+    transform: scale(1);
+
+
+
+}
+
+
+
+
+
+
+
+/* Dark overlay for readable text */
+
+
+
+
+
+
+
+.about-slide .slide-overlay {
+
+
+
+    position: absolute;
+
+
+
+    inset: 0;
+
+
+
+    z-index: -1;
+
+
+
+    background: linear-gradient(
+
+
+
+        90deg,
+
+
+
+        rgba(14, 31, 19, 0.88) 0%,
+
+
+
+        rgba(19, 39, 23, 0.72) 48%,
+
+
+
+        rgba(20, 40, 24, 0.25) 100%
+
+
+
+    );
+
+
+
+}
+
+
+
+
+
+
+
+/* Slide content */
+
+
+
+
+
+
+
+.about-slide .slide-content {
+
+
+
+    position: relative;
+
+
+
+    z-index: 2;
+
+
+
+    width: min(1180px, 90%);
+
+
+
+    margin: 0 auto;
+
+
+
+    padding: 80px 0;
+
+
+
+    color: #ffffff;
+
+
+
+}
+
+
+
+
+
+
+
+.about-slide .slide-label {
+
+
+
+    display: inline-flex;
+
+
+
+    align-items: center;
+
+
+
+    gap: 11px;
+
+
+
+    margin-bottom: 23px;
+
+
+
+    color: #d6edb8;
+
+
+
+    font-size: 11px;
+
+
+
+    font-weight: 800;
+
+
+
+    letter-spacing: 2.2px;
+
+
+
+}
+
+
+
+
+
+
+
+.about-slide .slide-label::before {
+
+
+
+    content: "";
+
+
+
+    display: inline-block;
+
+
+
+    width: 30px;
+
+
+
+    height: 2px;
+
+
+
+    background: var(--orgo-green);
+
+
+
+}
+
+
+
+
+
+
+
+.about-slide .slide-content h2 {
+
+
+
+    max-width: 750px;
+
+
+
+    margin-bottom: 22px;
+
+
+
+    color: #ffffff;
+
+
+
+    font-family: var(--orgo-display-font);
+
+
+
+    font-size: clamp(42px, 5.5vw, 68px);
+
+
+
+    font-weight: 600;
+
+
+
+    line-height: 1.15;
+
+
+
+    letter-spacing: -0.8px;
+
+
+
+}
+
+
+
+
+
+
+
+.about-slide .slide-content p {
+
+
+
+    max-width: 570px;
+
+
+
+    margin-bottom: 29px;
+
+
+
+    color: #e5ecdf;
+
+
+
+    font-size: 14px;
+
+
+
+    line-height: 1.95;
+
+
+
+}
+
+
+
+
+
+
+
+/* Slide CTA button */
+
+
+
+
+
+
+
+.about-slide .slide-button {
+
+
+
+    display: inline-flex;
+
+
+
+    align-items: center;
+
+
+
+    justify-content: center;
+
+
+
+    gap: 12px;
+
+
+
+    min-height: 47px;
+
+
+
+    padding: 12px 21px;
+
+
+
+    color: #263b2c;
+
+
+
+    background: #b9df83;
+
+
+
+    border: 1px solid #b9df83;
+
+
+
+    border-radius: 4px;
+
+
+
+    font-size: 12px;
+
+
+
+    font-weight: 800;
+
+
+
+    text-decoration: none;
+
+
+
+    transition:
+
+
+
+        background var(--orgo-transition),
+
+
+
+        border-color var(--orgo-transition),
+
+
+
+        transform var(--orgo-transition);
+
+
+
+}
+
+
+
+
+
+
+
+.about-slide .slide-button:hover {
+
+
+
+    transform: translateY(-3px);
+
+
+
+    background: #d0f0a7;
+
+
+
+    border-color: #d0f0a7;
+
+
+
+}
+
+
+
+
+
+
+
+.about-slide .slide-button i {
+
+
+
+    transition: transform var(--orgo-transition);
+
+
+
+}
+
+
+
+
+
+
+
+.about-slide .slide-button:hover i {
+
+
+
+    transform: translateX(4px);
+
+
+
+}
+
+
+
+
+
+
+
+/* Ensure unwanted slider controls never appear */
+
+
+
+
+
+
+
+.about-slider-section .slider-bottom,
+
+
+
+.about-slider-section .slider-controls,
+
+
+
+.about-slider-section .slider-counter,
+
+
+
+.about-slider-section .counter-divider,
+
+
+
+.about-slider-section .slider-dots,
+
+
+
+.about-slider-section .slider-pause,
+
+
+
+.about-slider-section .slider-arrow,
+
+
+
+.about-slider-section .slider-prev,
+
+
+
+.about-slider-section .slider-next,
+
+
+
+\#currentSlide,
+
+
+
+\#totalSlides,
+
+
+
+\#slideCount,
+
+
+
+\#sliderPause,
+
+
+
+\#sliderPrev,
+
+
+
+\#sliderNext {
+
+
+
+    display: none !important;
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================================
+
+
+
+   END OF PART 5
+
+
+
+========================================================= */
+
+
+
+
+
+
+
+/* =========================================================
+
+
+
+   15\. SLIDER — TABLET RESPONSIVE
+
+
+
+========================================================= */
+
+
+
+
+
+
+
+@media (max-width: 900px) {
+
+
+
+
+
+
+
+    .about-slider-section,
+
+
+
+    .about-slider {
+
+
+
+        min-height: 520px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .about-slide {
+
+
+
+        min-height: 520px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .about-slide .slide-content {
+
+
+
+        width: 88%;
+
+
+
+        padding: 65px 0;
+
+
+
+    }
+
+
+
+
+
+
+
+    .about-slide .slide-content h2 {
+
+
+
+        max-width: 600px;
+
+
+
+        font-size: clamp(36px, 6vw, 54px);
+
+
+
+    }
+
+
+
+
+
+
+
+    .about-slide .slide-content p {
+
+
+
+        max-width: 500px;
+
+
+
+        font-size: 13px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .about-slide .slide-overlay {
+
+
+
+        background: linear-gradient(
+
+
+
+            90deg,
+
+
+
+            rgba(14, 31, 19, 0.9) 0%,
+
+
+
+            rgba(19, 39, 23, 0.76) 65%,
+
+
+
+            rgba(20, 40, 24, 0.42) 100%
+
+
+
+        );
+
+
+
+    }
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================================
+
+
+
+   16\. SLIDER — MOBILE RESPONSIVE
+
+
+
+========================================================= */
+
+
+
+
+
+
+
+@media (max-width: 600px) {
+
+
+
+
+
+
+
+    .about-slider-section,
+
+
+
+    .about-slider {
+
+
+
+        min-height: 490px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .about-slide {
+
+
+
+        min-height: 490px;
+
+
+
+        align-items: center;
+
+
+
+    }
+
+
+
+
+
+
+
+    .about-slide .slide-image {
+
+
+
+        object-position: center;
+
+
+
+    }
+
+
+
+
+
+
+
+    .about-slide .slide-overlay {
+
+
+
+        background: linear-gradient(
+
+
+
+            90deg,
+
+
+
+            rgba(13, 29, 18, 0.88),
+
+
+
+            rgba(17, 36, 21, 0.72)
+
+
+
+        );
+
+
+
+    }
+
+
+
+
+
+
+
+    .about-slide .slide-content {
+
+
+
+        width: 88%;
+
+
+
+        padding: 55px 0;
+
+
+
+    }
+
+
+
+
+
+
+
+    .about-slide .slide-label {
+
+
+
+        gap: 8px;
+
+
+
+        margin-bottom: 18px;
+
+
+
+        font-size: 9px;
+
+
+
+        letter-spacing: 1.7px;
+
+
+
+        line-height: 1.6;
+
+
+
+    }
+
+
+
+
+
+
+
+    .about-slide .slide-label::before {
+
+
+
+        width: 22px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .about-slide .slide-content h2 {
+
+
+
+        max-width: 100%;
+
+
+
+        margin-bottom: 17px;
+
+
+
+        font-size: clamp(32px, 8.5vw, 43px);
+
+
+
+        line-height: 1.2;
+
+
+
+        letter-spacing: -0.4px;
+
+
+
+        overflow-wrap: break-word;
+
+
+
+    }
+
+
+
+
+
+
+
+    .about-slide .slide-content p {
+
+
+
+        max-width: 100%;
+
+
+
+        margin-bottom: 23px;
+
+
+
+        font-size: 12px;
+
+
+
+        line-height: 1.85;
+
+
+
+    }
+
+
+
+
+
+
+
+    .about-slide .slide-button {
+
+
+
+        min-height: 43px;
+
+
+
+        gap: 9px;
+
+
+
+        padding: 11px 16px;
+
+
+
+        font-size: 11px;
+
+
+
+    }
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================================
+
+
+
+   17\. EXTRA SMALL MOBILE
+
+
+
+========================================================= */
+
+
+
+
+
+
+
+@media (max-width: 380px) {
+
+
+
+
+
+
+
+    .about-slider-section,
+
+
+
+    .about-slider {
+
+
+
+        min-height: 455px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .about-slide {
+
+
+
+        min-height: 455px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .about-slide .slide-content {
+
+
+
+        width: 90%;
+
+
+
+        padding: 42px 0;
+
+
+
+    }
+
+
+
+
+
+
+
+    .about-slide .slide-label {
+
+
+
+        margin-bottom: 15px;
+
+
+
+        font-size: 8px;
+
+
+
+        letter-spacing: 1.3px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .about-slide .slide-content h2 {
+
+
+
+        font-size: 31px;
+
+
+
+    }
+
+
+
+
+
+
+
+    .about-slide .slide-content p {
+
+
+
+        font-size: 11px;
+
+
+
+        line-height: 1.8;
+
+
+
+    }
+
+
+
+
+
+
+
+    .about-slide .slide-button {
+
+
+
+        padding: 10px 13px;
+
+
+
+        font-size: 10px;
+
+
+
+    }
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================================
+
+
+
+   18\. ACCESSIBILITY — REDUCED MOTION
+
+
+
+========================================================= */
+
+
+
+
+
+
+
+@media (prefers-reduced-motion: reduce) {
+
+
+
+
+
+
+
+    .about-slide,
+
+
+
+    .about-slide .slide-image,
+
+
+
+    .about-slide .slide-button,
+
+
+
+    .about-slide .slide-button i {
+
+
+
+        transition: none !important;
+
+
+
+        animation: none !important;
+
+
+
+    }
+
+
+
+
+
+
+
+    .about-slide.active .slide-image {
+
+
+
+        transform: none;
+
+
+
+    }
+
+
+
+
+
+
+
+    html {
+
+
+
+        scroll-behavior: auto;
+
+
+
+    }
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================================
+
+
+
+   END OF ABOUTUS.CSS
+
+
+
+========================================================= */
+
+
+
+
+
+
+
+/* =========================================================
+
+   HOME PAGE NAVBAR MATCH — About Us
+
+   Only navbar elements are styled here; About content remains unchanged.
+
+========================================================= */
+
+body { padding-top: 76px; }
+
+.nav, .nav button, .nav a, .nav span { font-family: "Poppins", "Segoe UI", Arial, sans-serif; }
+
+.navbar.nav { display:block; position:fixed; top:0; left:0; right:0; width:100%; z-index:1050; }
+
+.nav { min-height:76px; padding:10px 3.4%; background:#24272c; box-shadow:0 4px 16px rgba(0,0,0,.17); }
+
+.nav .container-fluid { display:flex; align-items:center; gap:18px; }
+
+.navbar-brand.navcontent { display:inline-flex; align-items:center; gap:10px; flex-shrink:0; padding:0; color:#dce7ef; font-size:25px; font-weight:800; letter-spacing:.4px; text-decoration:none; }
+
+.navbar-brand.navcontent:hover { color:#dce7ef; }
+
+#logo { width:36px; height:36px; object-fit:contain; border-radius:50%; }
+
+.navbar-collapse { align-items:center; }
+
+.navbar-nav { align-items:center; gap:8px; }
+
+.navli { display:flex; align-items:center; }
+
+.nav .nav-link.navcontent { display:inline-flex; align-items:center; justify-content:center; min-height:48px; padding:10px 13px; position:relative; color:#d5dfe7; font-size:15px; font-weight:500; white-space:nowrap; text-decoration:none; transition:color .25s ease; }
+
+.nav .nav-link.navcontent::after { content:""; position:absolute; left:13px; right:13px; bottom:1px; height:2px; background:#a5c936; transform:scaleX(0); transform-origin:left; transition:transform .25s ease; }
+
+.nav .nav-link.navcontent:hover, .nav .nav-link.navcontent.active { color:#a5c936; }
+
+.nav .nav-link.navcontent:hover::after, .nav .nav-link.navcontent.active::after { transform:scaleX(1); }
+
+.nav-actions { position:relative; display:flex; align-items:center; justify-content:flex-end; gap:9px; flex-shrink:0; }
+
+.nav-actions > .btn, .nav-actions .dropdown > .btn { min-height:39px; display:inline-flex; align-items:center; justify-content:center; gap:7px; padding:7px 12px; border-radius:7px; color:#d5dfe7; font-size:14px; font-weight:500; white-space:nowrap; text-decoration:none; transition:color .2s ease,background .2s ease,border-color .2s ease; }
+
+.nav-actions > .wishlist { border:1px solid #59634b; background:transparent; }
+
+.nav-actions > .wishlist:hover { border-color:#a5c936; color:#a5c936; background:rgba(165,201,54,.08); }
+
+#cart-count, #wishlist-count { display:inline-flex; align-items:center; justify-content:center; min-width:20px; height:20px; padding:0 5px; border-radius:50px; color:#26320e; background:#a5c936; font-size:11px; font-weight:800; }
+
+.nav-actions .dropdown > .btn { border:1px solid transparent; background:transparent; }
+
+.nav-actions .dropdown > .btn:hover { color:#a5c936; }
+
+.orgo-profile-toggle { flex-direction:row; }
+
+.orgo-profile-toggle .orgo-profile-fallback, .orgo-profile-toggle .orgo-profile-avatar { order:2; }
+
+.orgo-profile-toggle .orgo-profile-avatar { width:24px; height:24px; object-fit:cover; border-radius:50%; }
+
+.nav-actions .search_btn { border:1px solid #168753; color:#168753; background:transparent; }
+
+.nav-actions .search_btn:hover { color:#fff; background:#168753; }
+
+.nav .profile { min-width:190px; padding:8px; border:1px solid #424a3b; border-radius:9px; color:#f3f5ef; background:#24272c; box-shadow:0 12px 32px rgba(0,0,0,.18); }
+
+.nav .profile .dropdown-item { padding:9px 12px; border-radius:6px; color:#f3f5ef; background:transparent; font-size:14px; }
+
+.nav .profile .dropdown-item:hover, .nav .profile .dropdown-item:focus { color:#d9f29a; background:#353c2c; }
+
+.nav .navbar-toggler { padding:7px 10px; border:1px solid #5d6656; color:#fff; }
+
+.nav .navbar-toggler:focus { box-shadow:0 0 0 2px rgba(165,201,54,.3); }
+
+.nav .navbar-toggler i { font-size:20px; }
+
+@media (max-width: 1199.98px) {
+
+ .nav .container-fluid { flex-wrap:wrap; }
+
+ .nav .navbar-toggler { margin-left:auto; }
+
+ .nav .navbar-collapse { flex-basis:100%; }
+
+ .nav .navbar-nav { align-items:stretch; }
+
+ .nav .navli { display:block; }
+
+ .nav .nav-link.navcontent { justify-content:flex-start; width:100%; }
+
+ .nav .nav-actions { justify-content:flex-start; flex-wrap:wrap; padding:8px 0; }
+
+}
+
+@media (max-width: 575.98px) {
+
+ .nav { padding:9px 4%; }
+
+ .navbar-brand.navcontent { font-size:23px; }
+
+ .nav-actions { gap:6px; }
+
+ .nav-actions > .btn, .nav-actions .dropdown > .btn { padding:7px 9px; font-size:12px; }
+
+}
+
+
+
+
+
+/* ICON + SEARCH FIX (matches the Home navbar assets and behavior) */
+
+.nav-actions .orgo-profile-toggle {
+
+    display: inline-flex !important;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 8px;
+
+}
+
+.nav-actions .orgo-profile-toggle #orgo-profile-label { order: 1; }
+
+.nav-actions .orgo-profile-toggle #orgo-profile-fallback {
+
+    order: 2;
+
+    display: inline-block !important;
+
+    visibility: visible !important;
+
+    width: 16px;
+
+    min-width: 16px;
+
+    color: #d5dfe7;
+
+    font-family: "Font Awesome 6 Free" !important;
+
+    font-weight: 900 !important;
+
+    line-height: 1;
+
+}
+
+.nav-actions .orgo-profile-toggle #orgo-profile-avatar {
+
+    order: 2;
+
+    width: 24px;
+
+    height: 24px;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+
+}
+
+.nav-actions .orgo-profile-toggle::after { display: none !important; }
+
+.nav-actions .search_btn {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 7px;
+
+    min-height: 39px;
+
+    padding: 7px 12px;
+
+    border: 1px solid #168753;
+
+    border-radius: 7px;
+
+    color: #168753;
+
+    background: transparent;
+
+    font-family: "Poppins", "Segoe UI", Arial, sans-serif;
+
+    font-size: 14px;
+
+    font-weight: 500;
+
+}
+
+.nav-actions .search_btn:hover { color: #fff; background: #168753; }
+
+.nav-actions .search_btn i,
+
+.nav-actions #cart-button i,
+
+.nav-actions #open-wishlist i,
+
+.nav-actions #orgo-profile-fallback {
+
+    font-family: "Font Awesome 6 Free" !important;
+
+    font-weight: 900 !important;
+
+}
+
+
+/* =========================================================
+   ORGO PROFILE NAVBAR - MATCH HOME PAGE
+   ========================================================= */
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+#orgo-profile-toggle {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    flex-direction: row !important;
+    gap: 8px;
+    white-space: nowrap;
+    color: #e2e8f0;
+    text-decoration: none;
+}
+
+#orgo-profile-label {
+    display: inline-block;
+    order: 1;
+}
+
+#orgo-profile-avatar {
+    order: 2;
+    width: 32px !important;
+    height: 32px !important;
+    min-width: 32px !important;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid #a3d94c;
+    margin-left: 0 !important;
+    vertical-align: middle;
+}
+
+#orgo-profile-toggle .orgo-profile-fallback {
+    order: 2;
+}
+
+#orgo-profile-toggle::after {
+    display: none !important;
+}
+
+#orgo-profile-menu {
+    min-width: 195px;
+    padding: 8px 0;
+    margin-top: 10px !important;
+    background: #24262b;
+    border: 1px solid rgba(163, 217, 76, 0.25);
+    border-radius: 8px;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.28);
+}
+
+#orgo-profile-menu .dropdown-item {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    padding: 10px 14px;
+    color: #e8ecef;
+    font-size: 14px;
+    white-space: nowrap;
+    background: transparent;
+}
+
+#orgo-profile-menu .dropdown-item:hover,
+#orgo-profile-menu .dropdown-item:focus {
+    color: #a3d94c;
+    background: rgba(163, 217, 76, 0.09);
+}
+
+#orgo-profile-menu .dropdown-divider {
+    border-top-color: rgba(163, 217, 76, 0.28);
+}
+
+@media (max-width: 991.98px) {
+    .nav-actions {
+        flex-wrap: wrap;
+    }
+}
+
+
+
+/* Match About Us profile dropdown divider with Home */
+.navbar .dropdown-menu.profile .dropdown-divider {
+    display: block;
+    width: calc(100% - 16px);
+    margin: 8px auto;
+    border-top: 1px solid #59634b;
+    opacity: 1;
+}
+
+

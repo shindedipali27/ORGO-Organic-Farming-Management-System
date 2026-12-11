@@ -1,0 +1,1104 @@
+<!DOCTYPE html>
+
+
+
+<html lang="en">
+
+
+
+<head>
+
+
+
+    <meta charset="UTF-8">
+
+
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+
+    <meta name="description" content="Contact ORGO Organic Farming Management Software for farmer, customer and platform support.">
+
+
+
+    <title>Contact Us | ORGO Organic Farming</title>
+
+
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+
+
+    <link rel="stylesheet" href="../css/home.css">
+
+
+
+    <link rel="stylesheet" href="../css/contactus.css">
+
+
+
+    <style>
+
+
+
+      /* Contact-page navbar refinements; main home.css remains the shared design source. */
+
+
+
+      .nav-actions .orgo-profile-button { display:inline-flex; align-items:center; gap:9px; flex-direction:row; white-space:nowrap; }
+
+
+
+      .nav-actions .orgo-profile-button::after { display:none !important; }
+
+
+
+      .nav-actions .orgo-profile-button .fa-user { order:2; }
+
+
+
+      .nav-actions .profile .dropdown-item i { width:20px; margin-right:8px; text-align:center; }
+
+
+
+    </style>
+
+
+
+</head>
+
+
+
+<body>
+
+
+
+    <!-- Shared ORGO navbar: intentionally matches Home page -->
+
+
+
+    <nav class="navbar navbar-expand-lg nav fixed-top">
+
+
+
+        <div class="container-fluid">
+
+
+
+            <a class="navbar-brand navcontent" href="/html/index.html">
+
+
+
+                <img src="/Images/logo.png" alt="ORGO logo" id="logo">
+
+
+
+                <span>ORGO</span>
+
+
+
+            </a>
+
+
+
+            <button class="navbar-toggler" type="button"
+
+
+
+                data-bs-toggle="collapse" data-bs-target="#mainNavbar"
+
+
+
+                aria-controls="mainNavbar" aria-expanded="false"
+
+
+
+                aria-label="Toggle navigation">
+
+
+
+                <i class="fas fa-bars"></i>
+
+
+
+            </button>
+
+
+
+            <div class="collapse navbar-collapse" id="mainNavbar">
+
+
+
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+
+
+                    <li class="nav-item navli">
+
+
+
+                        <a class="nav-link navcontent" href="/html/index.html">Home</a>
+
+
+
+                    </li>
+
+
+
+                    <li class="nav-item navli">
+
+
+
+                        <a class="nav-link navcontent" href="/html/aboutus.html">About Us</a>
+
+
+
+                    </li>
+
+
+
+                    <li class="nav-item dropdown navli">
+
+
+
+                        <a class="nav-link navcontent dropdown-toggle" href="#products"
+
+
+
+                            role="button" data-bs-toggle="dropdown">Shop</a>
+
+
+
+                        <ul class="dropdown-menu profile">
+
+
+
+                            <li><a class="dropdown-item btn-login" href="/html/fruits.html">Fruits</a></li>
+
+
+
+                            <li><a class="dropdown-item btn-login" href="/html/vegitables.html">Vegetables</a></li>
+
+
+
+                            <li><a class="dropdown-item btn-login" href="/html/seeds.html">Seeds</a></li>
+
+
+
+                            <li><a class="dropdown-item btn-login" href="/html/aggricultural.html">Agricultural Products</a></li>
+
+
+
+                        </ul>
+
+
+
+                    </li>
+
+
+
+                    <li class="nav-item navli">
+
+
+
+                        <a class="nav-link navcontent" href="/html/farming-guide.html">Farming Guide</a>
+
+
+
+                    </li>
+
+
+
+                    <li class="nav-item navli">
+
+
+
+                        <a class="nav-link navcontent active" href="/html/contactus.html" aria-current="page">Contact Us</a>
+
+
+
+                    </li>
+
+
+
+                </ul>
+
+
+
+                <div class="nav-actions">
+
+
+
+
+                    <div class="dropdown orgo-contact-profile">
+                        <button class="btn navcontent orgo-profile-button orgo-profile-toggle"
+                                id="orgo-profile-toggle" type="button"
+                                data-bs-toggle="dropdown" aria-expanded="false"
+                                aria-haspopup="true" aria-label="Open profile menu">
+                            <span id="orgo-profile-label" class="orgo-profile-label">Profile</span>
+                            <i class="fas fa-user" aria-hidden="true"></i>
+                        </button>
+                        <ul class="dropdown-menu dropdown-menu-end profile" id="orgo-profile-menu">
+                            <li id="orgo-guest-login"><a class="dropdown-item btn-login" href="/html/customer-login.html"><i class="fas fa-sign-in-alt me-2" aria-hidden="true"></i>Login</a></li>
+                            <li id="orgo-guest-customer-signup"><a class="dropdown-item btn-login" href="/html/customer-registration.html"><i class="fas fa-user-plus me-2" aria-hidden="true"></i>Customer Sign Up</a></li>
+                            <li id="orgo-guest-farmer-signup"><a class="dropdown-item btn-login" href="/html/farmer-registration.html"><i class="fas fa-tractor me-2" aria-hidden="true"></i>Farmer Sign Up</a></li>
+                            <li id="orgo-account-link" class="d-none"><a class="dropdown-item" id="orgo-account-anchor" href="/html/customer-profile.html"><i class="fas fa-id-card me-2" aria-hidden="true"></i>My Profile</a></li>
+                            <li id="orgo-farmer-profile-link" class="d-none"><a class="dropdown-item" id="orgo-farmer-profile-anchor" href="/html/farmer-profile.html"><i class="fas fa-id-card me-2" aria-hidden="true"></i>My Profile</a></li>
+                            <li id="orgo-orders-link" class="d-none"><a class="dropdown-item" id="orgo-orders-anchor" href="/html/my-orders.html"><i class="fas fa-box me-2" aria-hidden="true"></i>My Orders</a></li>
+                            <li id="orgo-dashboard-link" class="d-none"><a class="dropdown-item" id="orgo-dashboard-anchor" href="#"><i class="fas fa-gauge-high me-2" aria-hidden="true"></i><span id="orgo-dashboard-label">Dashboard</span></a></li>
+                            <li id="orgo-profile-divider" class="d-none"><hr class="dropdown-divider"></li>
+                            <li id="orgo-logout-row" class="d-none"><button type="button" class="dropdown-item orgo-logout-item" id="orgo-logout-button"><i class="fas fa-right-from-bracket me-2" aria-hidden="true"></i>Logout</button></li>
+                        </ul>
+                    </div>
+
+
+
+                </div>
+
+
+
+            </div>
+
+
+
+        </div>
+
+
+
+    </nav>
+    <main class="contact-page">
+
+
+
+        <section class="contact-main section-wrap" aria-label="Contact ORGO">
+
+
+
+            <div class="contact-layout">
+
+
+
+                <div class="contact-form-card" id="contact-form">
+
+
+
+                    <div class="contact-card-heading">
+
+
+
+                        <div class="contact-icon"><i class="fas fa-paper-plane"></i></div>
+
+
+
+                        <div>
+
+
+
+                            <h3>Send us a message</h3>
+
+
+
+                            <p>Fill in the details below and review them before submitting.</p>
+
+
+
+                        </div>
+
+
+
+                    </div>
+
+
+
+                    <form id="orgo-contact-form" novalidate>
+
+
+
+                        <div class="contact-fields-grid">
+
+
+
+                            <div class="contact-field">
+
+
+
+                                <label for="contact-name">Full name <span>*</span></label>
+
+
+
+                                <input id="contact-name" name="name" type="text" placeholder="Enter your full name" autocomplete="name" required minlength="2">
+
+
+
+                                <small class="field-error" data-error-for="contact-name"></small>
+
+
+
+                            </div>
+
+
+
+                            <div class="contact-field">
+
+
+
+                                <label for="contact-email">Email address <span>*</span></label>
+
+
+
+                                <input id="contact-email" name="email" type="email" placeholder="name@example.com" autocomplete="email" required>
+
+
+
+                                <small class="field-error" data-error-for="contact-email"></small>
+
+
+
+                            </div>
+
+
+
+                            <div class="contact-field">
+
+
+
+                                <label for="contact-mobile">Mobile number <span>*</span></label>
+
+
+
+                                <input id="contact-mobile" name="mobile" type="tel" placeholder="10-digit mobile number" autocomplete="tel" inputmode="numeric" pattern="[6-9][0-9]{9}" maxlength="10" required>
+
+
+
+                                <small class="field-error" data-error-for="contact-mobile"></small>
+
+
+
+                            </div>
+
+
+
+                            <div class="contact-field">
+
+
+
+                                <label for="contact-subject">Enquiry type <span>*</span></label>
+
+
+
+                                <select id="contact-subject" name="subject" required>
+
+
+
+                                    <option value="">Loading your account options...</option>
+
+
+
+                                </select>
+
+
+
+                                <small class="field-error" data-error-for="contact-subject"></small>
+
+
+
+                            </div>
+
+
+
+                            <div class="contact-field contact-field-full">
+
+
+
+                                <label for="contact-message">Message <span>*</span></label>
+
+
+
+                                <textarea id="contact-message" name="message" rows="5" placeholder="Tell us how we can help..." required minlength="10" maxlength="1500"></textarea>
+
+
+
+                                <div class="message-meta"><small class="field-error" data-error-for="contact-message"></small><small><span id="message-count">0</span>/1500</small></div>
+
+
+
+                            </div>
+
+
+
+                        </div>
+
+
+
+                        <div class="contact-privacy-note"><i class="fas fa-shield-alt"></i><span>Please do not include passwords, payment details or other sensitive information.</span></div>
+
+
+
+                        <div id="contact-form-feedback" class="contact-feedback" role="status" aria-live="polite" hidden></div>
+
+
+
+                        <button class="contact-submit" type="submit"><i class="fas fa-paper-plane"></i> Review Message</button>
+
+
+
+                        <p class="contact-form-note">Your message will be securely submitted to ORGO and saved for the support team.</p>
+
+
+
+                    </form>
+
+
+
+                </div>
+
+
+
+                <aside class="contact-info-column">
+
+
+
+                    <div class="contact-info-card">
+
+
+
+                        <span class="contact-eyebrow">CONTACT INFORMATION</span>
+
+
+
+                        <h3>How can we help?</h3>
+
+
+
+                        <p>Choose the contact option that best matches your enquiry.</p>
+
+
+
+                        <div class="contact-info-item">
+
+
+
+                            <div class="contact-info-icon"><i class="fas fa-envelope"></i></div>
+
+
+
+                            <div><span>Email us</span><a href="mailto:orgo@gmail.com">orgo@gmail.com</a><small>For general enquiries and support</small></div>
+
+
+
+                        </div>
+
+
+
+                        <div class="contact-info-item">
+
+
+
+                            <div class="contact-info-icon"><i class="fas fa-location-dot"></i></div>
+
+
+
+                            <div><span>Our location</span><strong>Pune, Maharashtra, India</strong><small>ORGO Organic Farming</small></div>
+
+
+
+                        </div>
+
+
+
+                        <div class="contact-info-item">
+
+
+
+                            <div class="contact-info-icon"><i class="fas fa-users"></i></div>
+
+
+
+                            <div><span>Support team</span><strong>Farmer & Customer Help</strong><small>Help with platform-related questions</small></div>
+
+
+
+                        </div>
+
+
+
+                    </div>
+
+
+
+                    <!-- Responsive Google Map: general Pune area, not an exact office pin -->
+
+
+
+                    <section class="contact-map-card" aria-labelledby="contact-map-title">
+
+
+
+                        <div class="contact-map-heading">
+
+
+
+                            <div class="contact-info-icon"><i class="fas fa-map-location-dot" aria-hidden="true"></i></div>
+
+
+
+                            <div>
+
+
+
+                                <span class="contact-map-eyebrow">FIND US</span>
+
+
+
+                                <h3 id="contact-map-title">Explore Pune, Maharashtra</h3>
+
+
+
+                                <p>Map of the general Pune area. This is not an exact ORGO office pin.</p>
+
+
+
+                            </div>
+
+
+
+                        </div>
+
+
+
+                        <div class="contact-map-frame">
+
+
+
+                            <iframe
+
+
+
+                                title="Map showing Pune, Maharashtra, India"
+
+
+
+                                src="https://maps.google.com/maps?q=Pune%2C%20Maharashtra%2C%20India&output=embed"
+
+
+
+                                width="100%"
+
+
+
+                                height="100%"
+
+
+
+                                style="border:0; display:block;"
+
+
+
+                                loading="lazy"
+
+
+
+                                referrerpolicy="no-referrer-when-downgrade"
+
+
+
+                                allowfullscreen>
+
+
+
+                            </iframe>
+
+
+
+                        </div>
+
+
+
+                        <a class="contact-map-link" href="https://www\.google.com/maps/search/?api=1&query=Pune%2C%20Maharashtra%2C%20India" target="\_blank" rel="noopener noreferrer">
+
+
+
+                            <i class="fas fa-up-right-from-square" aria-hidden="true"></i> Open in Google Maps
+
+
+
+                        </a>
+
+
+
+                    </section>
+
+
+
+                </aside>
+
+
+
+            </div>
+
+
+
+        </section>
+
+
+
+    </main>
+
+
+
+    <!-- ==================================================
+
+
+
+         CLOSING SLOGAN — matches the Home page design
+
+
+
+         \\================================================== -->
+
+
+
+    <div class="slogo">
+
+
+
+        <div class="slogan">
+
+
+
+            <div class="content">
+
+
+
+                <div class="heading2">
+
+
+
+                    <h1>Growing a healthier future together</h1>
+
+
+
+                    <p>
+
+
+
+                        ORGO connects farmers and customers through organic farming information and fresh produce.
+
+
+
+                    </p>
+
+
+
+                    <a href="/html/farming-guide.html" class="btn btn-outline-white search_btn">
+
+
+
+                        Explore the Farming Guide
+
+
+
+                    </a>
+
+
+
+                </div>
+
+
+
+            </div>
+
+
+
+        </div>
+
+
+
+    </div>
+
+
+
+    <!-- Shared ORGO footer: intentionally matches Home page -->
+
+
+
+    <footer class="orgo-footer">
+
+
+
+				     <div class="ft">
+
+
+
+				         <div class="fter">
+
+
+
+				             <!-- Brand and Description -->
+
+
+
+				             <div class="s9">
+
+
+
+				                 <div class="logofooter">
+
+
+
+				                     <img src="/Images/logo.png"
+
+
+
+				                          alt="ORGO Logo"
+
+
+
+				                          class="footer-logo-img">
+
+
+
+				                     <span>ORGO</span>
+
+
+
+				                 </div>
+
+
+
+				                 <p>
+
+
+
+				                     Organic Farming Management Software connecting
+
+
+
+				                     farmers, customers and administrators through
+
+
+
+				                     one integrated platform.
+
+
+
+				                 </p>
+
+
+
+				                 <div class="footer-tagline">
+
+
+
+				                     Rooted in Nature, Nourishing Lives.
+
+
+
+				                 </div>
+
+
+
+				                 <div class="social-icons">
+
+
+
+				                     <a href="#" aria-label="Facebook">
+
+
+
+				                         <i class="fab fa-facebook-f"></i>
+
+
+
+				                     </a>
+
+
+
+				                     <a href="#" aria-label="Instagram">
+
+
+
+				                         <i class="fab fa-instagram"></i>
+
+
+
+				                     </a>
+
+
+
+				                     <a href="#" aria-label="Twitter">
+
+
+
+				                         <i class="fab fa-twitter"></i>
+
+
+
+				                     </a>
+
+
+
+				                     <a href="#" aria-label="YouTube">
+
+
+
+				                         <i class="fab fa-youtube"></i>
+
+
+
+				                     </a>
+
+
+
+				                 </div>
+
+
+
+				             </div>
+
+
+
+				             <!-- Best Category -->
+
+
+
+				             <div class="best-category">
+
+
+
+				                 <h2>Best Category</h2>
+
+
+
+				                 <ul>
+
+
+
+				                     <li>Fresh Fruits</li>
+
+
+
+				                     <li>Vegetables</li>
+
+
+
+				                     <li>Seeds</li>
+
+
+
+				                     <li>Agricultural Products</li>
+
+
+
+				                 </ul>
+
+
+
+				             </div>
+
+
+
+				             <!-- Important Links -->
+
+
+
+				             <div class="imp-links">
+
+
+
+				                 <h2>Important Links</h2>
+
+
+
+				                 <ul>
+
+
+
+				                     <li><a href="index.html#intro">Home</a></li>
+
+
+
+				                     <li><a href="index.html#about">About Us</a></li>
+
+
+
+				                     <li><a href="index.html#products">Our Products</a></li>
+
+
+
+				                     <li><a href="index.html#farming-guide">Farming Guide</a></li>
+
+
+
+				                     <li><a href="index.html#contact">Contact Us</a></li>
+
+
+
+				                 </ul>
+
+
+
+				             </div>
+
+
+
+				             <!-- Contact Us -->
+
+
+
+				             <div class="contact-us">
+
+
+
+				                 <h2>Contact Us</h2>
+
+
+
+				                 <ul>
+
+
+
+				                     <li>
+
+
+
+				                         <span>Platform:</span>
+
+
+
+				                         ORGO Organic Farming
+
+
+
+				                     </li>
+
+
+
+				                     <li>
+
+
+
+				                         <span>Email:</span>
+
+
+
+				                         orgo@gmail.com
+
+
+
+				                     </li>
+
+
+
+				                     <li>
+
+
+
+				                         <span>Location:</span>
+
+
+
+				                         Pune, Maharashtra
+
+
+
+				                     </li>
+
+
+
+				                     <li>
+
+
+
+				                         <span>Support:</span>
+
+
+
+				                         Farmer & Customer Help
+
+
+
+				                     </li>
+
+
+
+				                 </ul>
+
+
+
+				             </div>
+
+
+
+				         </div>
+
+
+
+				         <!-- Copyright -->
+
+
+
+				         <div class="copy">
+
+
+
+				             <hr>
+
+
+
+				             <p>
+
+
+
+				                 © 2026 <span>ORGO</span> —
+
+
+
+				                 Organic Farming Management Software.
+
+
+
+				                 All rights reserved.
+
+
+
+				             </p>
+
+
+
+				         </div>
+
+
+
+				     </div>
+
+
+
+				 </footer>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+    <script src="../js/commonnavbar.js"></script>
+
+    <script src="../js/home.js"></script>
+
+
+
+    <script src="../js/contactus.js"></script>
+
+
+
+</body>
+
+
+
+</html>

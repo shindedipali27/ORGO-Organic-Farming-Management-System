@@ -1,0 +1,1094 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="theme-color" content="#22262a">
+
+<title>My Account | ORGO</title>
+
+<!-- Font Awesome -->
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<link rel="stylesheet" href="../css/customer-profile.css">
+
+</head>
+
+<body class="orgo-account-page">
+
+<header class="orgo-header">
+
+  <div class="header-inner">
+
+    <a class="orgo-brand" href="/html/index.html" aria-label="ORGO Home">
+
+      <img class="profile-brand-logo" src="/Images/logo.png" alt="ORGO logo">
+
+      <span>ORGO</span>
+
+    </a>
+
+    <nav class="main-links" aria-label="Main navigation">
+
+      <a class="home-nav-link" href="/html/index.html">Home</a>
+
+      <a href="/html/aboutus.html">About Us</a>
+
+      <div class="nav-dropdown">
+
+        <button class="nav-dropdown-toggle" id="shopDropdownToggle" type="button" aria-expanded="false">Shop</button>
+
+        <div class="nav-dropdown-menu" id="shopDropdownMenu">
+
+          <a href="/html/fruits.html">Fruits</a>
+
+          <a href="/html/vegitables.html">Vegetables</a>
+
+          <a href="/html/seeds.html">Seeds</a>
+
+          <a href="/html/aggricultural.html">Agricultural Products</a>
+
+        </div>
+
+      </div>
+
+      <a href="/html/farming-guide.html">Farming Guide</a>
+
+      <a href="/html/contactus.html">Contact Us</a>
+
+    </nav>
+
+    <div class="header-search" id="profileSearchForm" role="search">
+
+      <button type="button" class="profile-search-toggle" id="profileSearchToggle" aria-expanded="false" aria-controls="profileSearchField">
+
+        <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i><span>Search</span>
+
+      </button>
+
+      <form class="profile-search-field" id="profileSearchField">
+
+        <input id="profileSearchInput" type="search" placeholder="Search products..." aria-label="Search products">
+
+        <button id="clearProfileSearch" type="button" aria-label="Clear search" hidden><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+
+        <button type="submit" class="search-submit" aria-label="Submit search"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+
+      </form>
+
+    </div>
+
+    <div class="header-actions">
+
+      <a class="header-pill" href="/html/shopingcard.html"><i class="fa-solid fa-basket-shopping" aria-hidden="true"></i><span>Cart</span><b id="cartCount">0</b></a>
+
+      <a class="header-pill" href="/html/wishlist.html"><i class="fa-solid fa-heart" aria-hidden="true"></i><span>Wishlist</span><b id="wishlistCount">0</b></a>
+
+      <div class="dropdown orgo-profile-dropdown">
+        <button class="btn navcontent orgo-profile-toggle account-pill" id="orgo-profile-toggle" type="button"
+                aria-expanded="false" aria-haspopup="true" aria-controls="orgo-profile-menu">
+          <span id="orgo-profile-label">Profile</span>
+          <i class="fas fa-user orgo-profile-fallback" id="orgo-profile-fallback" aria-hidden="true"></i>
+          <img class="orgo-profile-avatar d-none" id="orgo-profile-avatar" alt="Customer avatar">
+        </button>
+        <ul class="dropdown-menu dropdown-menu-end profile orgo-profile-menu" id="orgo-profile-menu" aria-label="Profile menu">
+          <li id="orgo-guest-login"><a class="dropdown-item btn-login" href="/html/customer-login.html"><i class="fas fa-sign-in-alt me-2" aria-hidden="true"></i>Login</a></li>
+          <li id="orgo-guest-customer-signup"><a class="dropdown-item btn-login" href="/html/customer-registration.html"><i class="fas fa-user-plus me-2" aria-hidden="true"></i>Customer Sign Up</a></li>
+          <li id="orgo-guest-farmer-signup"><a class="dropdown-item btn-login" href="/html/farmer-registration.html"><i class="fas fa-tractor me-2" aria-hidden="true"></i>Farmer Sign Up</a></li>
+          <li id="orgo-account-link" class="d-none"><a class="dropdown-item" id="orgo-account-anchor" href="/html/customer-profile.html"><i class="fas fa-id-card me-2" aria-hidden="true"></i>My Profile</a></li>
+          <li id="orgo-farmer-profile-link" class="d-none"><a class="dropdown-item" id="orgo-farmer-profile-anchor" href="/html/farmer-profile.html"><i class="fas fa-id-card me-2" aria-hidden="true"></i>My Profile</a></li>
+          <li id="orgo-orders-link" class="d-none"><a class="dropdown-item" id="orgo-orders-anchor" href="/html/my-orders.html"><i class="fas fa-box me-2" aria-hidden="true"></i>My Orders</a></li>
+          <li id="orgo-dashboard-link" class="d-none"><a class="dropdown-item" id="orgo-dashboard-anchor" href="#"><i class="fas fa-gauge-high me-2" aria-hidden="true"></i><span id="orgo-dashboard-label">Dashboard</span></a></li>
+          <li id="orgo-profile-divider" class="d-none"><hr class="dropdown-divider"></li>
+          <li id="orgo-logout-row" class="d-none"><button type="button" class="dropdown-item orgo-logout-item" id="orgo-logout-button"><i class="fas fa-right-from-bracket me-2" aria-hidden="true"></i>Logout</button></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle navigation" aria-expanded="false" type="button"><i class="fa-solid fa-bars" aria-hidden="true"></i></button>
+
+  </div>
+
+  <div class="mobile-nav" id="mobileNav">
+
+    <a href="/html/index.html">Home</a><a href="/html/aboutus.html">About Us</a>
+
+    <button type="button" id="mobileShopToggle" aria-expanded="false">Shop</button>
+
+    <div class="mobile-shop-menu" id="mobileShopMenu"><a href="/html/fruits.html">Fruits</a><a href="/html/vegitables.html">Vegetables</a><a href="/html/seeds.html">Seeds</a><a href="/html/aggricultural.html">Agricultural Products</a></div>
+
+    <a href="/html/farming-guide.html">Farming Guide</a><a href="/html/contactus.html">Contact Us</a>
+
+  </div>
+
+</header>
+
+<main class="account-shell">
+
+<div class="breadcrumb-line">
+
+<a href="/html/index.html">
+
+<i class="fa-solid fa-arrow-left">
+
+</i> Back to ORGO</a>
+
+<span>My Account <i class="fa-solid fa-chevron-right">
+
+</i> Account Overview</span>
+
+</div>
+
+<div class="account-grid">
+
+<aside class="account-sidebar">
+
+<div class="sidebar-profile">
+
+<div class="sidebar-avatar" id="sidebarAvatar">C</div>
+
+<h2 id="sidebarName">Customer</h2>
+
+<p id="sidebarEmail">Loading account...</p>
+
+<span class="role-badge">
+
+<i class="fa-solid fa-crown">
+
+</i> <span id="sidebarRole">CUSTOMER</span>
+
+</span>
+
+</div>
+
+<nav class="account-menu" aria-label="Account menu">
+
+<button class="menu-item active" data-view="overview">
+
+<i class="fa-solid fa-house">
+
+</i>
+
+<span>Account Overview</span>
+
+</button>
+
+<button class="menu-item" data-view="personal">
+
+<i class="fa-regular fa-user">
+
+</i>
+
+<span>Personal Information</span>
+
+</button>
+
+<button class="menu-item" data-view="orders">
+
+<i class="fa-solid fa-box">
+
+</i>
+
+<span>My Orders</span>
+
+</button>
+
+<button class="menu-item" data-view="wishlist">
+
+<i class="fa-regular fa-heart">
+
+</i>
+
+<span>My Wishlist</span>
+
+</button>
+
+<button class="menu-item" data-view="addresses">
+
+<i class="fa-solid fa-location-dot">
+
+</i>
+
+<span>Saved Addresses</span>
+
+</button>
+
+<button class="menu-item" data-view="settings">
+
+<i class="fa-solid fa-gear">
+
+</i>
+
+<span>Account Settings</span>
+
+</button>
+
+</nav>
+
+<div class="support-card">
+
+<span class="support-icon">
+
+<i class="fa-solid fa-headset">
+
+</i>
+
+</span>
+
+<div>
+
+<strong>Need help?</strong>
+
+<p>We're here to help you.</p>
+
+<a href="/html/contactus.html">Contact ORGO <i class="fa-solid fa-arrow-right">
+
+</i>
+
+</a>
+
+</div>
+
+</div>
+
+<button class="logout-button" id="logoutSidebar" type="button">
+
+<i class="fa-solid fa-right-from-bracket">
+
+</i> Logout</button>
+
+</aside>
+
+<section class="account-main">
+
+<section class="welcome-banner">
+
+<div class="welcome-avatar" id="welcomeAvatar">C</div>
+
+<div class="welcome-text">
+
+<span class="eyebrow">WELCOME TO ORGO</span>
+
+<h1>Hello, <span id="welcomeName">Customer</span>!</h1>
+
+<p>Manage your account and enjoy fresh, organic choices.</p>
+
+</div>
+
+<div class="welcome-benefits">
+
+<div>
+
+<span>
+
+<i class="fa-solid fa-leaf">
+
+</i>
+
+</span> Fresh &amp; Organic Products</div>
+
+<div>
+
+<span>
+
+<i class="fa-solid fa-tractor">
+
+</i>
+
+</span> Support Farmers</div>
+
+<div>
+
+<span>
+
+<i class="fa-regular fa-heart">
+
+</i>
+
+</span> Healthy Living</div>
+
+</div>
+
+<div class="banner-sprout">
+
+<i class="fa-solid fa-seedling">
+
+</i>
+
+</div>
+
+</section>
+
+<div id="profileMessage" class="profile-message" role="status" hidden>
+
+</div>
+
+<section class="stat-grid">
+
+<button class="stat-card" data-open-view="orders">
+
+<span class="stat-icon stat-green">
+
+<i class="fa-solid fa-cart-shopping">
+
+</i>
+
+</span>
+
+<span class="stat-info">
+
+<strong id="orderStat">0</strong>
+
+<span>Total Orders</span>
+
+<small>View Orders <i class="fa-solid fa-arrow-right">
+
+</i>
+
+</small>
+
+</span>
+
+</button>
+
+<button class="stat-card" data-open-view="wishlist">
+
+<span class="stat-icon stat-pink">
+
+<i class="fa-solid fa-heart">
+
+</i>
+
+</span>
+
+<span class="stat-info">
+
+<strong id="wishlistStat">3</strong>
+
+<span>Wishlist Items</span>
+
+<small>View Wishlist <i class="fa-solid fa-arrow-right">
+
+</i>
+
+</small>
+
+</span>
+
+</button>
+
+<button class="stat-card" data-open-view="addresses">
+
+<span class="stat-icon stat-blue">
+
+<i class="fa-solid fa-location-dot">
+
+</i>
+
+</span>
+
+<span class="stat-info">
+
+<strong id="addressStat">0</strong>
+
+<span>Saved Addresses</span>
+
+<small>Manage Addresses <i class="fa-solid fa-arrow-right">
+
+</i>
+
+</small>
+
+</span>
+
+</button>
+
+<button class="stat-card" data-open-view="personal">
+
+<span class="stat-icon stat-orange">
+
+<i class="fa-solid fa-user">
+
+</i>
+
+</span>
+
+<span class="stat-info">
+
+<strong id="accountTypeStat">Customer</strong>
+
+<span>Account Type</span>
+
+<small>View Details <i class="fa-solid fa-arrow-right">
+
+</i>
+
+</small>
+
+</span>
+
+</button>
+
+</section>
+
+<section class="account-view active" id="view-overview">
+
+<!-- Repeated overview shortcut cards removed; sidebar and stats already provide these links/counts. -->
+
+<div class="white-panel personal-summary">
+
+<div class="panel-title-row">
+
+<div>
+
+<h2>Personal Information</h2>
+
+<p>Your registered customer details</p>
+
+</div>
+
+<button class="outline-action" data-open-view="personal">
+
+<i class="fa-solid fa-pen">
+
+</i> Edit Details</button>
+
+</div>
+
+<div class="detail-grid">
+
+<div class="detail-item">
+
+<span class="detail-symbol">
+
+<i class="fa-solid fa-user">
+
+</i>
+
+</span>
+
+<div>
+
+<small>Full Name</small>
+
+<strong id="overviewName">Loading...</strong>
+
+</div>
+
+</div>
+
+<div class="detail-item">
+
+<span class="detail-symbol">
+
+<i class="fa-regular fa-envelope">
+
+</i>
+
+</span>
+
+<div>
+
+<small>Email Address</small>
+
+<strong id="overviewEmail">Loading...</strong>
+
+</div>
+
+</div>
+
+<div class="detail-item">
+
+<span class="detail-symbol">
+
+<i class="fa-solid fa-phone">
+
+</i>
+
+</span>
+
+<div>
+
+<small>Mobile Number</small>
+
+<strong id="overviewMobile">Not provided</strong>
+
+</div>
+
+</div>
+
+<div class="detail-item">
+
+<span class="detail-symbol">
+
+<i class="fa-solid fa-user-shield">
+
+</i>
+
+</span>
+
+<div>
+
+<small>Account Role</small>
+
+<strong id="overviewRole">CUSTOMER</strong>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="organic-note">
+
+<span>
+
+<i class="fa-solid fa-leaf">
+
+</i>
+
+</span>
+
+<div>
+
+<strong>Rooted in Nature, Nourishing Lives</strong>
+
+<p>Thank you for being part of the ORGO organic community. Together we support farmers and build a healthier future.</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="account-view" id="view-personal">
+
+<div class="white-panel">
+
+<div class="panel-title-row">
+
+<div>
+
+<h2>Personal Information</h2>
+
+<p>Your registered customer details</p>
+
+</div>
+
+<span class="active-status">
+
+<i class="fa-solid fa-shield-halved">
+
+</i> Secure account</span>
+
+</div>
+
+<div class="detail-grid">
+
+<div class="detail-item">
+
+<span class="detail-symbol">
+
+<i class="fa-solid fa-user">
+
+</i>
+
+</span>
+
+<div>
+
+<small>Full Name</small>
+
+<strong id="personalName">Loading...</strong>
+
+</div>
+
+</div>
+
+<div class="detail-item">
+
+<span class="detail-symbol">
+
+<i class="fa-regular fa-envelope">
+
+</i>
+
+</span>
+
+<div>
+
+<small>Email Address</small>
+
+<strong id="personalEmail">Loading...</strong>
+
+</div>
+
+</div>
+
+<div class="detail-item">
+
+<span class="detail-symbol">
+
+<i class="fa-solid fa-phone">
+
+</i>
+
+</span>
+
+<div>
+
+<small>Mobile Number</small>
+
+<strong id="personalMobile">Not provided</strong>
+
+</div>
+
+</div>
+
+<div class="detail-item">
+
+<span class="detail-symbol">
+
+<i class="fa-solid fa-user-shield">
+
+</i>
+
+</span>
+
+<div>
+
+<small>Account Role</small>
+
+<strong id="personalRole">CUSTOMER</strong>
+
+</div>
+
+</div>
+
+</div>
+
+<p class="info-note">
+
+<i class="fa-solid fa-circle-info">
+
+</i> Details come from your signed-in account. Editing requires a profile-update API.</p>
+
+</div>
+
+</section>
+
+<section class="account-view" id="view-orders">
+
+<div class="white-panel empty-state">
+
+<span class="empty-icon stat-orange">
+
+<i class="fa-solid fa-box-open">
+
+</i>
+
+</span>
+
+<h2>Your orders will appear here</h2>
+
+<p>Order history and delivery tracking will appear when the customer orders API is connected.</p>
+
+<a class="primary-action" href="Product.html">
+
+<i class="fa-solid fa-leaf">
+
+</i> Explore Products</a>
+
+</div>
+
+</section>
+
+<section class="account-view" id="view-wishlist">
+
+<div class="white-panel empty-state">
+
+<span class="empty-icon stat-pink">
+
+<i class="fa-regular fa-heart">
+
+</i>
+
+</span>
+
+<h2>Your wishlist</h2>
+
+<p>Saved products will appear here when wishlist data is connected to your ORGO account.</p>
+
+<a class="primary-action" href="Product.html">
+
+<i class="fa-solid fa-leaf">
+
+</i> Browse Products</a>
+
+</div>
+
+</section>
+
+<section class="account-view" id="view-addresses">
+
+<div class="white-panel empty-state">
+
+<span class="empty-icon stat-blue">
+
+<i class="fa-solid fa-location-dot">
+
+</i>
+
+</span>
+
+<h2>Saved Addresses</h2>
+
+<p>Delivery addresses will appear here when address management is connected to the backend.</p>
+
+</div>
+
+</section>
+
+<section class="account-view" id="view-settings">
+
+<div class="white-panel">
+
+<div class="panel-title-row">
+
+<div>
+
+<h2>Account Settings</h2>
+
+<p>Manage your ORGO account session</p>
+
+</div>
+
+</div>
+
+<div class="settings-row">
+
+<span class="settings-symbol">
+
+<i class="fa-solid fa-shield-halved">
+
+</i>
+
+</span>
+
+<div>
+
+<strong>Signed-in account</strong>
+
+<p id="settingsEmail">Loading account...</p>
+
+</div>
+
+</div>
+
+<div class="settings-row">
+
+<span class="settings-symbol danger">
+
+<i class="fa-solid fa-right-from-bracket">
+
+</i>
+
+</span>
+
+<div class="settings-copy">
+
+<strong>Logout from ORGO</strong>
+
+<p>End your current signed-in session.</p>
+
+</div>
+
+<button class="danger-action" id="logoutSettings" type="button">Logout</button>
+
+</div>
+
+</div>
+
+</section>
+
+</section>
+
+</div>
+
+</main>
+
+<!-- ==================================================
+
+     CLOSING SLOGAN
+
+     \\\\================================================== -->
+
+	 <!-- Slogan Section -->
+
+	 <div class="slogo">
+
+	     <div class="slogan">
+
+	         <div class="content">
+
+	             <div class="heading2">
+
+	                 <h1>GROWING A HEALTHIER FUTURE TOGETHER</h1>
+
+	                 <p>
+
+	                     ORGO connects farmers, customers and administrators
+
+	                     through one integrated organic farming management
+
+	                     platform. Discover fresh produce and support
+
+	                     sustainable agriculture.
+
+	                 </p>
+
+	                 <a href="#products"
+
+	                    class="btn btn-outline-white search_btn">
+
+	                     Discover More
+
+	                 </a>
+
+	             </div>
+
+	         </div>
+
+	     </div>
+
+	 </div>
+
+	 <!-- Footer Section -->
+
+	 <footer class="orgo-footer">
+
+	     <div class="ft">
+
+	         <div class="fter">
+
+	             <!-- Brand and Description -->
+
+	             <div class="s9">
+
+	                 <div class="logofooter">
+
+	                     <img src="/Images/logo.png"
+
+	                          alt="ORGO Logo"
+
+	                          class="footer-logo-img">
+
+	                     <span>ORGO</span>
+
+	                 </div>
+
+	                 <p>
+
+	                     Organic Farming Management Software connecting
+
+	                     farmers, customers and administrators through
+
+	                     one integrated platform.
+
+	                 </p>
+
+	                 <div class="footer-tagline">
+
+	                     Rooted in Nature, Nourishing Lives.
+
+	                 </div>
+
+	                 <div class="social-icons">
+
+	                     <a href="#" aria-label="Facebook">
+
+	                         <i class="fab fa-facebook-f"></i>
+
+	                     </a>
+
+	                     <a href="#" aria-label="Instagram">
+
+	                         <i class="fab fa-instagram"></i>
+
+	                     </a>
+
+	                     <a href="#" aria-label="Twitter">
+
+	                         <i class="fab fa-twitter"></i>
+
+	                     </a>
+
+	                     <a href="#" aria-label="YouTube">
+
+	                         <i class="fab fa-youtube"></i>
+
+	                     </a>
+
+	                 </div>
+
+	             </div>
+
+	             <!-- Best Category -->
+
+	             <div class="best-category">
+
+	                 <h2>Best Category</h2>
+
+	                 <ul>
+
+	                     <li>Fresh Fruits</li>
+
+	                     <li>Vegetables</li>
+
+	                     <li>Seeds</li>
+
+	                     <li>Agricultural Products</li>
+
+	                 </ul>
+
+	             </div>
+
+	             <!-- Important Links -->
+
+	             <div class="imp-links">
+
+	                 <h2>Important Links</h2>
+
+	                 <ul>
+
+	                     <li><a href="/html/index.html#intro">Home</a></li>
+
+	                     <li><a href="/html/index.html#about">About Us</a></li>
+
+	                     <li><a href="/html/index.html#products">Our Products</a></li>
+
+	                     <li><a href="/html/index.html#farming-guide">Farming Guide</a></li>
+
+	                     <li><a href="/html/index.html#contact">Contact Us</a></li>
+
+	                 </ul>
+
+	             </div>
+
+	             <!-- Contact Us -->
+
+	             <div class="contact-us">
+
+	                 <h2>Contact Us</h2>
+
+	                 <ul>
+
+	                     <li>
+
+	                         <span>Platform:</span>
+
+	                         ORGO Organic Farming
+
+	                     </li>
+
+	                     <li>
+
+	                         <span>Email:</span>
+
+	                         orgo\@gmail.com
+
+	                     </li>
+
+	                     <li>
+
+	                         <span>Location:</span>
+
+	                         Pune, Maharashtra
+
+	                     </li>
+
+	                     <li>
+
+	                         <span>Support:</span>
+
+	                         Farmer & Customer Help
+
+	                     </li>
+
+	                 </ul>
+
+	             </div>
+
+	         </div>
+
+	         <!-- Copyright -->
+
+	         <div class="copy">
+
+	             <hr>
+
+	             <p>
+
+	                 © 2026 <span>ORGO</span> —
+
+	                 Organic Farming Management Software.
+
+	                 All rights reserved.
+
+	             </p>
+
+	         </div>
+
+	     </div>
+
+	 </footer>
+
+<script src="../js/customer-profile.js?v=3"></script>
+
+
+<script>
+/* Home-style profile dropdown behavior for the Customer Profile header */
+(() => {
+  const toggle = document.getElementById("orgo-profile-toggle");
+  const menu = document.getElementById("orgo-profile-menu");
+  if (!toggle || !menu) return;
+
+  const closeMenu = () => {
+    menu.classList.remove("show");
+    toggle.setAttribute("aria-expanded", "false");
+  };
+
+  toggle.addEventListener("click", (event) => {
+    event.preventDefault();
+    event.stopPropagation();
+    const isOpen = menu.classList.toggle("show");
+    toggle.setAttribute("aria-expanded", String(isOpen));
+  });
+
+  document.addEventListener("click", (event) => {
+    if (!menu.contains(event.target) && !toggle.contains(event.target)) closeMenu();
+  });
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") {
+      closeMenu();
+      toggle.focus();
+    }
+  });
+})();
+</script>
+
+<script src="/js/commonnavbar.js"></script>
+
+</body>
+
+</html>

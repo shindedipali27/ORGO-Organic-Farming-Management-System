@@ -1,0 +1,1036 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+            <meta charset="UTF-8">
+
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+            <meta name="description" content="ORGO connects organic farmers and customers through farm management, organic products and healthy food choices.">
+
+            <title>ORGO | Organic Farming Management</title>
+
+            <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+            <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+            <link rel="stylesheet" href="../css/home.css">
+
+</head>
+
+<body>
+
+            <!-- NAVBAR -->
+
+            <nav class="navbar navbar-expand-lg nav fixed-top">
+
+                <div class="container-fluid">
+
+                    <a class="navbar-brand navcontent" href="/html/index.html">
+
+                        <img src="/Images/logo.png" alt="ORGO logo" id="logo">
+
+                        <span>ORGO</span>
+
+                    </a>
+
+                    <button class="navbar-toggler" type="button"
+
+                        data-bs-toggle="collapse" data-bs-target="#mainNavbar"
+
+                        aria-controls="mainNavbar" aria-expanded="false"
+
+                        aria-label="Toggle navigation">
+
+                        <i class="fas fa-bars"></i>
+
+                    </button>
+
+                    <div class="collapse navbar-collapse" id="mainNavbar">
+
+                        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+                            <li class="nav-item navli">
+
+                                <a class="nav-link navcontent active" href="/html/index.html">Home</a>
+
+                            </li>
+
+                            <li class="nav-item navli">
+
+                                <a class="nav-link navcontent" href="/html/aboutus.html">About Us</a>
+
+                            </li>
+
+                            <li class="nav-item dropdown navli">
+
+                                <a class="nav-link navcontent dropdown-toggle" href="#products"
+
+                                    role="button" data-bs-toggle="dropdown">Shop</a>
+
+                                <ul class="dropdown-menu profile">
+
+                                    <li><a class="dropdown-item btn-login" href="/html/fruits.html">Fruits</a></li>
+
+                                    <li><a class="dropdown-item btn-login" href="/html/vegitables.html">Vegetables</a></li>
+
+                                    <li><a class="dropdown-item btn-login" href="/html/seeds.html">Seeds</a></li>
+
+                                    <li><a class="dropdown-item btn-login" href="/html/aggricultural.html">Agricultural Products</a></li>
+
+                                </ul>
+
+                            </li>
+
+                            <li class="nav-item navli">
+
+                                <a class="nav-link navcontent" href="/html/farming-guide.html">Farming Guide</a>
+
+                            </li>
+
+                            <li class="nav-item navli">
+
+                                <a class="nav-link navcontent" href="/html/contactus.html">Contact Us</a>
+
+                            </li>
+
+                        </ul>
+
+                        <div class="nav-actions">
+
+                            <!-- Search stays in the existing navbar, immediately before Cart/Wishlist/Profile. -->
+
+                            <button type="button" class="btn btn-outline-success search_btn" id="search-toggle">
+
+                                <i class="fas fa-search" aria-hidden="true"></i> Search
+
+                            </button>
+
+                            <button type="button" class="btn wishlist" id="cart-button" data-customer-only="true">
+
+                                <i class="fas fa-shopping-basket"></i>
+
+                                Cart <span id="cart-count">0</span>
+
+                            </button>
+
+                            <button type="button" class="btn wishlist wishlist-nav-button"
+
+                                id="open-wishlist" aria-label="Open wishlist" data-customer-only="true">
+
+                                <i class="fas fa-heart"></i>
+
+                                Wishlist <span id="wishlist-count">0</span>
+
+                            </button>
+
+                            <div class="dropdown">
+
+                                <button class="btn navcontent orgo-profile-toggle" id="orgo-profile-toggle" type="button"
+
+                                    data-bs-toggle="dropdown" aria-expanded="false">
+
+                                    <span id="orgo-profile-label">Profile</span>
+
+                                    <i class="fas fa-user orgo-profile-fallback" id="orgo-profile-fallback" aria-hidden="true"></i>
+
+                                    <img class="orgo-profile-avatar d-none" id="orgo-profile-avatar" alt="Customer avatar">
+
+                                </button>
+
+                                <ul class="dropdown-menu dropdown-menu-end profile" id="orgo-profile-menu">
+
+                                    <li id="orgo-guest-login"><a class="dropdown-item btn-login" href="/html/customer-login.html"><i class="fas fa-sign-in-alt me-2" aria-hidden="true"></i>Login</a></li>
+
+                                    <li id="orgo-guest-customer-signup"><a class="dropdown-item btn-login" href="/html/customer-registration.html"><i class="fas fa-user-plus me-2" aria-hidden="true"></i>Customer Sign Up</a></li>
+
+                                    <li id="orgo-guest-farmer-signup"><a class="dropdown-item btn-login" href="/html/farmer-registration.html"><i class="fas fa-tractor me-2" aria-hidden="true"></i>Farmer Sign Up</a></li>
+
+
+                                    <li id="orgo-account-link" class="d-none"><a class="dropdown-item" id="orgo-account-anchor" href="/html/customer-profile.html"><i class="fas fa-id-card me-2" aria-hidden="true"></i>My Profile</a></li>
+
+                                    <li id="orgo-farmer-profile-link" class="d-none"><a class="dropdown-item" id="orgo-farmer-profile-anchor" href="/html/farmer-profile.html"><i class="fas fa-id-card me-2" aria-hidden="true"></i>My Profile</a></li>
+
+                                    <li id="orgo-orders-link" class="d-none"><a class="dropdown-item" id="orgo-orders-anchor" href="/html/my-orders.html"><i class="fas fa-box me-2" aria-hidden="true"></i>My Orders</a></li>
+
+                                    <li id="orgo-dashboard-link" class="d-none"><a class="dropdown-item" id="orgo-dashboard-anchor" href="#"><i class="fas fa-gauge-high me-2" aria-hidden="true"></i><span id="orgo-dashboard-label">Dashboard</span></a></li>
+
+                                    <li id="orgo-profile-divider" class="d-none"><hr class="dropdown-divider"></li>
+                                    <li id="orgo-logout-row" class="d-none"><button type="button" class="dropdown-item orgo-logout-item" id="orgo-logout-button"><i class="fas fa-right-from-bracket me-2" aria-hidden="true"></i>Logout</button></li>
+
+                                </ul>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </nav>
+
+            <!-- CART MODAL -->
+
+            <div id="modal-container" class="cart-modal" aria-hidden="true">
+
+                <div class="cart-dialog" role="dialog" aria-modal="true"
+
+                    aria-labelledby="cart-title">
+
+                    <div class="cart-heading">
+
+                        <h3 id="cart-title">
+
+                            <i class="fas fa-shopping-basket"></i> Your Cart
+
+                        </h3>
+
+                        <button type="button" id="closebtn" aria-label="Close cart">×</button>
+
+                    </div>
+
+                    <ul id="cart-items" class="list-group list-group-flush"></ul>
+
+                    <div class="cart-summary">
+
+                        <strong>Total: <span id="total-price">₹0.00</span></strong>
+
+                        <a class="btn btn-success" href="/html/shopingcard.html">
+
+                            Continue to Cart / Checkout
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- HERO IMAGE SLIDER -->
+
+            <section class="hero-section" aria-label="Welcome to ORGO">
+
+                <div class="slider-container">
+
+                    <img src="/Images/slider1.jpg" alt="Organic farming field" class="slide slide-1">
+
+                    <img src="/Images/slider2.jpg" alt="Healthy crops growing on a farm" class="slide slide-2">
+
+                    <img src="/Images/slider3.jpg" alt="Fresh farm produce" class="slide slide-3">
+
+                    <img src="/Images/slider4.jpg" alt="Agricultural fields" class="slide slide-4">
+
+                    <img src="/Images/slider5.jpg" alt="Natural farming" class="slide slide-5">
+
+                </div>
+
+                <div class="hero-overlay"></div>
+
+                <div class="hero-content">
+
+                    <p class="hero-label">WELCOME TO ORGO</p>
+
+                    <h1>WELCOME TO ORGANIC FARMING</h1>
+
+                    <h2>Rooted in Nature, Nourishing Lives</h2>
+
+                    <p>
+
+                        Discover farm produce, support farmers and choose a healthier
+
+                        way of living.
+
+                    </p>
+
+                    <div class="hero-actions">
+
+                        <a href="#products" class="hero-btn">Explore Products</a>
+
+                        <a href="/html/aboutus.html" class="hero-btn hero-btn-outline">
+
+                            Discover ORGO
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <a class="hero-scroll" href="#intro" aria-label="Scroll to introduction">
+
+                    <i class="fas fa-chevron-down"></i>
+
+                </a>
+
+            </section>
+
+            <main>
+
+                <!-- INTRODUCTION -->
+
+                <section class="homeheading section-wrap" id="intro">
+
+                    <span class="eyebrow">FARM TO FAMILY</span>
+
+                    <h2>WELCOME TO ORGANIC FARMING</h2>
+
+                    <h3>“Rooted in Nature, Nourishing Lives: Join Our Organic Oasis!”</h3>
+
+                    <p>
+
+                        ORGO brings farmers and customers closer through farm and crop
+
+                        management, organic products, online orders and practical organic
+
+                        farming guidance.
+
+                    </p>
+
+                </section>
+
+                <!-- SERVICES WE OFFER -->
+
+                <section class="servcontainer section-wrap" id="services">
+
+                    <div class="section-heading">
+
+                        <p>WHAT WE DO</p>
+
+                        <h2>SERVICES WE OFFER</h2>
+
+                        <span>Supporting healthy food choices and the farming community.</span>
+
+                    </div>
+
+                    <div class="service-grid">
+
+                        <article class="service-card">
+
+                            <div class="service-card-image">
+
+                                <img src="/Images/service1.jpg" alt="Fresh vegetables">
+
+                            </div>
+
+                            <div class="service-card-body">
+
+                                <h3>Fresh Vegetables</h3>
+
+                                <p>Explore fresh vegetables and everyday farm produce.</p>
+
+                                <a href="/html/vegitables.html">
+
+                                    Explore Vegetables <i class="fas fa-arrow-right"></i>
+
+                                </a>
+
+                            </div>
+
+                        </article>
+
+                        <article class="service-card">
+
+                            <div class="service-card-image">
+
+                                <img src="/Images/service2.jpg" alt="Agricultural products">
+
+                            </div>
+
+                            <div class="service-card-body">
+
+                                <h3>Agricultural Products</h3>
+
+                                <p>Discover useful agricultural products and farm produce.</p>
+
+                                <a href="/html/aggricultural.html">
+
+                                    Explore Products <i class="fas fa-arrow-right"></i>
+
+                                </a>
+
+                            </div>
+
+                        </article>
+
+                        <article class="service-card">
+
+                            <div class="service-card-image">
+
+                                <img src="/Images/service3.jpg" alt="Organic products">
+
+                            </div>
+
+                            <div class="service-card-body">
+
+                                <h3>Organic Products</h3>
+
+                                <p>Browse products and learn about their organic status.</p>
+
+                                <a href="#products">
+
+                                    Shop Now <i class="fas fa-arrow-right"></i>
+
+                                </a>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                </section>
+
+                <!-- WHY CHOOSE US -->
+
+                <section class="card-why-us section-wrap">
+
+                    <div class="why-us-image">
+
+                        <img src="/Images/why-us.jpg" alt="Farmers and organic farming">
+
+                    </div>
+
+                    <div class="why-us-content">
+
+                        <p class="why-label">WHY CHOOSE US</p>
+
+                        <h2>Connecting Farmers with Fresh Food and Better Choices</h2>
+
+                        <div class="why-item">
+
+                            <h3><i class="fas fa-leaf"></i> Farm-focused</h3>
+
+                            <p>Farmers can manage farm details, crops, products and available stock.</p>
+
+                        </div>
+
+                        <div class="why-item">
+
+                            <h3><i class="fas fa-seedling"></i> Informed choices</h3>
+
+                            <p>Customers can browse product details, prices, categories and farmer information when available.</p>
+
+                        </div>
+
+                        <div class="why-item">
+
+                            <h3><i class="fas fa-handshake"></i> One connected flow</h3>
+
+                            <p>Product discovery, cart, orders, delivery status and reviews belong to one connected software journey.</p>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+                <!-- PRODUCTS SECTION -->
+
+                <section class="products section-wrap" id="products">
+
+                    <div class="section-heading">
+
+                        <p>FROM OUR FARM COMMUNITY</p>
+
+                        <h2>OUR PRODUCTS</h2>
+
+                        <span>Discover fresh farm produce and organic products for your everyday needs.</span>
+
+                    </div>
+
+                    <!-- PRODUCT SEARCH AND FILTERS -->
+
+                    <div class="product-toolbar" aria-label="Product search and filters">
+
+                        <label for="product-search">Find a product</label>
+
+                        <input id="product-search" type="search"
+
+                            placeholder="Search products by name..."
+
+                            aria-label="Search products by name">
+
+                        <select id="category-filter" aria-label="Filter by category">
+
+                            <option value="">All categories</option>
+
+                            <option value="fruit">Fruits</option>
+
+                            <option value="vegetable">Vegetables</option>
+
+                            <option value="seed">Seeds</option>
+
+                            <option value="agricultural">Agricultural Products</option>
+
+                            <option value="organic">Organic Products</option>
+
+                        </select>
+
+                        <input id="farmer-filter" type="search"
+
+                            placeholder="Farmer / location"
+
+                            aria-label="Filter by farmer or location">
+
+                        <select id="price-filter" aria-label="Filter by maximum price">
+
+                            <option value="">Any price</option>
+
+                            <option value="50">Up to ₹50</option>
+
+                            <option value="100">Up to ₹100</option>
+
+                            <option value="150">Up to ₹150</option>
+
+                            <option value="250">Up to ₹250</option>
+
+                            <option value="500">Up to ₹500</option>
+
+                        </select>
+
+                        <select id="organic-filter" aria-label="Filter by organic status">
+
+                            <option value="">Any status</option>
+
+                            <option value="organic">Organic only</option>
+
+                            <option value="non-organic">Non-organic / unspecified</option>
+
+                        </select>
+
+                        <select id="rating-filter" aria-label="Filter by minimum rating">
+
+                            <option value="">Any rating</option>
+
+                            <option value="4">4 stars & above</option>
+
+                            <option value="3">3 stars & above</option>
+
+                        </select>
+
+                        <span id="product-status" aria-live="polite">
+
+                            Loading products from the ORGO backend...
+
+                        </span>
+
+                    </div>
+
+                    <!-- PRODUCT CARDS -->
+
+                    <div class="main" id="product-list" aria-live="polite"></div>
+
+                    <p class="api-note" id="api-note" aria-live="polite">
+
+                        Product information is loaded directly from the ORGO backend.
+
+                    </p>
+
+                </section>
+
+       <!-- ==================================================
+
+                PLATFORM FEATURES: FARMER, CUSTOMER AND ADMIN
+
+                \\\\\\\\================================================== -->
+
+           <section class="feature-section section-wrap" id="platform-roles">
+
+               <div class="section-heading">
+
+                   <p>ORGO PLATFORM</p>
+
+                   <h2>ONE PLATFORM, THREE EXPERIENCES</h2>
+
+                   <span>Choose the experience that matches your role.</span>
+
+               </div>
+
+               <div class="feature-grid">
+
+                   <!-- FARMER CARD -->
+
+                   <article class="feature-card">
+
+                       <i class="fas fa-tractor" aria-hidden="true"></i>
+
+                       <h3>For Farmers</h3>
+
+                       <p>
+
+                           Manage your farm profile, crops, organic products,
+
+                           stock, incoming orders and earnings.
+
+                       </p>
+
+                       <a href="/html/farmer-registration.html">
+
+                           Farmer Registration
+
+                           <i class="fas fa-arrow-right" aria-hidden="true"></i>
+
+                       </a>
+
+                   </article>
+
+                   <!-- CUSTOMER CARD -->
+
+                   <article class="feature-card">
+
+                       <i class="fas fa-shopping-basket" aria-hidden="true"></i>
+
+                       <h3>For Customers</h3>
+
+                       <p>
+
+                           Discover farm products, save favourites, shop securely
+
+                           and track your orders through delivery.
+
+                       </p>
+
+                       <a href="/html/customer-registration.html">
+
+                           Customer Registration
+
+                           <i class="fas fa-arrow-right" aria-hidden="true"></i>
+
+                       </a>
+
+                   </article>
+
+                   <!-- ADMIN CARD -->
+
+                   <article class="feature-card">
+
+                       <i class="fas fa-user-shield" aria-hidden="true"></i>
+
+                       <h3>For Admin</h3>
+
+                       <p>
+
+                           Review farmer and product submissions, manage users,
+
+                           monitor orders and view platform reports.
+
+                       </p>
+
+                       <a href="/html/admin-login.html">
+
+                           Admin / Account Login
+
+                           <i class="fas fa-arrow-right" aria-hidden="true"></i>
+
+                       </a>
+
+                   </article>
+
+               </div>
+
+           </section>
+
+           <!-- ==================================================
+
+                ORGANIC FARMING GUIDE
+
+                \\\\\\\\================================================== -->
+
+           <section class="guide-section section-wrap" id="farming-guide">
+
+               <div class="guide-content">
+
+                   <p class="eyebrow">GROW NATURALLY</p>
+
+                   <h2>Organic Farming Guide</h2>
+
+                   <p>
+
+                       Build healthier soil and crops with practical guidance
+
+                       on organic methods, water conservation and natural crop
+
+                       protection.
+
+                   </p>
+
+                   <a href="/html/farming-guide.html" class="hero-btn">
+
+                       Explore Full Farming Guide
+
+                       <i class="fas fa-arrow-right" aria-hidden="true"></i>
+
+                   </a>
+
+               </div>
+
+               <div class="guide-topics">
+
+                   <!-- SOIL PREPARATION -->
+
+                   <div>
+
+                       <i class="fas fa-seedling" aria-hidden="true"></i>
+
+                       <span>Soil Preparation</span>
+
+                   </div>
+
+                   <!-- COMPOST -->
+
+                   <div>
+
+                       <i class="fas fa-leaf" aria-hidden="true"></i>
+
+                       <span>Compost & Vermicompost</span>
+
+                   </div>
+
+                   <!-- PEST CONTROL -->
+
+                   <div>
+
+                       <i class="fas fa-bug" aria-hidden="true"></i>
+
+                       <span>Natural / Neem-based Pest Control</span>
+
+                   </div>
+
+                   <!-- WATER MANAGEMENT -->
+
+                   <div>
+
+                       <i class="fas fa-tint" aria-hidden="true"></i>
+
+                       <span>Water Management</span>
+
+                   </div>
+
+                   <!-- CROP ROTATION -->
+
+                   <div>
+
+                       <i class="fas fa-sync-alt" aria-hidden="true"></i>
+
+                       <span>Crop Rotation</span>
+
+                   </div>
+
+                   <!-- ORGANIC FERTILIZERS -->
+
+                   <div>
+
+                       <i class="fas fa-flask" aria-hidden="true"></i>
+
+                       <span>Organic Fertilizers</span>
+
+                   </div>
+
+                   <!-- BENEFITS -->
+
+                   <div>
+
+                       <i class="fas fa-heart" aria-hidden="true"></i>
+
+                       <span>Benefits of Organic Farming</span>
+
+                   </div>
+
+                   <!-- CROP TIPS -->
+
+                   <div>
+
+                       <i class="fas fa-carrot" aria-hidden="true"></i>
+
+                       <span>Crop-wise Farming Tips</span>
+
+                   </div>
+
+               </div>
+
+           </section>
+
+          
+
+                       
+
+           <!-- ==================================================
+
+                CONTACT / ENQUIRY CALL TO ACTION
+
+                \\\\\\\\================================================== -->
+
+           <section class="contact-cta section-wrap" id="contact-enquiry">
+
+               <div class="contact-cta-content">
+
+                   <p class="eyebrow">WE ARE HERE TO HELP</p>
+
+                   <h2>Questions about ORGO?</h2>
+
+                   <p>
+
+                       Contact our team for help with the marketplace, account
+
+                       access or information about the ORGO platform.
+
+                   </p>
+
+               </div>
+
+               <a href="/html/contactus.html" class="hero-btn">
+
+                   Contact Us
+
+                   <i class="fas fa-arrow-right" aria-hidden="true"></i>
+
+               </a>
+
+           </section>
+
+           <!-- ==================================================
+
+                CLOSING SLOGAN
+
+                \\\\\\\\================================================== -->
+
+       		 <!-- Slogan Section -->
+
+       		 <div class="slogo">
+
+       		     <div class="slogan">
+
+       		         <div class="content">
+
+       		             <div class="heading2">
+
+       		                 <h1>GROWING A HEALTHIER FUTURE TOGETHER</h1>
+
+       		                 <p>
+
+       		                     ORGO connects farmers, customers and administrators
+
+       		                     through one integrated organic farming management
+
+       		                     platform. Discover fresh produce and support
+
+       		                     sustainable agriculture.
+
+       		                 </p>
+
+       		                 <a href="#products"
+
+       		                    class="btn btn-outline-white search_btn">
+
+       		                     Discover More
+
+       		                 </a>
+
+       		             </div>
+
+       		         </div>
+
+       		     </div>
+
+       		 </div>
+
+       		 <!-- Footer Section -->
+
+       		 <footer class="orgo-footer">
+
+       		     <div class="ft">
+
+       		         <div class="fter">
+
+       		             <!-- Brand and Description -->
+
+       		             <div class="s9">
+
+       		                 <div class="logofooter">
+
+       		                     <img src="/Images/logo.png"
+
+       		                          alt="ORGO Logo"
+
+       		                          class="footer-logo-img">
+
+       		                     <span>ORGO</span>
+
+       		                 </div>
+
+       		                 <p>
+
+       		                     Organic Farming Management Software connecting
+
+       		                     farmers, customers and administrators through
+
+       		                     one integrated platform.
+
+       		                 </p>
+
+       		                 <div class="footer-tagline">
+
+       		                     Rooted in Nature, Nourishing Lives.
+
+       		                 </div>
+
+       		                 <div class="social-icons">
+
+       		                     <a href="#" aria-label="Facebook">
+
+       		                         <i class="fab fa-facebook-f"></i>
+
+       		                     </a>
+
+       		                     <a href="#" aria-label="Instagram">
+
+       		                         <i class="fab fa-instagram"></i>
+
+       		                     </a>
+
+       		                     <a href="#" aria-label="Twitter">
+
+       		                         <i class="fab fa-twitter"></i>
+
+       		                     </a>
+
+       		                     <a href="#" aria-label="YouTube">
+
+       		                         <i class="fab fa-youtube"></i>
+
+       		                     </a>
+
+       		                 </div>
+
+       		             </div>
+
+       		             <!-- Best Category -->
+
+       		             <div class="best-category">
+
+       		                 <h2>Best Category</h2>
+
+       		                 <ul>
+
+       		                     <li>Fresh Fruits</li>
+
+       		                     <li>Vegetables</li>
+
+       		                     <li>Seeds</li>
+
+       		                     <li>Agricultural Products</li>
+
+       		                 </ul>
+
+       		             </div>
+
+       		             <!-- Important Links -->
+
+       		             <div class="imp-links">
+
+       		                 <h2>Important Links</h2>
+
+       		                 <ul>
+
+       		                     <li><a href="index.html#intro">Home</a></li>
+
+       		                     <li><a href="index.html#about">About Us</a></li>
+
+       		                     <li><a href="index.html#products">Our Products</a></li>
+
+       		                     <li><a href="index.html#farming-guide">Farming Guide</a></li>
+
+       		                     <li><a href="index.html#contact">Contact Us</a></li>
+
+       		                 </ul>
+
+       		             </div>
+
+       		             <!-- Contact Us -->
+
+       		             <div class="contact-us">
+
+       		                 <h2>Contact Us</h2>
+
+       		                 <ul>
+
+       		                     <li>
+
+       		                         <span>Platform:</span>
+
+       		                         ORGO Organic Farming
+
+       		                     </li>
+
+       		                     <li>
+
+       		                         <span>Email:</span>
+
+       		                         orgo\@gmail.com
+
+       		                     </li>
+
+       		                     <li>
+
+       		                         <span>Location:</span>
+
+       		                         Pune, Maharashtra
+
+       		                     </li>
+
+       		                     <li>
+
+       		                         <span>Support:</span>
+
+       		                         Farmer & Customer Help
+
+       		                     </li>
+
+       		                 </ul>
+
+       		             </div>
+
+       		         </div>
+
+       		         <!-- Copyright -->
+
+       		         <div class="copy">
+
+       		             <hr>
+
+       		             <p>
+
+       		                 © 2026 <span>ORGO</span> —
+
+       		                 Organic Farming Management Software.
+
+       		                 All rights reserved.
+
+       		             </p>
+
+       		         </div>
+
+       		     </div>
+
+       		 </footer>
+
+           <!-- ==================================================
+
+                JAVASCRIPT FILES
+
+                \\\\\\\\================================================== -->
+
+           <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+       	<script src="/js/orgo-wishlist-bridge.js"></script>
+<script src="../js/home.js"></script>
+
+           <script src="../js/commonnavbar.js"></script>
+
+       </body>
+
+       </html>

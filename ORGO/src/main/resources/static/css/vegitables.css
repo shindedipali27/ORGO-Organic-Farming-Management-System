@@ -1,0 +1,11759 @@
+/* =========================================================
+
+
+
+   ORGO - VEGETABLES MARKETPLACE STYLESHEET
+
+
+
+   File: src/main/resources/static/css/vegitables.css
+
+
+
+   Theme: Charcoal navbar, green/white organic theme
+
+
+
+   \========================================================= */
+
+
+
+/* =========================================================
+
+
+
+   1. ROOT VARIABLES AND GLOBAL RESET
+
+
+
+   \========================================================= */
+
+
+
+:root {
+
+
+
+    --orgo-green: #a5c936;
+
+
+
+    --orgo-green-dark: #648b08;
+
+
+
+    --orgo-green-deep: #355d13;
+
+
+
+    --orgo-dark: #24272c;
+
+
+
+    --orgo-text: #282c30;
+
+
+
+    --orgo-muted: #687078;
+
+
+
+    --orgo-light: #f5f6f0;
+
+
+
+    --orgo-white: #ffffff;
+
+
+
+    --orgo-border: #dfe5d5;
+
+
+
+    --orgo-shadow: 0 12px 32px rgba(0, 0, 0, 0.08);
+
+
+
+    --orgo-shadow-hover: 0 18px 38px rgba(0, 0, 0, 0.13);
+
+
+
+    --orgo-radius: 12px;
+
+
+
+    --orgo-navbar-height: 76px;
+
+
+
+}
+
+
+
+* {
+
+
+
+    margin: 0;
+
+
+
+    padding: 0;
+
+
+
+    box-sizing: border-box;
+
+
+
+}
+
+
+
+html {
+
+
+
+    scroll-behavior: smooth;
+
+
+
+    scroll-padding-top: calc(var(--orgo-navbar-height) + 16px);
+
+
+
+}
+
+
+
+body {
+
+
+
+    width: 100%;
+
+
+
+    min-width: 320px;
+
+
+
+    margin: 0;
+
+
+
+    font-family: "Poppins", "Segoe UI", Arial, sans-serif;
+
+
+
+    font-size: 15px;
+
+
+
+    line-height: 1.7;
+
+
+
+    color: var(--orgo-text);
+
+
+
+    background: var(--orgo-white);
+
+
+
+}
+
+
+
+body,
+
+
+
+button,
+
+
+
+input,
+
+
+
+select,
+
+
+
+textarea {
+
+
+
+    font-family: "Poppins", "Segoe UI", Arial, sans-serif;
+
+
+
+}
+
+
+
+button,
+
+
+
+input,
+
+
+
+select,
+
+
+
+textarea {
+
+
+
+    font-size: inherit;
+
+
+
+}
+
+
+
+button,
+
+
+
+a {
+
+
+
+    -webkit-tap-highlight-color: transparent;
+
+
+
+}
+
+
+
+button {
+
+
+
+    cursor: pointer;
+
+
+
+}
+
+
+
+a {
+
+
+
+    color: inherit;
+
+
+
+    text-decoration: none;
+
+
+
+}
+
+
+
+img {
+
+
+
+    display: block;
+
+
+
+    max-width: 100%;
+
+
+
+}
+
+
+
+ul {
+
+
+
+    list-style: none;
+
+
+
+}
+
+
+
+section[id] {
+
+
+
+    scroll-margin-top: calc(var(--orgo-navbar-height) + 16px);
+
+
+
+}
+
+
+
+::selection {
+
+
+
+    color: var(--orgo-white);
+
+
+
+    background: var(--orgo-green-dark);
+
+
+
+}
+
+
+
+:focus-visible {
+
+
+
+    outline: 3px solid var(--orgo-green);
+
+
+
+    outline-offset: 3px;
+
+
+
+}
+
+
+
+[hidden] {
+
+
+
+    display: none !important;
+
+
+
+}
+
+
+
+/* =========================================================
+
+
+
+   2. NAVBAR - MATCH ORGO HOME PAGE
+
+
+
+   \========================================================= */
+
+
+
+#mainHeader.nav {
+
+
+
+    position: fixed;
+
+
+
+    top: 0;
+
+
+
+    right: 0;
+
+
+
+    left: 0;
+
+
+
+    width: 100%;
+
+
+
+    min-height: var(--orgo-navbar-height);
+
+
+
+    padding: 10px 3.4%;
+
+
+
+    background: var(--orgo-dark);
+
+
+
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.17);
+
+
+
+    z-index: 1050;
+
+
+
+}
+
+
+
+#mainHeader .container-fluid {
+
+
+
+    display: flex;
+
+
+
+    align-items: center;
+
+
+
+    gap: 18px;
+
+
+
+    width: 100%;
+
+
+
+    min-width: 0;
+
+
+
+    max-width: 100%;
+
+
+
+    padding-right: 0;
+
+
+
+    padding-left: 0;
+
+
+
+}
+
+
+
+#mainHeader .navbar-brand.navcontent {
+
+
+
+    display: inline-flex;
+
+
+
+    align-items: center;
+
+
+
+    gap: 10px;
+
+
+
+    flex-shrink: 0;
+
+
+
+    padding: 0;
+
+
+
+    color: #dce7ef;
+
+
+
+    font-size: 25px;
+
+
+
+    font-weight: 800;
+
+
+
+    letter-spacing: 0.4px;
+
+
+
+}
+
+
+
+#mainHeader #logo {
+
+
+
+    width: 36px;
+
+
+
+    height: 36px;
+
+
+
+    flex-shrink: 0;
+
+
+
+    object-fit: contain;
+
+
+
+    border-radius: 50%;
+
+
+
+}
+
+
+
+#mainHeader .navbar-collapse {
+
+
+
+    align-items: center;
+
+
+
+    min-width: 0;
+
+
+
+}
+
+
+
+#mainHeader .navbar-nav {
+
+
+
+    align-items: center;
+
+
+
+    gap: 8px;
+
+
+
+}
+
+
+
+#mainHeader .navli {
+
+
+
+    display: flex;
+
+
+
+    align-items: center;
+
+
+
+}
+
+
+
+#mainHeader .nav-link.navcontent {
+
+
+
+    position: relative;
+
+
+
+    display: inline-flex;
+
+
+
+    align-items: center;
+
+
+
+    justify-content: center;
+
+
+
+    min-height: 48px;
+
+
+
+    padding: 10px 13px;
+
+
+
+    color: #d5dfe7;
+
+
+
+    font-size: 14px;
+
+
+
+    font-weight: 500;
+
+
+
+    white-space: nowrap;
+
+
+
+    transition: color 0.25s ease;
+
+
+
+}
+
+
+
+#mainHeader .nav-link.navcontent::after {
+
+
+
+    position: absolute;
+
+
+
+    right: 13px;
+
+
+
+    bottom: 1px;
+
+
+
+    left: 13px;
+
+
+
+    height: 2px;
+
+
+
+    content: "";
+
+
+
+    background: var(--orgo-green);
+
+
+
+    transform: scaleX(0);
+
+
+
+    transform-origin: left;
+
+
+
+    transition: transform 0.25s ease;
+
+
+
+}
+
+
+
+#mainHeader .nav-link.navcontent:hover,
+
+
+
+#mainHeader .nav-link.navcontent.active {
+
+
+
+    color: var(--orgo-green);
+
+
+
+}
+
+
+
+#mainHeader .nav-link.navcontent:hover::after,
+
+
+
+#mainHeader .nav-link.navcontent.active::after {
+
+
+
+    transform: scaleX(1);
+
+
+
+}
+
+
+
+#mainHeader .nav-right {
+
+
+
+    display: flex;
+
+
+
+    align-items: center;
+
+
+
+    justify-content: flex-end;
+
+
+
+    flex-shrink: 0;
+
+
+
+    gap: 7px;
+
+
+
+    min-width: 0;
+
+
+
+}
+
+
+
+#mainHeader .nav-action-btn,
+
+
+
+#mainHeader .nav-search-btn {
+
+
+
+    display: inline-flex;
+
+
+
+    align-items: center;
+
+
+
+    justify-content: center;
+
+
+
+    min-height: 39px;
+
+
+
+    gap: 7px;
+
+
+
+    padding: 8px 10px;
+
+
+
+    border: 1px solid rgba(165, 201, 54, 0.45);
+
+
+
+    border-radius: 7px;
+
+
+
+    background: transparent;
+
+
+
+    color: #e4e9e0;
+
+
+
+    font-size: 12px;
+
+
+
+    font-weight: 600;
+
+
+
+    white-space: nowrap;
+
+
+
+    transition:
+
+
+
+        color 0.25s ease,
+
+
+
+        background 0.25s ease,
+
+
+
+        border-color 0.25s ease;
+
+
+
+}
+
+
+
+#mainHeader .nav-action-btn:hover,
+
+
+
+#mainHeader .nav-search-btn:hover {
+
+
+
+    color: var(--orgo-dark);
+
+
+
+    background: var(--orgo-green);
+
+
+
+    border-color: var(--orgo-green);
+
+
+
+}
+
+
+
+#mainHeader .nav-action-btn > i,
+
+
+
+#mainHeader .nav-search-btn > i {
+
+
+
+    font-size: 13px;
+
+
+
+}
+
+
+
+#mainHeader .nav-count {
+
+
+
+    display: inline-flex;
+
+
+
+    align-items: center;
+
+
+
+    justify-content: center;
+
+
+
+    min-width: 19px;
+
+
+
+    height: 19px;
+
+
+
+    padding: 0 5px;
+
+
+
+    border-radius: 50px;
+
+
+
+    background: var(--orgo-green);
+
+
+
+    color: var(--orgo-dark);
+
+
+
+    font-size: 10px;
+
+
+
+    font-weight: 800;
+
+
+
+}
+
+
+
+#mainHeader .navbar-toggler {
+
+
+
+    border: 1px solid rgba(165, 201, 54, 0.6);
+
+
+
+    color: var(--orgo-green);
+
+
+
+    padding: 8px 11px;
+
+
+
+    box-shadow: none;
+
+
+
+}
+
+
+
+#mainHeader .navbar-toggler i {
+
+
+
+    font-size: 20px;
+
+
+
+}
+
+
+
+/* PROFILE DROPDOWN - MATCH HOME PAGE */
+
+#mainHeader .profile {
+    min-width: 210px;
+    padding: 8px;
+    border: 1px solid #424a3b;
+    border-radius: 9px;
+    color: #f3f5ef;
+    background: #24272c;
+    box-shadow: var(--orgo-shadow);
+}
+
+#mainHeader .profile .dropdown-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 12px;
+    border-radius: 6px;
+    color: #f3f5ef !important;
+    background: transparent;
+    font-size: 13px;
+    white-space: normal;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+#mainHeader .profile .dropdown-item i {
+    width: 18px;
+    color: #f3f5ef !important;
+    transition: color 0.2s ease;
+}
+
+#mainHeader .profile .dropdown-item:hover,
+#mainHeader .profile .dropdown-item:focus {
+    color: #d9f29a !important;
+    background: #353c2c !important;
+}
+
+#mainHeader .profile .dropdown-item:hover i,
+#mainHeader .profile .dropdown-item:focus i {
+    color: #d9f29a !important;
+}
+
+#mainHeader .profile .dropdown-item:active {
+    color: #d9f29a !important;
+    background: #353c2c !important;
+}
+
+#mainHeader .profile .dropdown-item:active i {
+    color: #d9f29a !important;
+}
+
+/* =========================================================
+
+
+
+   3. VEGETABLES HERO - UPDATED COMPACT DESIGN
+
+
+
+   \========================================================= */
+
+
+
+.vegetable-hero {
+
+
+
+    position: relative;
+
+
+
+    isolation: isolate;
+
+
+
+    display: flex;
+
+
+
+    align-items: center;
+
+
+
+    justify-content: flex-start;
+
+
+
+    min-height: 350px;
+
+
+
+    margin-top: var(--orgo-navbar-height);
+
+
+
+    padding: 42px 0;
+
+
+
+    overflow: hidden;
+
+
+
+    color: var(--orgo-white);
+
+
+
+    background:
+
+
+
+        linear-gradient(
+
+
+
+            90deg,
+
+
+
+            rgba(18, 31, 18, 0.72) 0%,
+
+
+
+            rgba(18, 31, 18, 0.52) 48%,
+
+
+
+            rgba(18, 31, 18, 0.12) 100%
+
+
+
+        ),
+
+
+
+        url("/Images/vegitablebg.jpg") center / cover no-repeat;
+
+
+
+}
+
+
+
+.vegetable-hero-overlay {
+
+
+
+    position: absolute;
+
+
+
+    inset: 0;
+
+
+
+    z-index: -1;
+
+
+
+    background: linear-gradient(
+
+
+
+        0deg,
+
+
+
+        rgba(17, 29, 17, 0.20),
+
+
+
+        transparent 65%
+
+
+
+    );
+
+
+
+}
+
+
+
+.vegetable-hero-content {
+
+
+
+    position: relative;
+
+
+
+    z-index: 1;
+
+
+
+    width: 100%;
+
+
+
+    max-width: 1320px;
+
+
+
+    margin-right: auto;
+
+
+
+    margin-left: auto;
+
+
+
+    padding-right: 28px;
+
+
+
+    padding-left: 28px;
+
+
+
+    text-align: left;
+
+
+
+}
+
+
+
+/* Hide breadcrumb and eyebrow */
+
+
+
+.vegetable-breadcrumb,
+
+
+
+.vegetable-eyebrow {
+
+
+
+    display: none !important;
+
+
+
+}
+
+
+
+/* Main heading */
+
+
+
+.vegetable-hero h1 {
+
+
+
+    max-width: 650px;
+
+
+
+    margin: 0 0 14px;
+
+
+
+    color: var(--orgo-white);
+
+
+
+    font-size: clamp(32px, 4vw, 48px);
+
+
+
+    font-weight: 800;
+
+
+
+    line-height: 1.18;
+
+
+
+    letter-spacing: -1px;
+
+
+
+    text-align: left;
+
+
+
+}
+
+
+
+/* Hero description */
+
+
+
+.vegetable-hero-content > p {
+
+
+
+    max-width: 560px;
+
+
+
+    margin: 0 0 22px;
+
+
+
+    color: rgba(255, 255, 255, 0.92);
+
+
+
+    font-size: 15px;
+
+
+
+    line-height: 1.8;
+
+
+
+    text-align: left;
+
+
+
+}
+
+
+
+/* Hero action button */
+
+
+
+.vegetable-hero-actions {
+
+
+
+    display: flex;
+
+
+
+    align-items: center;
+
+
+
+    justify-content: flex-start;
+
+
+
+    flex-wrap: wrap;
+
+
+
+    gap: 12px;
+
+
+
+    margin: 0;
+
+
+
+    text-align: left;
+
+
+
+}
+
+
+
+.vegetable-primary-btn {
+
+
+
+    display: inline-flex;
+
+
+
+    align-items: center;
+
+
+
+    justify-content: center;
+
+
+
+    gap: 10px;
+
+
+
+    min-height: 46px;
+
+
+
+    padding: 12px 21px;
+
+
+
+    border: 1px solid var(--orgo-green);
+
+
+
+    border-radius: 7px;
+
+
+
+    background: var(--orgo-green);
+
+
+
+    color: var(--orgo-dark);
+
+
+
+    font-size: 13px;
+
+
+
+    font-weight: 700;
+
+
+
+    text-align: center;
+
+
+
+    white-space: nowrap;
+
+
+
+    transition:
+
+
+
+        transform 0.25s ease,
+
+
+
+        background 0.25s ease,
+
+
+
+        color 0.25s ease,
+
+
+
+        box-shadow 0.25s ease;
+
+
+
+}
+
+
+
+.vegetable-primary-btn:hover {
+
+
+
+    color: var(--orgo-dark);
+
+
+
+    background: #b9dd50;
+
+
+
+    transform: translateY(-2px);
+
+
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+
+
+
+}
+
+
+
+/* Hide secondary button and feature chips */
+
+
+
+.vegetable-hero .vegetable-outline-btn,
+
+
+
+.vegetable-hero .vegetable-hero-points {
+
+
+
+    display: none !important;
+
+
+
+}
+
+
+
+/* =========================================================
+
+
+
+   TABLET
+
+
+
+   \========================================================= */
+
+
+
+@media (max-width: 991.98px) {
+
+
+
+    .vegetable-hero {
+
+
+
+        min-height: 330px;
+
+
+
+        padding: 38px 0;
+
+
+
+    }
+
+
+
+    .vegetable-hero-content {
+
+
+
+        padding-right: 24px;
+
+
+
+        padding-left: 24px;
+
+
+
+    }
+
+
+
+    .vegetable-hero h1 {
+
+
+
+        max-width: 560px;
+
+
+
+        font-size: clamp(30px, 5vw, 42px);
+
+
+
+    }
+
+
+
+    .vegetable-hero-content > p {
+
+
+
+        max-width: 500px;
+
+
+
+        font-size: 14px;
+
+
+
+    }
+
+
+
+}
+
+
+
+/* =========================================================
+
+
+
+   MOBILE
+
+
+
+   \========================================================= */
+
+
+
+@media (max-width: 767.98px) {
+
+
+
+    .vegetable-hero {
+
+
+
+        min-height: 300px;
+
+
+
+        padding: 32px 0;
+
+
+
+        background-position: center;
+
+
+
+    }
+
+
+
+    .vegetable-hero-content {
+
+
+
+        padding-right: 20px;
+
+
+
+        padding-left: 20px;
+
+
+
+    }
+
+
+
+    .vegetable-hero h1 {
+
+
+
+        max-width: 480px;
+
+
+
+        margin-bottom: 12px;
+
+
+
+        font-size: clamp(28px, 7vw, 36px);
+
+
+
+        line-height: 1.2;
+
+
+
+        letter-spacing: -0.5px;
+
+
+
+    }
+
+
+
+    .vegetable-hero-content > p {
+
+
+
+        max-width: 460px;
+
+
+
+        margin-bottom: 18px;
+
+
+
+        font-size: 13px;
+
+
+
+        line-height: 1.7;
+
+
+
+    }
+
+
+
+    .vegetable-hero-actions {
+
+
+
+        align-items: flex-start;
+
+
+
+        flex-direction: row;
+
+
+
+    }
+
+
+
+    .vegetable-primary-btn {
+
+
+
+        width: auto;
+
+
+
+        min-height: 44px;
+
+
+
+        padding: 11px 17px;
+
+
+
+    }
+
+
+
+}
+
+
+
+/* =========================================================
+
+
+
+   SMALL MOBILE
+
+
+
+   \========================================================= */
+
+
+
+@media (max-width: 479.98px) {
+
+
+
+    .vegetable-hero {
+
+
+
+        min-height: 280px;
+
+
+
+        padding: 28px 0;
+
+
+
+    }
+
+
+
+    .vegetable-hero h1 {
+
+
+
+        font-size: 29px;
+
+
+
+    }
+
+
+
+    .vegetable-hero-content > p {
+
+
+
+        font-size: 12px;
+
+
+
+    }
+
+
+
+    .vegetable-primary-btn {
+
+
+
+        width: auto;
+
+
+
+        max-width: 100%;
+
+
+
+        white-space: normal;
+
+
+
+    }
+
+
+
+}
+
+
+
+/* =========================================================
+
+
+
+   4. BENEFITS STRIP
+
+
+
+   HTML madhun benefits section remove kela asel,
+
+
+
+   tar hi styling use honar nahi.
+
+
+
+   \========================================================= */
+
+
+
+.vegetable-benefits {
+
+
+
+    padding: 30px 0;
+
+
+
+    border-bottom: 1px solid #e9eddf;
+
+
+
+    background: var(--orgo-white);
+
+
+
+}
+
+
+
+.vegetable-benefit-grid {
+
+
+
+    display: grid;
+
+
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+
+
+    gap: 24px;
+
+
+
+}
+
+
+
+.vegetable-benefit-item {
+
+
+
+    display: flex;
+
+
+
+    align-items: center;
+
+
+
+    gap: 15px;
+
+
+
+    min-width: 0;
+
+
+
+    padding: 10px 6px;
+
+
+
+}
+
+
+
+.vegetable-benefit-icon {
+
+
+
+    display: flex;
+
+
+
+    align-items: center;
+
+
+
+    justify-content: center;
+
+
+
+    width: 53px;
+
+
+
+    height: 53px;
+
+
+
+    flex: 0 0 53px;
+
+
+
+    border-radius: 12px;
+
+
+
+    background: #eff5df;
+
+
+
+    color: var(--orgo-green-dark);
+
+
+
+    font-size: 21px;
+
+
+
+}
+
+
+
+.vegetable-benefit-item h3 {
+
+
+
+    margin-bottom: 3px;
+
+
+
+    color: var(--orgo-text);
+
+
+
+    font-size: 14px;
+
+
+
+    font-weight: 700;
+
+
+
+}
+
+
+
+.vegetable-benefit-item p {
+
+
+
+    margin: 0;
+
+
+
+    color: var(--orgo-muted);
+
+
+
+    font-size: 12px;
+
+
+
+    line-height: 1.7;
+
+
+
+}
+
+
+
+/* =========================================================
+
+
+
+   5. COMMON SECTION STYLING
+
+
+
+   \========================================================= */
+
+
+
+.section-wrap {
+
+
+
+    padding: 76px 0;
+
+
+
+}
+
+
+
+.vegetable-section-heading {
+
+
+
+    max-width: 700px;
+
+
+
+    margin: 0 auto 35px;
+
+
+
+    text-align: center;
+
+
+
+}
+
+
+
+.vegetable-section-label {
+
+
+
+    display: inline-block;
+
+
+
+    margin-bottom: 10px;
+
+
+
+    color: var(--orgo-green-dark);
+
+
+
+    font-size: 11px;
+
+
+
+    font-weight: 800;
+
+
+
+    letter-spacing: 1.7px;
+
+
+
+    text-transform: uppercase;
+
+
+
+}
+
+
+
+.vegetable-section-heading h2,
+
+
+
+.vegetable-marketplace-heading h2,
+
+
+
+.support-farmers-text h2 {
+
+
+
+    margin-bottom: 12px;
+
+
+
+    color: var(--orgo-text);
+
+
+
+    font-size: clamp(26px, 3vw, 36px);
+
+
+
+    font-weight: 800;
+
+
+
+    line-height: 1.25;
+
+
+
+    letter-spacing: -0.5px;
+
+
+
+}
+
+
+
+.vegetable-section-heading p,
+
+
+
+.vegetable-marketplace-heading p {
+
+
+
+    margin-bottom: 0;
+
+
+
+    color: var(--orgo-muted);
+
+
+
+    font-size: 14px;
+
+
+
+    line-height: 1.8;
+
+
+
+}
+
+
+
+/* =========================================================
+
+
+
+   7. MARKETPLACE HEADING
+
+
+
+   \========================================================= */
+
+
+
+.vegetables-marketplace {
+
+
+
+    background: var(--orgo-white);
+
+
+
+}
+
+
+
+.vegetable-marketplace-heading {
+
+
+
+    display: flex;
+
+
+
+    align-items: flex-end;
+
+
+
+    justify-content: space-between;
+
+
+
+    flex-wrap: wrap;
+
+
+
+    gap: 22px;
+
+
+
+    margin-bottom: 30px;
+
+
+
+}
+
+
+
+.vegetable-marketplace-heading > div:first-child {
+
+
+
+    min-width: 0;
+
+
+
+    max-width: 750px;
+
+
+
+}
+
+
+
+.vegetable-marketplace-heading h2 {
+
+
+
+    margin-bottom: 10px;
+
+
+
+}
+
+
+
+.vegetable-result-summary {
+
+
+
+    display: inline-flex;
+
+
+
+    align-items: center;
+
+
+
+    gap: 10px;
+
+
+
+    flex-shrink: 0;
+
+
+
+    padding: 12px 16px;
+
+
+
+    border: 1px solid var(--orgo-border);
+
+
+
+    border-radius: 8px;
+
+
+
+    background: #f7f9f2;
+
+
+
+    color: var(--orgo-green-deep);
+
+
+
+    font-size: 13px;
+
+
+
+    font-weight: 700;
+
+
+
+}
+
+
+
+.vegetable-result-summary i {
+
+
+
+    font-size: 17px;
+
+
+
+}
+
+
+
+/* =========================================================
+
+
+
+   8. SEARCH AND FILTER PANEL
+
+
+
+   \========================================================= */
+
+
+
+.vegetable-filter-panel {
+
+
+
+    display: grid;
+
+
+
+    grid-template-columns:
+
+
+
+        minmax(190px, 1.5fr)
+
+
+
+        repeat(4, minmax(120px, 1fr));
+
+
+
+    gap: 17px;
+
+
+
+    align-items: end;
+
+
+
+    padding: 24px;
+
+
+
+    border: 1px solid #e4e9db;
+
+
+
+    border-radius: var(--orgo-radius);
+
+
+
+    background: #fafbf7;
+
+
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.035);
+
+
+
+}
+
+
+
+.vegetable-search-field,
+
+
+
+.vegetable-filter-field {
+
+
+
+    min-width: 0;
+
+
+
+}
+
+
+
+.vegetable-search-field label,
+
+
+
+.vegetable-filter-field label,
+
+
+
+.vegetable-sort-field label {
+
+
+
+    display: block;
+
+
+
+    margin-bottom: 8px;
+
+
+
+    color: #414841;
+
+
+
+    font-size: 12px;
+
+
+
+    font-weight: 700;
+
+
+
+}
+
+
+
+.vegetable-input-wrapper {
+
+
+
+    position: relative;
+
+
+
+    min-width: 0;
+
+
+
+}
+
+
+
+.vegetable-input-wrapper > i {
+
+
+
+    position: absolute;
+
+
+
+    top: 50%;
+
+
+
+    left: 13px;
+
+
+
+    color: var(--orgo-muted);
+
+
+
+    font-size: 13px;
+
+
+
+    pointer-events: none;
+
+
+
+    transform: translateY(-50%);
+
+
+
+}
+
+
+
+.vegetable-input-wrapper input,
+
+
+
+.vegetable-filter-field select,
+
+
+
+.vegetable-sort-field select {
+
+
+
+    display: block;
+
+
+
+    width: 100%;
+
+
+
+    min-width: 0;
+
+
+
+    min-height: 45px;
+
+
+
+    padding: 10px 12px;
+
+
+
+    border: 1px solid #dce2d4;
+
+
+
+    border-radius: 7px;
+
+
+
+    outline: none;
+
+
+
+    background-color: var(--orgo-white);
+
+
+
+    color: var(--orgo-text);
+
+
+
+    font-size: 12px;
+
+
+
+    line-height: 1.5;
+
+
+
+    transition:
+
+
+
+        border-color 0.2s ease,
+
+
+
+        box-shadow 0.2s ease;
+
+
+
+}
+
+
+
+.vegetable-input-wrapper input {
+
+
+
+    padding-left: 37px;
+
+
+
+}
+
+
+
+.vegetable-input-wrapper input::placeholder {
+
+
+
+    color: #969d96;
+
+
+
+}
+
+
+
+.vegetable-input-wrapper input:focus,
+
+
+
+.vegetable-filter-field select:focus,
+
+
+
+.vegetable-sort-field select:focus {
+
+
+
+    border-color: var(--orgo-green-dark);
+
+
+
+    box-shadow: 0 0 0 3px rgba(165, 201, 54, 0.15);
+
+
+
+}
+
+
+
+/* Reset Filters Button */
+
+
+
+.vegetable-filter-actions {
+
+
+
+    grid-column: 1 / -1;
+
+
+
+    display: flex;
+
+
+
+    justify-content: flex-end;
+
+
+
+    padding-top: 2px;
+
+
+
+}
+
+
+
+.vegetable-reset-btn {
+
+
+
+    display: inline-flex;
+
+
+
+    align-items: center;
+
+
+
+    justify-content: center;
+
+
+
+    gap: 8px;
+
+
+
+    min-height: 40px;
+
+
+
+    padding: 9px 16px;
+
+
+
+    border: 1px solid #d4dfc0;
+
+
+
+    border-radius: 7px;
+
+
+
+    background: #f0f5e5;
+
+
+
+    color: var(--orgo-green-deep);
+
+
+
+    font-size: 12px;
+
+
+
+    font-weight: 700;
+
+
+
+    transition: background 0.2s ease, color 0.2s ease;
+
+
+
+}
+
+
+
+.vegetable-reset-btn:hover {
+
+
+
+    background: var(--orgo-green);
+
+
+
+    color: var(--orgo-dark);
+
+
+
+}
+
+
+
+/* =========================================================
+
+
+
+   9. SORT BAR
+
+
+
+   \========================================================= */
+
+
+
+.vegetable-sortbar {
+
+
+
+    display: flex;
+
+
+
+    align-items: center;
+
+
+
+    justify-content: space-between;
+
+
+
+    flex-wrap: wrap;
+
+
+
+    gap: 16px;
+
+
+
+    margin: 25px 0;
+
+
+
+}
+
+
+
+.vegetable-active-filter-note {
+
+
+
+    display: flex;
+
+
+
+    align-items: center;
+
+
+
+    gap: 9px;
+
+
+
+    min-width: 0;
+
+
+
+    color: var(--orgo-muted);
+
+
+
+    font-size: 12px;
+
+
+
+}
+
+
+
+.vegetable-active-filter-note i {
+
+
+
+    flex-shrink: 0;
+
+
+
+    color: var(--orgo-green-dark);
+
+
+
+}
+
+
+
+.vegetable-sort-field {
+
+
+
+    display: flex;
+
+
+
+    align-items: center;
+
+
+
+    gap: 12px;
+
+
+
+    min-width: 0;
+
+
+
+}
+
+
+
+.vegetable-sort-field label {
+
+
+
+    margin: 0;
+
+
+
+    white-space: nowrap;
+
+
+
+}
+
+
+
+.vegetable-sort-field select {
+
+
+
+    width: 200px;
+
+
+
+    max-width: 100%;
+
+
+
+    min-height: 42px;
+
+
+
+}
+
+
+
+/* =========================================================
+
+
+
+   10. VEGETABLE PRODUCT GRID
+
+
+
+   \========================================================= */
+
+
+
+.vegetables-grid {
+
+
+
+    display: grid;
+
+
+
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+
+
+    gap: 24px;
+
+
+
+    align-items: stretch;
+
+
+
+    width: 100%;
+
+
+
+    min-width: 0;
+
+
+
+}
+
+
+
+.product-card {
+
+
+
+    display: flex;
+
+
+
+    flex-direction: column;
+
+
+
+    min-width: 0;
+
+
+
+    max-width: 100%;
+
+
+
+    height: 100%;
+
+
+
+    border: 1px solid #e6e9e0;
+
+
+
+    border-radius: 12px;
+
+
+
+    background: var(--orgo-white);
+
+
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.045);
+
+
+
+    overflow: hidden;
+
+
+
+    transition:
+
+
+
+        transform 0.25s ease,
+
+
+
+        box-shadow 0.25s ease,
+
+
+
+        border-color 0.25s ease;
+
+
+
+}
+
+
+
+.product-card:hover {
+
+
+
+    border-color: #c9daa4;
+
+
+
+    box-shadow: var(--orgo-shadow-hover);
+
+
+
+    transform: translateY(-5px);
+
+
+
+}
+
+
+
+/* Product image */
+
+
+
+.product-image-wrapper {
+
+
+
+    position: relative;
+
+
+
+    isolation: isolate;
+
+
+
+    width: 100%;
+
+
+
+    min-width: 0;
+
+
+
+    aspect-ratio: 1 / 0.86;
+
+
+
+    overflow: hidden;
+
+
+
+    background: #f2f4ed;
+
+
+
+}
+
+
+
+.product-image-wrapper img {
+
+
+
+    display: block;
+
+
+
+    width: 100%;
+
+
+
+    height: 100%;
+
+
+
+    max-width: 100%;
+
+
+
+    object-fit: cover;
+
+
+
+    object-position: center;
+
+
+
+    transition: transform 0.45s ease;
+
+
+
+}
+
+
+
+.product-card:hover .product-image-wrapper img {
+
+
+
+    transform: scale(1.055);
+
+
+
+}
+
+
+
+/* Product badge */
+
+
+
+.product-badge {
+
+
+
+    position: absolute;
+
+
+
+    top: 14px;
+
+
+
+    left: 13px;
+
+
+
+    max-width: calc(100% - 70px);
+
+
+
+    padding: 6px 10px;
+
+
+
+    border-radius: 5px;
+
+
+
+    background: var(--orgo-green);
+
+
+
+    color: var(--orgo-dark);
+
+
+
+    font-size: 10px;
+
+
+
+    font-weight: 800;
+
+
+
+    line-height: 1.3;
+
+
+
+}
+
+
+
+/* =========================================================
+
+
+
+   11. PRODUCT WISHLIST BUTTON
+
+
+
+   \========================================================= */
+
+
+
+.vegetable-wishlist-button {
+
+
+
+    position: absolute;
+
+
+
+    top: 12px;
+
+
+
+    right: 12px;
+
+
+
+    display: flex;
+
+
+
+    align-items: center;
+
+
+
+    justify-content: center;
+
+
+
+    width: 37px;
+
+
+
+    height: 37px;
+
+
+
+    border: 1px solid rgba(255, 255, 255, 0.8);
+
+
+
+    border-radius: 50%;
+
+
+
+    background: rgba(255, 255, 255, 0.95);
+
+
+
+    color: #6b7470;
+
+
+
+    font-size: 15px;
+
+
+
+    transition:
+
+
+
+        background 0.2s ease,
+
+
+
+        color 0.2s ease,
+
+
+
+        transform 0.2s ease;
+
+
+
+}
+
+
+
+.vegetable-wishlist-button:hover {
+
+
+
+    color: #d62845;
+
+
+
+    background: var(--orgo-white);
+
+
+
+    transform: scale(1.06);
+
+
+
+}
+
+
+
+.vegetable-wishlist-button[aria-pressed="true"],
+
+
+
+.vegetable-wishlist-button.active,
+
+
+
+.vegetable-wishlist-button.is-active {
+
+
+
+    color: #d62845;
+
+
+
+    background: #fff0f2;
+
+
+
+}
+
+
+
+.vegetable-wishlist-button[aria-pressed="true"] i,
+
+
+
+.vegetable-wishlist-button.active i,
+
+
+
+.vegetable-wishlist-button.is-active i {
+
+
+
+    font-weight: 900;
+
+
+
+}
+
+
+
+/* =========================================================
+
+
+
+   11. PRODUCT CARD DETAILS
+
+
+
+   \========================================================= */
+
+
+
+.product-card-content {
+
+
+
+    display: flex;
+
+
+
+    flex-direction: column;
+
+
+
+    flex: 1;
+
+
+
+    min-width: 0;
+
+
+
+    padding: 19px 17px 17px;
+
+
+
+}
+
+
+
+/* Product category */
+
+
+
+.vegetable-product-category {
+
+
+
+    display: block;
+
+
+
+    margin-bottom: 4px;
+
+
+
+    color: var(--orgo-green-dark);
+
+
+
+    font-size: 10px;
+
+
+
+    font-weight: 800;
+
+
+
+    letter-spacing: 1px;
+
+
+
+    text-transform: uppercase;
+
+
+
+}
+
+
+
+/* Vegetable name */
+
+
+
+.product-card-content .vegetablesname {
+
+
+
+    margin-bottom: 9px;
+
+
+
+    color: var(--orgo-text);
+
+
+
+    font-size: 17px;
+
+
+
+    font-weight: 750;
+
+
+
+    line-height: 1.45;
+
+
+
+    overflow-wrap: anywhere;
+
+
+
+}
+
+
+
+/* =========================================================
+
+
+
+   RATING AND STARS
+
+
+
+   \========================================================= */
+
+
+
+.vegetable-rating {
+
+
+
+    display: flex;
+
+
+
+    align-items: center;
+
+
+
+    flex-wrap: wrap;
+
+
+
+    gap: 7px;
+
+
+
+    margin-bottom: 12px;
+
+
+
+}
+
+
+
+.rating-stars {
+
+
+
+    color: #f0ae20;
+
+
+
+    font-size: 14px;
+
+
+
+    letter-spacing: 1px;
+
+
+
+    line-height: 1.4;
+
+
+
+}
+
+
+
+.rating-value {
+
+
+
+    color: var(--orgo-muted);
+
+
+
+    font-size: 11px;
+
+
+
+    font-weight: 600;
+
+
+
+}
+
+
+
+/* =========================================================
+
+
+
+   FARMER DETAILS
+
+
+
+   \========================================================= */
+
+
+
+.vegetable-farmer {
+
+
+
+    display: flex;
+
+
+
+    align-items: flex-start;
+
+
+
+    gap: 7px;
+
+
+
+    min-width: 0;
+
+
+
+    margin-bottom: 12px;
+
+
+
+    color: var(--orgo-muted);
+
+
+
+    font-size: 11px;
+
+
+
+    line-height: 1.6;
+
+
+
+}
+
+
+
+.vegetable-farmer > i {
+
+
+
+    flex-shrink: 0;
+
+
+
+    margin-top: 4px;
+
+
+
+    color: var(--orgo-green-dark);
+
+
+
+    font-size: 11px;
+
+
+
+}
+
+
+
+.vegetable-farmer-name {
+
+
+
+    min-width: 0;
+
+
+
+    overflow-wrap: anywhere;
+
+
+
+}
+
+
+
+/* =========================================================
+
+
+
+   ORGANIC AND FARM-GROWN LABELS
+
+
+
+   \========================================================= */
+
+
+
+.vegetable-product-labels {
+
+
+
+    display: flex;
+
+
+
+    align-items: center;
+
+
+
+    flex-wrap: wrap;
+
+
+
+    gap: 7px;
+
+
+
+    min-height: 28px;
+
+
+
+    margin-bottom: 12px;
+
+
+
+}
+
+
+
+.organic-label,
+
+
+
+.farmgrown-label {
+
+
+
+    display: inline-flex;
+
+
+
+    align-items: center;
+
+
+
+    gap: 5px;
+
+
+
+    padding: 5px 8px;
+
+
+
+    border-radius: 5px;
+
+
+
+    font-size: 9px;
+
+
+
+    font-weight: 800;
+
+
+
+    line-height: 1.3;
+
+
+
+}
+
+
+
+.organic-label {
+
+
+
+    color: #426b17;
+
+
+
+    background: #edf5dc;
+
+
+
+}
+
+
+
+.organic-label::before {
+
+
+
+    content: "\f06c";
+
+
+
+    font-family: "Font Awesome 6 Free";
+
+
+
+    font-weight: 900;
+
+
+
+}
+
+
+
+.farmgrown-label {
+
+
+
+    color: #27615b;
+
+
+
+    background: #e4f4ef;
+
+
+
+}
+
+
+
+.farmgrown-label::before {
+
+
+
+    content: "\f4d8";
+
+
+
+    font-family: "Font Awesome 6 Free";
+
+
+
+    font-weight: 900;
+
+
+
+}
+
+
+
+/* =========================================================
+
+
+
+   VEGETABLE PRICE
+
+
+
+   \========================================================= */
+
+
+
+.vegetable-price-row {
+
+
+
+    display: flex;
+
+
+
+    align-items: baseline;
+
+
+
+    flex-wrap: wrap;
+
+
+
+    gap: 5px;
+
+
+
+    margin-top: auto;
+
+
+
+    margin-bottom: 16px;
+
+
+
+    padding-top: 12px;
+
+
+
+    border-top: 1px solid #edf0e9;
+
+
+
+}
+
+
+
+.current-price {
+
+
+
+    color: var(--orgo-green-deep);
+
+
+
+    font-size: 23px;
+
+
+
+    font-weight: 800;
+
+
+
+    line-height: 1.3;
+
+
+
+}
+
+
+
+.vegetable-unit {
+
+
+
+    color: var(--orgo-muted);
+
+
+
+    font-size: 11px;
+
+
+
+}
+
+
+
+/* =========================================================
+
+
+
+   12. PRODUCT ACTIONS
+
+
+
+   \========================================================= */
+
+
+
+.vegetable-product-actions {
+
+
+
+    display: grid;
+
+
+
+    grid-template-columns: 67px minmax(0, 1fr);
+
+
+
+    align-items: stretch;
+
+
+
+    gap: 9px;
+
+
+
+    width: 100%;
+
+
+
+    margin-top: 0;
+
+
+
+}
+
+
+
+/* =========================================================
+
+
+
+   QUANTITY SELECTOR
+
+
+
+   \========================================================= */
+
+
+
+.vegetable-quantity {
+
+
+
+    display: flex;
+
+
+
+    align-items: center;
+
+
+
+    justify-content: center;
+
+
+
+    width: 100%;
+
+
+
+    min-width: 0;
+
+
+
+    min-height: 43px;
+
+
+
+    padding: 0 5px;
+
+
+
+    border: 1px solid var(--orgo-border);
+
+
+
+    border-radius: 7px;
+
+
+
+    background: var(--orgo-white);
+
+
+
+    color: var(--orgo-text);
+
+
+
+    font-size: 13px;
+
+
+
+    font-weight: 700;
+
+
+
+    text-align: center;
+
+
+
+    transition: border-color .2s ease, box-shadow .2s ease;
+
+
+
+}
+
+
+
+.vegetable-quantity:focus {
+
+
+
+    border-color: var(--orgo-green-dark);
+
+
+
+    outline: none;
+
+
+
+    box-shadow: 0 0 0 3px rgba(165, 201, 54, .17);
+
+
+
+}
+
+
+
+/* =========================================================
+
+
+
+   ADD TO CART BUTTON
+
+
+
+   \========================================================= */
+
+
+
+.vegetable-add-cart {
+
+
+
+    display: inline-flex;
+
+
+
+    align-items: center;
+
+
+
+    justify-content: center;
+
+
+
+    gap: 8px;
+
+
+
+    width: 100%;
+
+
+
+    min-width: 0;
+
+
+
+    min-height: 43px;
+
+
+
+    padding: 10px 12px;
+
+
+
+    border: 1px solid var(--orgo-green);
+
+
+
+    border-radius: 7px;
+
+
+
+    background: var(--orgo-green);
+
+
+
+    color: var(--orgo-dark);
+
+
+
+    font-size: 12px;
+
+
+
+    font-weight: 800;
+
+
+
+    line-height: 1.4;
+
+
+
+    text-align: center;
+
+
+
+    transition:
+
+
+
+        background .25s ease,
+
+
+
+        border-color .25s ease,
+
+
+
+        color .25s ease,
+
+
+
+        transform .25s ease,
+
+
+
+        box-shadow .25s ease;
+
+
+
+}
+
+
+
+.vegetable-add-cart:hover {
+
+
+
+    border-color: var(--orgo-green-dark);
+
+
+
+    background: var(--orgo-green-dark);
+
+
+
+    color: var(--orgo-white);
+
+
+
+    transform: translateY(-1px);
+
+
+
+    box-shadow: 0 5px 13px rgba(53, 93, 19, .16);
+
+
+
+}
+
+
+
+.vegetable-add-cart:active {
+
+
+
+    transform: translateY(0);
+
+
+
+    box-shadow: none;
+
+
+
+}
+
+
+
+.vegetable-add-cart > i {
+
+
+
+    flex-shrink: 0;
+
+
+
+    font-size: 13px;
+
+
+
+}
+
+
+
+.vegetable-add-cart:disabled,
+
+
+
+.vegetable-add-cart[disabled] {
+
+
+
+    cursor: not-allowed;
+
+
+
+    opacity: .55;
+
+
+
+    transform: none;
+
+
+
+    box-shadow: none;
+
+
+
+}
+
+
+
+/* =========================================================
+
+
+
+   PRODUCT DETAILS LINK
+
+
+
+   \========================================================= */
+
+
+
+.vegetable-details-link {
+
+
+
+    display: inline-flex;
+
+
+
+    align-items: center;
+
+
+
+    justify-content: center;
+
+
+
+    gap: 6px;
+
+
+
+    width: 100%;
+
+
+
+    min-height: 35px;
+
+
+
+    margin-top: 9px;
+
+
+
+    padding: 7px 10px;
+
+
+
+    border: 1px solid transparent;
+
+
+
+    border-radius: 6px;
+
+
+
+    background: transparent;
+
+
+
+    color: var(--orgo-green-dark);
+
+
+
+    font-size: 11px;
+
+
+
+    font-weight: 700;
+
+
+
+    text-align: center;
+
+
+
+    transition:
+
+
+
+        background .2s ease,
+
+
+
+        color .2s ease,
+
+
+
+        border-color .2s ease;
+
+
+
+}
+
+
+
+.vegetable-details-link:hover {
+
+
+
+    border-color: var(--orgo-border);
+
+
+
+    background: #f5f8ed;
+
+
+
+    color: var(--orgo-green-deep);
+
+
+
+}
+
+
+
+.vegetable-details-link > i {
+
+
+
+    font-size: 11px;
+
+
+
+}
+
+
+
+/* =========================================================
+
+
+
+   EMPTY SEARCH / FILTER RESULTS
+
+
+
+   \========================================================= */
+
+
+
+.vegetables-empty-state {
+
+
+
+    display: flex;
+
+
+
+    align-items: center;
+
+
+
+    justify-content: center;
+
+
+
+    flex-direction: column;
+
+
+
+    width: 100%;
+
+
+
+    min-height: 280px;
+
+
+
+    padding: 40px 20px;
+
+
+
+    border: 1px dashed var(--orgo-border);
+
+
+
+    border-radius: var(--orgo-radius);
+
+
+
+    background: #fbfcf8;
+
+
+
+    text-align: center;
+
+
+
+}
+
+
+
+.vegetable-empty-icon {
+
+
+
+    display: flex;
+
+
+
+    align-items: center;
+
+
+
+    justify-content: center;
+
+
+
+    width: 68px;
+
+
+
+    height: 68px;
+
+
+
+    margin-bottom: 17px;
+
+
+
+    border-radius: 50%;
+
+
+
+    background: #edf5dc;
+
+
+
+    color: var(--orgo-green-dark);
+
+
+
+    font-size: 27px;
+
+
+
+}
+
+
+
+.vegetables-empty-state h3 {
+
+
+
+    margin: 0 0 9px;
+
+
+
+    color: var(--orgo-dark);
+
+
+
+    font-size: 21px;
+
+
+
+    font-weight: 800;
+
+
+
+    line-height: 1.4;
+
+
+
+}
+
+
+
+.vegetables-empty-state p {
+
+
+
+    max-width: 440px;
+
+
+
+    margin: 0 auto 18px;
+
+
+
+    color: var(--orgo-muted);
+
+
+
+    font-size: 13px;
+
+
+
+    line-height: 1.8;
+
+
+
+}
+
+
+
+/* =========================================================
+
+
+
+   14. SUPPORT LOCAL FARMERS BANNER
+
+
+
+   \========================================================= */
+
+
+
+.support-farmers-section {
+
+
+
+    padding: 55px 0;
+
+
+
+    background: linear-gradient(
+
+
+
+        120deg,
+
+
+
+        #eff5e0 0%,
+
+
+
+        #f8faf2 55%,
+
+
+
+        #e8f0d6 100%
+
+
+
+    );
+
+
+
+}
+
+
+
+.support-farmers-content {
+
+
+
+    display: flex;
+
+
+
+    align-items: center;
+
+
+
+    gap: 25px;
+
+
+
+    min-width: 0;
+
+
+
+    padding: 10px 0;
+
+
+
+}
+
+
+
+.support-farmers-icon {
+
+
+
+    display: flex;
+
+
+
+    align-items: center;
+
+
+
+    justify-content: center;
+
+
+
+    flex: 0 0 75px;
+
+
+
+    width: 75px;
+
+
+
+    height: 75px;
+
+
+
+    border-radius: 18px;
+
+
+
+    background: var(--orgo-green);
+
+
+
+    color: var(--orgo-dark);
+
+
+
+    font-size: 30px;
+
+
+
+}
+
+
+
+.support-farmers-text {
+
+
+
+    flex: 1;
+
+
+
+    min-width: 0;
+
+
+
+}
+
+
+
+.support-farmers-text .vegetable-section-label {
+
+
+
+    margin-bottom: 7px;
+
+
+
+}
+
+
+
+.support-farmers-text h2 {
+
+
+
+    margin-bottom: 10px;
+
+
+
+    font-size: 29px;
+
+
+
+}
+
+
+
+.support-farmers-text p {
+
+
+
+    max-width: 650px;
+
+
+
+    margin-bottom: 0;
+
+
+
+    color: #60695b;
+
+
+
+    font-size: 13px;
+
+
+
+    line-height: 1.85;
+
+
+
+}
+
+
+
+.support-farmers-btn {
+
+
+
+    display: inline-flex;
+
+
+
+    align-items: center;
+
+
+
+    justify-content: center;
+
+
+
+    flex-shrink: 0;
+
+
+
+    gap: 10px;
+
+
+
+    min-height: 46px;
+
+
+
+    padding: 12px 19px;
+
+
+
+    border: 1px solid var(--orgo-dark);
+
+
+
+    border-radius: 7px;
+
+
+
+    background: var(--orgo-dark);
+
+
+
+    color: var(--orgo-white);
+
+
+
+    font-size: 12px;
+
+
+
+    font-weight: 700;
+
+
+
+    transition: background .2s ease, transform .2s ease;
+
+
+
+}
+
+
+
+.support-farmers-btn:hover {
+
+
+
+    background: var(--orgo-green);
+
+
+
+    border-color: var(--orgo-green);
+
+
+
+    color: var(--orgo-dark);
+
+
+
+    transform: translateY(-2px);
+
+
+
+}
+
+
+
+/* =========================================================
+
+   15. FOOTER
+
+   \========================================================= */
+
+
+
+.orgo-footer {
+
+    width: 100%;
+
+    padding: 40px 0 18px;
+
+    background: #24262b;
+
+    color: rgb(197, 219, 238);
+
+    box-sizing: border-box;
+
+}
+
+
+
+.orgo-footer *,
+
+.orgo-footer *::before,
+
+.orgo-footer *::after { box-sizing: border-box; }
+
+
+
+.orgo-footer .ft {
+
+    width: 100%;
+
+    max-width: 1400px;
+
+    margin: 0 auto;
+
+    padding: 0 6%;
+
+}
+
+
+
+.orgo-footer .fter {
+
+    display: grid;
+
+    grid-template-columns: 1.35fr 1fr 1fr 1.2fr;
+
+    gap: 35px;
+
+    align-items: start;
+
+    padding-bottom: 30px;
+
+}
+
+
+
+.orgo-footer .fter > div { min-width: 0; }
+
+.orgo-footer .s9 { padding: 0; }
+
+
+
+.orgo-footer .logofooter {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    margin: 0 0 15px;
+
+    padding: 0;
+
+    color: rgb(197, 219, 238);
+
+    font-size: 36px;
+
+    font-weight: 800;
+
+    text-transform: uppercase;
+
+    letter-spacing: 1px;
+
+}
+
+
+
+.orgo-footer .footer-logo-img {
+
+    display: block;
+
+    width: 42px;
+
+    height: 42px;
+
+    object-fit: contain;
+
+    flex-shrink: 0;
+
+}
+
+
+
+.orgo-footer .logofooter span { display: inline-block; line-height: 1.2; }
+
+
+
+.orgo-footer .s9 p {
+
+    width: 100%;
+
+    max-width: 300px;
+
+    margin: 0 0 15px;
+
+    padding: 0;
+
+    color: #bbbbbb;
+
+    font-size: 14px;
+
+    line-height: 1.8;
+
+}
+
+
+
+.orgo-footer .footer-tagline {
+
+    margin: 0 0 18px;
+
+    color: yellowgreen;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    line-height: 1.6;
+
+}
+
+
+
+/* Social Icons */
+
+.orgo-footer .social-icons {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+    margin: 0;
+
+    padding: 0;
+
+    font-size: 16px;
+
+    text-align: left;
+
+}
+
+
+
+.orgo-footer .social-icons a {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 40px;
+
+    height: 40px;
+
+    margin: 0;
+
+    padding: 0;
+
+    color: rgb(197, 219, 238);
+
+    background: rgba(255, 255, 255, 0.12);
+
+    border: 1px solid rgba(197, 219, 238, 0.35);
+
+    border-radius: 50%;
+
+    text-decoration: none;
+
+    transition: all 0.3s ease;
+
+}
+
+
+
+.orgo-footer .social-icons a:hover {
+
+    color: #24262b;
+
+    background: yellowgreen;
+
+    border-color: yellowgreen;
+
+}
+
+
+
+.orgo-footer .social-icons i {
+
+    display: inline;
+
+    width: auto;
+
+    height: auto;
+
+    margin: 0;
+
+    padding: 0;
+
+    color: inherit;
+
+    background: transparent;
+
+    border-radius: 0;
+
+    line-height: normal;
+
+    transition: none;
+
+}
+
+
+
+/* Footer Columns */
+
+.orgo-footer .best-category,
+
+.orgo-footer .imp-links,
+
+.orgo-footer .contact-us {
+
+    position: static;
+
+    margin: 0;
+
+    padding: 0;
+
+}
+
+
+
+.orgo-footer .best-category h2,
+
+.orgo-footer .imp-links h2,
+
+.orgo-footer .contact-us h2 {
+
+    position: relative;
+
+    margin: 0 0 22px;
+
+    padding-bottom: 10px;
+
+    color: rgb(197, 219, 238);
+
+    font-size: 21px;
+
+    font-weight: 700;
+
+    text-transform: capitalize;
+
+}
+
+
+
+.orgo-footer .best-category h2::after,
+
+.orgo-footer .imp-links h2::after,
+
+.orgo-footer .contact-us h2::after {
+
+    content: "";
+
+    position: absolute;
+
+    bottom: 0;
+
+    left: 0;
+
+    width: 42px;
+
+    height: 3px;
+
+    background: yellowgreen;
+
+    border-radius: 3px;
+
+}
+
+
+
+/* Footer Lists */
+
+.orgo-footer ul { margin: 0; padding: 0; list-style: none; }
+
+
+
+.orgo-footer .best-category li,
+
+.orgo-footer .imp-links li,
+
+.orgo-footer .contact-us li {
+
+    margin: 0 0 13px;
+
+    color: rgb(197, 219, 238);
+
+    font-size: 14px;
+
+    line-height: 1.7;
+
+    overflow-wrap: anywhere;
+
+}
+
+
+
+.orgo-footer .best-category li,
+
+.orgo-footer .imp-links li { text-transform: capitalize; }
+
+
+
+.orgo-footer .best-category li::before,
+
+.orgo-footer .imp-links li::before {
+
+    content: "›";
+
+    margin-right: 10px;
+
+    color: yellowgreen;
+
+    font-size: 20px;
+
+    font-weight: bold;
+
+}
+
+
+
+.orgo-footer .imp-links a {
+
+    color: rgb(197, 219, 238);
+
+    text-decoration: none;
+
+    transition: color 0.3s ease;
+
+}
+
+
+
+.orgo-footer .imp-links a:hover {
+
+    color: yellowgreen;
+
+    text-decoration: underline;
+
+}
+
+
+
+.orgo-footer .contact-us li span {
+
+    color: rgb(197, 219, 238);
+
+    font-weight: bold;
+
+}
+
+
+
+/* Copyright */
+
+.orgo-footer .copy {
+
+    width: 100%;
+
+    max-width: 100%;
+
+    margin: 0;
+
+    padding: 0;
+
+}
+
+
+
+.orgo-footer .copy hr {
+
+    margin: 0 0 18px;
+
+    border: 0;
+
+    border-top: 1px solid rgba(197, 219, 238, 0.22);
+
+}
+
+
+
+.orgo-footer .copy p {
+
+    margin: 0;
+
+    padding: 0;
+
+    color: rgb(197, 219, 238);
+
+    font-size: 13px;
+
+    line-height: 1.8;
+
+    text-align: center;
+
+    text-transform: none;
+
+}
+
+
+
+.orgo-footer .copy span { color: yellowgreen; font-weight: 700; }
+
+
+
+/* Responsive footer layout */
+
+@media (max-width: 1100px) {
+
+    .orgo-footer .fter {
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        gap: 32px;
+
+    }
+
+}
+
+
+
+@media (max-width: 600px) {
+
+    .orgo-footer { padding: 34px 0 16px; }
+
+    .orgo-footer .ft { padding: 0 20px; }
+
+    .orgo-footer .fter {
+
+        grid-template-columns: minmax(0, 1fr);
+
+        gap: 28px;
+
+        padding-bottom: 25px;
+
+    }
+
+    .orgo-footer .logofooter { font-size: 30px; }
+
+    .orgo-footer .footer-logo-img { width: 38px; height: 38px; }
+
+    .orgo-footer .best-category h2,
+
+    .orgo-footer .imp-links h2,
+
+    .orgo-footer .contact-us h2 {
+
+        margin-bottom: 16px;
+
+        font-size: 19px;
+
+    }
+
+}
+
+
+
+/* =========================================================
+
+
+
+   16. BACK TO TOP BUTTON
+
+
+
+   \========================================================= */
+
+
+
+.vegetable-back-to-top {
+
+
+
+    position: fixed;
+
+
+
+    right: 22px;
+
+
+
+    bottom: 22px;
+
+
+
+    z-index: 1000;
+
+
+
+    display: flex;
+
+
+
+    align-items: center;
+
+
+
+    justify-content: center;
+
+
+
+    width: 43px;
+
+
+
+    height: 43px;
+
+
+
+    border: 1px solid var(--orgo-green);
+
+
+
+    border-radius: 9px;
+
+
+
+    background: var(--orgo-green);
+
+
+
+    color: var(--orgo-dark);
+
+
+
+    box-shadow: 0 5px 16px rgba(0, 0, 0, .15);
+
+
+
+    transition: background .2s ease, transform .2s ease;
+
+
+
+}
+
+
+
+.vegetable-back-to-top:hover {
+
+
+
+    background: #b9dc53;
+
+
+
+    transform: translateY(-3px);
+
+
+
+}
+
+
+
+/* =========================================================
+
+
+
+   17. TABLET RESPONSIVENESS
+
+
+
+   \========================================================= */
+
+
+
+@media (max-width: 1199.98px) {
+
+
+
+    /* NAVBAR */
+
+
+
+    #mainHeader.nav {
+
+
+
+        padding-right: 2.2%;
+
+
+
+        padding-left: 2.2%;
+
+
+
+    }
+
+
+
+    #mainHeader .nav .container-fluid {
+
+
+
+        gap: 12px;
+
+
+
+    }
+
+
+
+    #mainHeader .navbar-brand.navcontent {
+
+
+
+        font-size: 22px;
+
+
+
+    }
+
+
+
+    #mainHeader .navbar-nav {
+
+
+
+        gap: 2px;
+
+
+
+    }
+
+
+
+    #mainHeader .nav-link.navcontent {
+
+
+
+        padding-right: 9px;
+
+
+
+        padding-left: 9px;
+
+
+
+        font-size: 13px;
+
+
+
+    }
+
+
+
+    #mainHeader .nav-right {
+
+
+
+        gap: 5px;
+
+
+
+    }
+
+
+
+    #mainHeader .nav-action-btn,
+
+
+
+    #mainHeader .nav-search-btn {
+
+
+
+        gap: 5px;
+
+
+
+        padding-right: 8px;
+
+
+
+        padding-left: 8px;
+
+
+
+        font-size: 11px;
+
+
+
+    }
+
+
+
+    /* FILTER PANEL */
+
+
+
+    .vegetable-filter-panel {
+
+
+
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+
+
+
+    }
+
+
+
+    .vegetable-filter-actions {
+
+
+
+        grid-column: 1 / -1;
+
+
+
+    }
+
+
+
+    /* PRODUCT GRID */
+
+
+
+    .vegetables-grid {
+
+
+
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+
+
+
+        gap: 20px;
+
+
+
+    }
+
+
+
+    .vegetable-category-grid {
+
+
+
+        gap: 16px;
+
+
+
+    }
+
+
+
+    .vegetable-category-card {
+
+
+
+        padding: 22px 17px;
+
+
+
+    }
+
+
+
+    /* FOOTER */
+
+
+
+    .vegetable-footer-grid {
+
+
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+
+
+        gap: 35px;
+
+
+
+    }
+
+
+
+}
+
+
+
+/* =========================================================
+
+
+
+   18. BOOTSTRAP NAVBAR COLLAPSE / SMALL DESKTOP
+
+
+
+   \========================================================= */
+
+
+
+@media (max-width: 991.98px) {
+
+
+
+    /* NAVBAR */
+
+
+
+    #mainHeader.nav {
+
+
+
+        padding: 10px 20px;
+
+
+
+    }
+
+
+
+    #mainHeader .container-fluid {
+
+
+
+        flex-wrap: wrap;
+
+
+
+    }
+
+
+
+    #mainHeader .navbar-toggler {
+
+
+
+        margin-left: auto;
+
+
+
+    }
+
+
+
+    #mainHeader .navbar-collapse {
+
+
+
+        flex-basis: 100%;
+
+
+
+        width: 100%;
+
+
+
+        margin-top: 12px;
+
+
+
+        padding: 12px 0 5px;
+
+
+
+        border-top: 1px solid rgba(255, 255, 255, .1);
+
+
+
+    }
+
+
+
+    #mainHeader .navbar-nav {
+
+
+
+        align-items: stretch;
+
+
+
+        gap: 4px;
+
+
+
+        width: 100%;
+
+
+
+    }
+
+
+
+    #mainHeader .nav-link.navcontent {
+
+
+
+        display: flex;
+
+
+
+        align-items: center;
+
+
+
+        padding: 11px 12px;
+
+
+
+        border-radius: 6px;
+
+
+
+    }
+
+
+
+    #mainHeader .nav-link.navcontent:hover,
+
+
+
+    #mainHeader .nav-link.navcontent:focus {
+
+
+
+        background: rgba(255, 255, 255, .06);
+
+
+
+    }
+
+
+
+    #mainHeader .nav-right {
+
+
+
+        display: flex;
+
+
+
+        align-items: center;
+
+
+
+        flex-wrap: wrap;
+
+
+
+        gap: 10px;
+
+
+
+        width: 100%;
+
+
+
+        margin-top: 12px;
+
+
+
+        padding: 10px 0;
+
+
+
+    }
+
+
+
+    #mainHeader .profile {
+
+
+
+        max-width: min(280px, calc(100vw - 40px));
+
+
+
+    }
+
+
+
+    /* HERO */
+
+
+
+    .vegetable-hero {
+
+
+
+        min-height: 320px;
+
+
+
+        padding: 38px 0;
+
+
+
+    }
+
+
+
+    .vegetable-hero-content {
+
+
+
+        padding-right: 24px;
+
+
+
+        padding-left: 24px;
+
+
+
+    }
+
+
+
+    /* SECTION SPACING */
+
+
+
+    .vegetable-section,
+
+
+
+    .vegetable-categories-section,
+
+
+
+    .vegetable-marketplace-section {
+
+
+
+        padding-top: 55px;
+
+
+
+        padding-bottom: 55px;
+
+
+
+    }
+
+
+
+    /* CATEGORIES */
+
+
+
+    .vegetable-category-grid {
+
+
+
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+
+
+
+        gap: 15px;
+
+
+
+    }
+
+
+
+    .vegetable-category-card {
+
+
+
+        min-width: 0;
+
+
+
+        padding: 20px 14px;
+
+
+
+    }
+
+
+
+    /* MARKETPLACE FILTERS */
+
+
+
+    .vegetable-filter-panel {
+
+
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+
+
+        gap: 14px;
+
+
+
+        padding: 18px;
+
+
+
+    }
+
+
+
+    .vegetable-filter-actions {
+
+
+
+        grid-column: 1 / -1;
+
+
+
+    }
+
+
+
+    /* PRODUCT GRID */
+
+
+
+    .vegetables-grid {
+
+
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+
+
+        gap: 22px;
+
+
+
+    }
+
+
+
+    .product-card-content {
+
+
+
+        padding: 17px 15px;
+
+
+
+    }
+
+
+
+    /* FARMER BANNER */
+
+
+
+    .support-farmers-section {
+
+
+
+        padding: 42px 0;
+
+
+
+    }
+
+
+
+    .support-farmers-content {
+
+
+
+        gap: 18px;
+
+
+
+    }
+
+
+
+    .support-farmers-text h2 {
+
+
+
+        font-size: 25px;
+
+
+
+    }
+
+
+
+    .support-farmers-btn {
+
+
+
+        padding: 11px 14px;
+
+
+
+    }
+
+
+
+    /* FOOTER */
+
+
+
+    .orgo-footer {
+
+
+
+        padding-top: 50px;
+
+
+
+    }
+
+
+
+    .vegetable-footer-grid {
+
+
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+
+
+        gap: 30px;
+
+
+
+        padding-bottom: 35px;
+
+
+
+    }
+
+
+
+}
+
+
+
+/* =========================================================
+
+
+
+   19. MOBILE RESPONSIVENESS
+
+
+
+   \========================================================= */
+
+
+
+@media (max-width: 767.98px) {
+
+
+
+    /* NAVBAR */
+
+
+
+    #mainHeader.nav {
+
+
+
+        padding: 10px 15px;
+
+
+
+    }
+
+
+
+    #mainHeader .navbar-brand.navcontent {
+
+
+
+        font-size: 21px;
+
+
+
+    }
+
+
+
+    #mainHeader .navbar-brand img {
+
+
+
+        max-width: 38px;
+
+
+
+        height: auto;
+
+
+
+    }
+
+
+
+    #mainHeader .nav-right {
+
+
+
+        align-items: stretch;
+
+
+
+    }
+
+
+
+    #mainHeader .nav-action-btn,
+
+
+
+    #mainHeader .nav-search-btn {
+
+
+
+        min-height: 40px;
+
+
+
+        justify-content: center;
+
+
+
+        padding: 9px 12px;
+
+
+
+    }
+
+
+
+    #mainHeader .profile {
+
+
+
+        width: 100%;
+
+
+
+        max-width: 100%;
+
+
+
+    }
+
+
+
+    /* HERO */
+
+
+
+    .vegetable-hero {
+
+
+
+        min-height: 290px;
+
+
+
+        padding: 35px 0;
+
+
+
+        background-position: center;
+
+
+
+    }
+
+
+
+    .vegetable-hero-content {
+
+
+
+        padding-right: 18px;
+
+
+
+        padding-left: 18px;
+
+
+
+    }
+
+
+
+    .vegetable-hero h1 {
+
+
+
+        font-size: clamp(30px, 7vw, 42px);
+
+
+
+        line-height: 1.2;
+
+
+
+    }
+
+
+
+    .vegetable-hero p {
+
+
+
+        max-width: 100%;
+
+
+
+        font-size: 13px;
+
+
+
+        line-height: 1.8;
+
+
+
+    }
+
+
+
+    /* SECTION SPACING */
+
+
+
+    .vegetable-section,
+
+
+
+    .vegetable-categories-section,
+
+
+
+    .vegetable-marketplace-section {
+
+
+
+        padding-top: 42px;
+
+
+
+        padding-bottom: 42px;
+
+
+
+    }
+
+
+
+    .vegetable-section-title,
+
+
+
+    .vegetable-marketplace-title {
+
+
+
+        font-size: 27px;
+
+
+
+        line-height: 1.3;
+
+
+
+    }
+
+
+
+    /* CATEGORIES */
+
+
+
+    .vegetable-category-grid {
+
+
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+
+
+        gap: 12px;
+
+
+
+    }
+
+
+
+    .vegetable-category-card {
+
+
+
+        padding: 17px 12px;
+
+
+
+    }
+
+
+
+    /* MARKETPLACE HEADER */
+
+
+
+    .vegetable-marketplace-header {
+
+
+
+        align-items: flex-start;
+
+
+
+        flex-direction: column;
+
+
+
+        gap: 15px;
+
+
+
+    }
+
+
+
+    .vegetable-marketplace-header > * {
+
+
+
+        max-width: 100%;
+
+
+
+    }
+
+
+
+    /* SEARCH AND FILTERS */
+
+
+
+    .vegetable-filter-panel {
+
+
+
+        grid-template-columns: minmax(0, 1fr);
+
+
+
+        gap: 12px;
+
+
+
+        padding: 15px;
+
+
+
+    }
+
+
+
+    .vegetable-filter-panel > * {
+
+
+
+        width: 100%;
+
+
+
+        min-width: 0;
+
+
+
+    }
+
+
+
+    .vegetable-filter-actions {
+
+
+
+        grid-column: auto;
+
+
+
+        display: flex;
+
+
+
+        flex-wrap: wrap;
+
+
+
+        gap: 9px;
+
+
+
+    }
+
+
+
+    .vegetable-filter-actions > * {
+
+
+
+        flex: 1 1 120px;
+
+
+
+        min-width: 0;
+
+
+
+    }
+
+
+
+    /* SORT BAR */
+
+
+
+    .vegetable-sortbar {
+
+
+
+        align-items: flex-start;
+
+
+
+        flex-direction: column;
+
+
+
+        gap: 12px;
+
+
+
+    }
+
+
+
+    .vegetable-sortbar select,
+
+
+
+    .vegetable-sortbar .form-select {
+
+
+
+        width: 100%;
+
+
+
+        max-width: 100%;
+
+
+
+    }
+
+
+
+    /* PRODUCT GRID */
+
+
+
+    .vegetables-grid {
+
+
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+
+
+        gap: 14px;
+
+
+
+    }
+
+
+
+    .product-card-content {
+
+
+
+        padding: 14px 12px;
+
+
+
+    }
+
+
+
+    .product-card-content .vegetablesname {
+
+
+
+        font-size: 15px;
+
+
+
+    }
+
+
+
+    .current-price {
+
+
+
+        font-size: 20px;
+
+
+
+    }
+
+
+
+    .vegetable-product-actions {
+
+
+
+        grid-template-columns: 58px minmax(0, 1fr);
+
+
+
+        gap: 6px;
+
+
+
+    }
+
+
+
+    .vegetable-quantity {
+
+
+
+        min-height: 40px;
+
+
+
+        font-size: 12px;
+
+
+
+    }
+
+
+
+    .vegetable-add-cart {
+
+
+
+        min-height: 40px;
+
+
+
+        gap: 5px;
+
+
+
+        padding: 8px 5px;
+
+
+
+        font-size: 10px;
+
+
+
+    }
+
+
+
+    .vegetable-add-cart > i {
+
+
+
+        font-size: 11px;
+
+
+
+    }
+
+
+
+    .vegetable-details-link {
+
+
+
+        font-size: 10px;
+
+
+
+    }
+
+
+
+    /* SUPPORT FARMERS BANNER */
+
+
+
+    .support-farmers-section {
+
+
+
+        padding: 35px 0;
+
+
+
+    }
+
+
+
+    .support-farmers-content {
+
+
+
+        align-items: flex-start;
+
+
+
+        flex-direction: column;
+
+
+
+        gap: 16px;
+
+
+
+    }
+
+
+
+    .support-farmers-icon {
+
+
+
+        width: 58px;
+
+
+
+        height: 58px;
+
+
+
+        flex-basis: 58px;
+
+
+
+        border-radius: 13px;
+
+
+
+        font-size: 24px;
+
+
+
+    }
+
+
+
+    .support-farmers-text h2 {
+
+
+
+        font-size: 24px;
+
+
+
+        line-height: 1.35;
+
+
+
+    }
+
+
+
+    .support-farmers-btn {
+
+
+
+        width: 100%;
+
+
+
+    }
+
+
+
+    /* FOOTER */
+
+
+
+    .orgo-footer {
+
+
+
+        padding-top: 40px;
+
+
+
+    }
+
+
+
+    .vegetable-footer-grid {
+
+
+
+        grid-template-columns: minmax(0, 1fr);
+
+
+
+        gap: 28px;
+
+
+
+        padding-bottom: 30px;
+
+
+
+    }
+
+
+
+    .vegetable-footer-bottom {
+
+
+
+        align-items: flex-start;
+
+
+
+        flex-direction: column;
+
+
+
+        gap: 12px;
+
+
+
+    }
+
+
+
+    .vegetable-footer-legal {
+
+
+
+        gap: 12px 18px;
+
+
+
+    }
+
+
+
+}
+
+
+
+/* =========================================================
+
+
+
+   20. SMALL MOBILE SCREENS
+
+
+
+   \========================================================= */
+
+
+
+@media (max-width: 479.98px) {
+
+
+
+    /* GENERAL */
+
+
+
+    .container,
+
+
+
+    .container-fluid {
+
+
+
+        max-width: 100%;
+
+
+
+    }
+
+
+
+    .vegetable-hero {
+
+
+
+        min-height: 260px;
+
+
+
+        padding: 28px 0;
+
+
+
+    }
+
+
+
+    .vegetable-hero-content {
+
+
+
+        padding-right: 15px;
+
+
+
+        padding-left: 15px;
+
+
+
+    }
+
+
+
+    .vegetable-hero h1 {
+
+
+
+        font-size: 29px;
+
+
+
+    }
+
+
+
+    .vegetable-hero p {
+
+
+
+        font-size: 12px;
+
+
+
+    }
+
+
+
+    /* CATEGORIES */
+
+
+
+    .vegetable-category-grid {
+
+
+
+        gap: 10px;
+
+
+
+    }
+
+
+
+    .vegetable-category-card {
+
+
+
+        padding: 15px 9px;
+
+
+
+    }
+
+
+
+    /* PRODUCTS */
+
+
+
+    .vegetables-grid {
+
+
+
+        grid-template-columns: minmax(0, 1fr);
+
+
+
+        gap: 18px;
+
+
+
+    }
+
+
+
+    .product-card-content {
+
+
+
+        padding: 17px 15px;
+
+
+
+    }
+
+
+
+    .product-card-content .vegetablesname {
+
+
+
+        font-size: 17px;
+
+
+
+    }
+
+
+
+    .vegetable-product-actions {
+
+
+
+        grid-template-columns: 68px minmax(0, 1fr);
+
+
+
+        gap: 9px;
+
+
+
+    }
+
+
+
+    .vegetable-add-cart {
+
+
+
+        padding: 9px 10px;
+
+
+
+        font-size: 11px;
+
+
+
+    }
+
+
+
+    .current-price {
+
+
+
+        font-size: 22px;
+
+
+
+    }
+
+
+
+    /* EMPTY RESULTS */
+
+
+
+    .vegetables-empty-state {
+
+
+
+        min-height: 240px;
+
+
+
+        padding: 30px 15px;
+
+
+
+    }
+
+
+
+    .vegetables-empty-state h3 {
+
+
+
+        font-size: 19px;
+
+
+
+    }
+
+
+
+    /* FOOTER */
+
+
+
+    .vegetable-footer-logo {
+
+
+
+        font-size: 23px;
+
+
+
+    }
+
+
+
+    .vegetable-footer-legal {
+
+
+
+        gap: 10px 14px;
+
+
+
+    }
+
+
+
+}
+
+
+
+/* =========================================================
+
+
+
+   21. ACCESSIBILITY AND FINAL ADJUSTMENTS
+
+
+
+   \========================================================= */
+
+
+
+/* Consistent focus visibility */
+
+
+
+#mainHeader a:focus-visible,
+
+
+
+#mainHeader button:focus-visible,
+
+
+
+.vegetable-add-cart:focus-visible,
+
+
+
+.vegetable-details-link:focus-visible,
+
+
+
+.support-farmers-btn:focus-visible,
+
+
+
+.footer-social-link:focus-visible,
+
+
+
+.vegetable-back-to-top:focus-visible {
+
+
+
+    outline: 2px solid var(--orgo-green);
+
+
+
+    outline-offset: 3px;
+
+
+
+}
+
+
+
+/* Prevent long product names from breaking layouts */
+
+
+
+.vegetable-product-card,
+
+
+
+.product-card,
+
+
+
+.vegetable-category-card {
+
+
+
+    min-width: 0;
+
+
+
+}
+
+
+
+.vegetable-product-card img,
+
+
+
+.product-card img {
+
+
+
+    max-width: 100%;
+
+
+
+}
+
+
+
+/* Respect reduced-motion preferences */
+
+
+
+@media (prefers-reduced-motion: reduce) {
+
+
+
+    *,
+
+
+
+    *::before,
+
+
+
+    *::after {
+
+
+
+        scroll-behavior: auto !important;
+
+
+
+        animation-duration: .01ms !important;
+
+
+
+        animation-iteration-count: 1 !important;
+
+
+
+        transition-duration: .01ms !important;
+
+
+
+    }
+
+
+
+}
+
+
+
+/* =========================================================
+
+
+
+   18. PRODUCT CARDS — CONSISTENT OLD ORGO CARD DESIGN
+
+
+
+   Appended overrides intentionally win over earlier styles.
+
+
+
+   \========================================================= */
+
+
+
+#vegetablesMarketplace .vegetables-grid,
+
+
+
+#vegetablesGrid.vegetables-grid {
+
+
+
+    display: grid !important;
+
+
+
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+
+
+
+    align-items: stretch !important;
+
+
+
+    gap: 24px !important;
+
+
+
+    width: 100% !important;
+
+
+
+    margin: 0 auto !important;
+
+
+
+}
+
+
+
+#vegetablesGrid .product-card {
+
+
+
+    display: flex !important;
+
+
+
+    flex-direction: column !important;
+
+
+
+    min-width: 0 !important;
+
+
+
+    height: 100% !important;
+
+
+
+    overflow: hidden !important;
+
+
+
+    border: 1px solid #e5e9df !important;
+
+
+
+    border-radius: 14px !important;
+
+
+
+    background: #fff !important;
+
+
+
+    box-shadow: 0 5px 18px rgba(35, 48, 24, 0.08) !important;
+
+
+
+    transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease !important;
+
+
+
+}
+
+
+
+#vegetablesGrid .product-card:hover {
+
+
+
+    transform: translateY(-5px) !important;
+
+
+
+    border-color: #c9dba0 !important;
+
+
+
+    box-shadow: 0 13px 28px rgba(35, 48, 24, 0.14) !important;
+
+
+
+}
+
+
+
+#vegetablesGrid .product-image-wrapper {
+
+
+
+    position: relative !important;
+
+
+
+    display: flex !important;
+
+
+
+    align-items: center !important;
+
+
+
+    justify-content: center !important;
+
+
+
+    width: 100% !important;
+
+
+
+    height: 190px !important;
+
+
+
+    min-height: 190px !important;
+
+
+
+    padding: 14px !important;
+
+
+
+    overflow: hidden !important;
+
+
+
+    background: #f7f9f2 !important;
+
+
+
+}
+
+
+
+#vegetablesGrid .product-image-wrapper > img {
+
+
+
+    display: block !important;
+
+
+
+    width: 100% !important;
+
+
+
+    height: 100% !important;
+
+
+
+    max-width: 100% !important;
+
+
+
+    object-fit: contain !important;
+
+
+
+    object-position: center !important;
+
+
+
+    mix-blend-mode: multiply;
+
+
+
+    transition: transform .25s ease !important;
+
+
+
+}
+
+
+
+#vegetablesGrid .product-card:hover .product-image-wrapper > img {
+
+
+
+    transform: scale(1.045) !important;
+
+
+
+}
+
+
+
+#vegetablesGrid .product-badge {
+
+
+
+    position: absolute !important;
+
+
+
+    top: 12px !important;
+
+
+
+    left: 12px !important;
+
+
+
+    z-index: 2 !important;
+
+
+
+    padding: 5px 10px !important;
+
+
+
+    border-radius: 5px !important;
+
+
+
+    background: #a5c936 !important;
+
+
+
+    color: #20271a !important;
+
+
+
+    font-size: 10px !important;
+
+
+
+    font-weight: 800 !important;
+
+
+
+    line-height: 1.3 !important;
+
+
+
+}
+
+
+
+#vegetablesGrid .vegetable-wishlist-button {
+
+
+
+    position: absolute !important;
+
+
+
+    top: 10px !important;
+
+
+
+    right: 10px !important;
+
+
+
+    z-index: 3 !important;
+
+
+
+    display: inline-flex !important;
+
+
+
+    align-items: center !important;
+
+
+
+    justify-content: center !important;
+
+
+
+    width: 35px !important;
+
+
+
+    height: 35px !important;
+
+
+
+    padding: 0 !important;
+
+
+
+    border: 1px solid #e1e6da !important;
+
+
+
+    border-radius: 50% !important;
+
+
+
+    background: #fff !important;
+
+
+
+    color: #555d50 !important;
+
+
+
+    box-shadow: 0 2px 8px rgba(0,0,0,.06) !important;
+
+
+
+}
+
+
+
+#vegetablesGrid .vegetable-wishlist-button:hover,
+
+
+
+#vegetablesGrid .vegetable-wishlist-button[aria-pressed="true"] {
+
+
+
+    color: #d93045 !important;
+
+
+
+    border-color: #f2c2c8 !important;
+
+
+
+}
+
+
+
+#vegetablesGrid .product-card-content {
+
+
+
+    display: flex !important;
+
+
+
+    flex: 1 1 auto !important;
+
+
+
+    flex-direction: column !important;
+
+
+
+    align-items: stretch !important;
+
+
+
+    min-width: 0 !important;
+
+
+
+    padding: 17px 16px 16px !important;
+
+
+
+    text-align: left !important;
+
+
+
+}
+
+
+
+#vegetablesGrid .vegetable-product-category {
+
+
+
+    display: block !important;
+
+
+
+    margin-bottom: 5px !important;
+
+
+
+    color: #71853c !important;
+
+
+
+    font-size: 10px !important;
+
+
+
+    font-weight: 800 !important;
+
+
+
+    letter-spacing: 1.2px !important;
+
+
+
+}
+
+
+
+#vegetablesGrid .vegetablesname {
+
+
+
+    min-height: 48px !important;
+
+
+
+    margin: 0 0 8px !important;
+
+
+
+    color: #252a24 !important;
+
+
+
+    font-size: 17px !important;
+
+
+
+    font-weight: 750 !important;
+
+
+
+    line-height: 1.4 !important;
+
+
+
+    overflow-wrap: anywhere !important;
+
+
+
+}
+
+
+
+#vegetablesGrid .vegetable-rating {
+
+
+
+    display: flex !important;
+
+
+
+    align-items: center !important;
+
+
+
+    gap: 7px !important;
+
+
+
+    margin: 0 0 9px !important;
+
+
+
+    line-height: 1.3 !important;
+
+
+
+}
+
+
+
+#vegetablesGrid .rating-stars {
+
+
+
+    color: #f0ae24 !important;
+
+
+
+    font-size: 14px !important;
+
+
+
+    letter-spacing: 1px !important;
+
+
+
+}
+
+
+
+#vegetablesGrid .rating-value {
+
+
+
+    color: #596052 !important;
+
+
+
+    font-size: 11px !important;
+
+
+
+    font-weight: 700 !important;
+
+
+
+}
+
+
+
+#vegetablesGrid .vegetable-farmer {
+
+
+
+    display: flex !important;
+
+
+
+    align-items: center !important;
+
+
+
+    gap: 6px !important;
+
+
+
+    min-height: 22px !important;
+
+
+
+    margin: 0 0 8px !important;
+
+
+
+    color: #777e73 !important;
+
+
+
+    font-size: 11px !important;
+
+
+
+    line-height: 1.45 !important;
+
+
+
+}
+
+
+
+#vegetablesGrid .vegetable-farmer i {
+
+
+
+    color: #7d9b31 !important;
+
+
+
+    flex: 0 0 auto !important;
+
+
+
+}
+
+
+
+#vegetablesGrid .vegetable-product-labels {
+
+
+
+    display: flex !important;
+
+
+
+    flex-wrap: wrap !important;
+
+
+
+    gap: 5px !important;
+
+
+
+    min-height: 25px !important;
+
+
+
+    margin: 0 0 10px !important;
+
+
+
+}
+
+
+
+#vegetablesGrid .organic-label,
+
+
+
+#vegetablesGrid .farmgrown-label {
+
+
+
+    display: inline-flex !important;
+
+
+
+    align-items: center !important;
+
+
+
+    padding: 3px 8px !important;
+
+
+
+    border-radius: 4px !important;
+
+
+
+    background: #edf5df !important;
+
+
+
+    color: #4d701d !important;
+
+
+
+    font-size: 10px !important;
+
+
+
+    font-weight: 700 !important;
+
+
+
+}
+
+
+
+#vegetablesGrid .vegetable-price-row {
+
+
+
+    display: flex !important;
+
+
+
+    align-items: baseline !important;
+
+
+
+    gap: 6px !important;
+
+
+
+    margin: 0 0 14px !important;
+
+
+
+    padding: 10px 0 12px !important;
+
+
+
+    border-top: 1px solid #edf0e8 !important;
+
+
+
+    border-bottom: 1px solid #edf0e8 !important;
+
+
+
+}
+
+
+
+#vegetablesGrid .current-price {
+
+
+
+    color: #4f790e !important;
+
+
+
+    font-size: 22px !important;
+
+
+
+    font-weight: 800 !important;
+
+
+
+    line-height: 1.25 !important;
+
+
+
+}
+
+
+
+#vegetablesGrid .vegetable-unit {
+
+
+
+    color: #72786e !important;
+
+
+
+    font-size: 11px !important;
+
+
+
+    font-weight: 500 !important;
+
+
+
+}
+
+
+
+#vegetablesGrid .vegetable-product-actions {
+
+
+
+    display: flex !important;
+
+
+
+    flex-direction: column !important;
+
+
+
+    align-items: stretch !important;
+
+
+
+    gap: 9px !important;
+
+
+
+    margin-top: auto !important;
+
+
+
+}
+
+
+
+#vegetablesGrid .vegetable-quantity-control {
+
+
+
+    display: flex !important;
+
+
+
+    align-items: center !important;
+
+
+
+    justify-content: center !important;
+
+
+
+    width: 100% !important;
+
+
+
+    min-height: 36px !important;
+
+
+
+    overflow: hidden !important;
+
+
+
+    border: 1px solid #dfe5d7 !important;
+
+
+
+    border-radius: 6px !important;
+
+
+
+    background: #fff !important;
+
+
+
+}
+
+
+
+#vegetablesGrid .vegetable-quantity-control .quantity-btn {
+
+
+
+    display: inline-flex !important;
+
+
+
+    align-items: center !important;
+
+
+
+    justify-content: center !important;
+
+
+
+    flex: 0 0 38px !important;
+
+
+
+    height: 34px !important;
+
+
+
+    padding: 0 !important;
+
+
+
+    border: 0 !important;
+
+
+
+    background: #f3f6ed !important;
+
+
+
+    color: #3f5d1d !important;
+
+
+
+    font-size: 19px !important;
+
+
+
+    font-weight: 700 !important;
+
+
+
+}
+
+
+
+#vegetablesGrid .vegetable-quantity-control .vegetable-quantity {
+
+
+
+    width: 48px !important;
+
+
+
+    min-width: 0 !important;
+
+
+
+    height: 34px !important;
+
+
+
+    padding: 2px !important;
+
+
+
+    border: 0 !important;
+
+
+
+    border-right: 1px solid #e5e9df !important;
+
+
+
+    border-left: 1px solid #e5e9df !important;
+
+
+
+    border-radius: 0 !important;
+
+
+
+    background: #fff !important;
+
+
+
+    color: #292e27 !important;
+
+
+
+    font-size: 13px !important;
+
+
+
+    text-align: center !important;
+
+
+
+    appearance: textfield;
+
+
+
+}
+
+
+
+#vegetablesGrid .vegetable-quantity::-webkit-inner-spin-button,
+
+
+
+#vegetablesGrid .vegetable-quantity::-webkit-outer-spin-button {
+
+
+
+    margin: 0;
+
+
+
+    appearance: none;
+
+
+
+}
+
+
+
+#vegetablesGrid .vegetable-add-cart,
+
+
+
+#vegetablesGrid .vegetable-buy-now {
+
+
+
+    display: inline-flex !important;
+
+
+
+    align-items: center !important;
+
+
+
+    justify-content: center !important;
+
+
+
+    gap: 7px !important;
+
+
+
+    width: 100% !important;
+
+
+
+    min-height: 40px !important;
+
+
+
+    margin: 0 !important;
+
+
+
+    padding: 9px 12px !important;
+
+
+
+    border: 1px solid #a5c936 !important;
+
+
+
+    border-radius: 6px !important;
+
+
+
+    background: #a5c936 !important;
+
+
+
+    color: #20271a !important;
+
+
+
+    font-size: 12px !important;
+
+
+
+    font-weight: 800 !important;
+
+
+
+    line-height: 1.3 !important;
+
+
+
+    text-align: center !important;
+
+
+
+    transition: background .2s ease, transform .2s ease !important;
+
+
+
+}
+
+
+
+#vegetablesGrid .vegetable-add-cart:hover,
+
+
+
+#vegetablesGrid .vegetable-buy-now:hover {
+
+
+
+    transform: translateY(-1px) !important;
+
+
+
+    background: #b8dc4c !important;
+
+
+
+    border-color: #b8dc4c !important;
+
+
+
+}
+
+
+
+#vegetablesGrid .vegetable-buy-now {
+
+
+
+    margin-top: 9px !important;
+
+
+
+    background: #24272c !important;
+
+
+
+    border-color: #24272c !important;
+
+
+
+    color: #fff !important;
+
+
+
+}
+
+
+
+#vegetablesGrid .vegetable-buy-now:hover {
+
+
+
+    background: #3b4248 !important;
+
+
+
+    border-color: #3b4248 !important;
+
+
+
+}
+
+
+
+#vegetablesGrid .vegetable-details-link {
+
+
+
+    display: inline-flex !important;
+
+
+
+    align-items: center !important;
+
+
+
+    justify-content: space-between !important;
+
+
+
+    gap: 8px !important;
+
+
+
+    margin-top: 12px !important;
+
+
+
+    padding-top: 10px !important;
+
+
+
+    border-top: 1px solid #edf0e8 !important;
+
+
+
+    color: #557a18 !important;
+
+
+
+    font-size: 11px !important;
+
+
+
+    font-weight: 700 !important;
+
+
+
+}
+
+
+
+#vegetablesGrid .vegetable-details-link:hover {
+
+
+
+    color: #2f4d08 !important;
+
+
+
+}
+
+
+
+#vegetablesGrid .vegetable-empty-state,
+
+
+
+#vegetablesGrid .empty-state {
+
+
+
+    grid-column: 1 / -1 !important;
+
+
+
+}
+
+
+
+@media (max-width: 1199.98px) {
+
+
+
+    #vegetablesMarketplace .vegetables-grid,
+
+
+
+    #vegetablesGrid.vegetables-grid {
+
+
+
+        grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+
+
+
+        gap: 20px !important;
+
+
+
+    }
+
+
+
+}
+
+
+
+@media (max-width: 767.98px) {
+
+
+
+    #vegetablesMarketplace .vegetables-grid,
+
+
+
+    #vegetablesGrid.vegetables-grid {
+
+
+
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+
+
+
+        gap: 14px !important;
+
+
+
+    }
+
+
+
+    #vegetablesGrid .product-image-wrapper {
+
+
+
+        height: 155px !important;
+
+
+
+        min-height: 155px !important;
+
+
+
+        padding: 10px !important;
+
+
+
+    }
+
+
+
+    #vegetablesGrid .product-card-content {
+
+
+
+        padding: 13px 11px !important;
+
+
+
+    }
+
+
+
+    #vegetablesGrid .vegetablesname {
+
+
+
+        min-height: 44px !important;
+
+
+
+        font-size: 15px !important;
+
+
+
+    }
+
+
+
+    #vegetablesGrid .current-price {
+
+
+
+        font-size: 19px !important;
+
+
+
+    }
+
+
+
+    #vegetablesGrid .vegetable-add-cart,
+
+
+
+    #vegetablesGrid .vegetable-buy-now {
+
+
+
+        font-size: 11px !important;
+
+
+
+        padding: 8px 6px !important;
+
+
+
+    }
+
+
+
+}
+
+
+
+@media (max-width: 420px) {
+
+
+
+    #vegetablesMarketplace .vegetables-grid,
+
+
+
+    #vegetablesGrid.vegetables-grid {
+
+
+
+        grid-template-columns: minmax(0, 1fr) !important;
+
+
+
+    }
+
+
+
+    #vegetablesGrid .product-image-wrapper {
+
+
+
+        height: 190px !important;
+
+
+
+        min-height: 190px !important;
+
+
+
+    }
+
+
+
+}
+
+
+
+/* =========================================================
+
+
+
+   19. COMPACT PRODUCT CARDS — REDUCED HEIGHT / TIGHT CONTENT
+
+
+
+   Final overrides for the ORGO vegetables marketplace.
+
+
+
+   \========================================================= */
+
+
+
+#vegetablesMarketplace #vegetablesGrid.vegetables-grid {
+
+
+
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+
+
+
+    align-items: start !important;
+
+
+
+    gap: 18px !important;
+
+
+
+}
+
+
+
+#vegetablesGrid .product-card {
+
+
+
+    height: auto !important;
+
+
+
+    min-height: 0 !important;
+
+
+
+    align-self: start !important;
+
+
+
+    border-radius: 11px !important;
+
+
+
+}
+
+
+
+#vegetablesGrid .product-image-wrapper {
+
+
+
+    height: 132px !important;
+
+
+
+    min-height: 132px !important;
+
+
+
+    padding: 9px !important;
+
+
+
+}
+
+
+
+#vegetablesGrid .product-badge {
+
+
+
+    top: 8px !important;
+
+
+
+    left: 8px !important;
+
+
+
+    padding: 3px 7px !important;
+
+
+
+    font-size: 9px !important;
+
+
+
+}
+
+
+
+#vegetablesGrid .vegetable-wishlist-button {
+
+
+
+    top: 7px !important;
+
+
+
+    right: 7px !important;
+
+
+
+    width: 28px !important;
+
+
+
+    height: 28px !important;
+
+
+
+    font-size: 12px !important;
+
+
+
+}
+
+
+
+#vegetablesGrid .product-card-content {
+
+
+
+    flex: 0 1 auto !important;
+
+
+
+    padding: 11px 12px 12px !important;
+
+
+
+}
+
+
+
+#vegetablesGrid .vegetable-product-category {
+
+
+
+    margin-bottom: 2px !important;
+
+
+
+    font-size: 9px !important;
+
+
+
+    letter-spacing: .8px !important;
+
+
+
+    line-height: 1.3 !important;
+
+
+
+}
+
+
+
+#vegetablesGrid .vegetablesname {
+
+
+
+    min-height: 0 !important;
+
+
+
+    margin: 0 0 5px !important;
+
+
+
+    font-size: 15px !important;
+
+
+
+    line-height: 1.3 !important;
+
+
+
+    overflow-wrap: normal !important;
+
+
+
+}
+
+
+
+#vegetablesGrid .vegetable-rating {
+
+
+
+    gap: 5px !important;
+
+
+
+    margin: 0 0 5px !important;
+
+
+
+}
+
+
+
+#vegetablesGrid .rating-stars {
+
+
+
+    font-size: 12px !important;
+
+
+
+    letter-spacing: 0 !important;
+
+
+
+}
+
+
+
+#vegetablesGrid .rating-value {
+
+
+
+    font-size: 10px !important;
+
+
+
+}
+
+
+
+#vegetablesGrid .vegetable-farmer {
+
+
+
+    min-height: 0 !important;
+
+
+
+    margin: 0 0 5px !important;
+
+
+
+    font-size: 10px !important;
+
+
+
+    line-height: 1.35 !important;
+
+
+
+}
+
+
+
+#vegetablesGrid .vegetable-product-labels {
+
+
+
+    min-height: 0 !important;
+
+
+
+    gap: 4px !important;
+
+
+
+    margin: 0 0 6px !important;
+
+
+
+}
+
+
+
+#vegetablesGrid .organic-label,
+
+
+
+#vegetablesGrid .farmgrown-label {
+
+
+
+    padding: 2px 6px !important;
+
+
+
+    font-size: 9px !important;
+
+
+
+    line-height: 1.35 !important;
+
+
+
+}
+
+
+
+#vegetablesGrid .vegetable-price-row {
+
+
+
+    gap: 5px !important;
+
+
+
+    margin: 0 0 8px !important;
+
+
+
+    padding: 6px 0 7px !important;
+
+
+
+}
+
+
+
+#vegetablesGrid .current-price {
+
+
+
+    font-size: 19px !important;
+
+
+
+    line-height: 1.15 !important;
+
+
+
+}
+
+
+
+#vegetablesGrid .vegetable-unit {
+
+
+
+    font-size: 10px !important;
+
+
+
+}
+
+
+
+#vegetablesGrid .vegetable-product-actions {
+
+
+
+    gap: 6px !important;
+
+
+
+    margin-top: 0 !important;
+
+
+
+}
+
+
+
+#vegetablesGrid .vegetable-quantity-control {
+
+
+
+    min-height: 29px !important;
+
+
+
+    border-radius: 5px !important;
+
+
+
+}
+
+
+
+#vegetablesGrid .vegetable-quantity-control .quantity-btn {
+
+
+
+    flex-basis: 31px !important;
+
+
+
+    height: 27px !important;
+
+
+
+    font-size: 16px !important;
+
+
+
+}
+
+
+
+#vegetablesGrid .vegetable-quantity-control .vegetable-quantity {
+
+
+
+    width: 40px !important;
+
+
+
+    height: 27px !important;
+
+
+
+    font-size: 11px !important;
+
+
+
+}
+
+
+
+#vegetablesGrid .vegetable-add-cart,
+
+
+
+#vegetablesGrid .vegetable-buy-now {
+
+
+
+    min-height: 31px !important;
+
+
+
+    padding: 6px 8px !important;
+
+
+
+    border-radius: 5px !important;
+
+
+
+    font-size: 11px !important;
+
+
+
+    line-height: 1.2 !important;
+
+
+
+}
+
+
+
+#vegetablesGrid .vegetable-buy-now {
+
+
+
+    margin-top: 6px !important;
+
+
+
+}
+
+
+
+#vegetablesGrid .vegetable-details-link {
+
+
+
+    gap: 5px !important;
+
+
+
+    margin-top: 8px !important;
+
+
+
+    padding-top: 7px !important;
+
+
+
+    font-size: 10px !important;
+
+
+
+    line-height: 1.35 !important;
+
+
+
+}
+
+
+
+@media (max-width: 1199.98px) {
+
+
+
+    #vegetablesMarketplace #vegetablesGrid.vegetables-grid {
+
+
+
+        grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+
+
+
+        gap: 16px !important;
+
+
+
+    }
+
+
+
+}
+
+
+
+@media (max-width: 767.98px) {
+
+
+
+    #vegetablesMarketplace #vegetablesGrid.vegetables-grid {
+
+
+
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+
+
+
+        gap: 12px !important;
+
+
+
+    }
+
+
+
+    #vegetablesGrid .product-image-wrapper {
+
+
+
+        height: 115px !important;
+
+
+
+        min-height: 115px !important;
+
+
+
+        padding: 7px !important;
+
+
+
+    }
+
+
+
+    #vegetablesGrid .product-card-content {
+
+
+
+        padding: 9px !important;
+
+
+
+    }
+
+
+
+    #vegetablesGrid .vegetablesname {
+
+
+
+        font-size: 13px !important;
+
+
+
+    }
+
+
+
+    #vegetablesGrid .vegetable-farmer {
+
+
+
+        font-size: 9px !important;
+
+
+
+    }
+
+
+
+    #vegetablesGrid .current-price {
+
+
+
+        font-size: 17px !important;
+
+
+
+    }
+
+
+
+    #vegetablesGrid .vegetable-add-cart,
+
+
+
+    #vegetablesGrid .vegetable-buy-now {
+
+
+
+        font-size: 10px !important;
+
+
+
+        padding: 6px 4px !important;
+
+
+
+    }
+
+
+
+}
+
+
+
+@media (max-width: 380px) {
+
+
+
+    #vegetablesMarketplace #vegetablesGrid.vegetables-grid {
+
+
+
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+
+
+
+        gap: 8px !important;
+
+
+
+    }
+
+
+
+    #vegetablesGrid .product-image-wrapper {
+
+
+
+        height: 95px !important;
+
+
+
+        min-height: 95px !important;
+
+
+
+    }
+
+
+
+    #vegetablesGrid .product-card-content {
+
+
+
+        padding: 8px !important;
+
+
+
+    }
+
+
+
+    #vegetablesGrid .vegetable-quantity-control .quantity-btn {
+
+
+
+        flex-basis: 25px !important;
+
+
+
+    }
+
+
+
+}
+
+
+
+/* =========================================================
+
+
+
+   22. FINAL LAYOUT: PRICE + QUANTITY / BUY + CART SIDE BY SIDE
+
+
+
+   \========================================================= */
+
+
+
+#vegetablesGrid .vegetable-price-row {
+
+
+
+    display: flex !important;
+
+
+
+    align-items: center !important;
+
+
+
+    justify-content: space-between !important;
+
+
+
+    flex-wrap: nowrap !important;
+
+
+
+    gap: 6px !important;
+
+
+
+    min-width: 0 !important;
+
+
+
+    margin: 0 0 8px !important;
+
+
+
+    padding: 6px 0 7px !important;
+
+
+
+}
+
+
+
+#vegetablesGrid .vegetable-price-row .current-price,
+
+
+
+#vegetablesGrid .vegetable-price-row .vegetable-unit {
+
+
+
+    flex: 0 0 auto !important;
+
+
+
+}
+
+
+
+#vegetablesGrid .vegetable-price-row .vegetable-quantity-control {
+
+
+
+    display: flex !important;
+
+
+
+    align-items: center !important;
+
+
+
+    justify-content: center !important;
+
+
+
+    flex: 0 1 116px !important;
+
+
+
+    width: 116px !important;
+
+
+
+    min-width: 88px !important;
+
+
+
+    min-height: 30px !important;
+
+
+
+    height: 30px !important;
+
+
+
+    margin-left: auto !important;
+
+
+
+    overflow: hidden !important;
+
+
+
+    border: 1px solid #dfe5d5 !important;
+
+
+
+    border-radius: 5px !important;
+
+
+
+    background: #fff !important;
+
+
+
+}
+
+
+
+#vegetablesGrid .vegetable-price-row .vegetable-quantity-control .quantity-btn {
+
+
+
+    display: inline-flex !important;
+
+
+
+    align-items: center !important;
+
+
+
+    justify-content: center !important;
+
+
+
+    flex: 0 0 27px !important;
+
+
+
+    width: 27px !important;
+
+
+
+    height: 28px !important;
+
+
+
+    padding: 0 !important;
+
+
+
+    border: 0 !important;
+
+
+
+    border-radius: 0 !important;
+
+
+
+    background: #f1f4e9 !important;
+
+
+
+    color: #355d13 !important;
+
+
+
+    font-size: 15px !important;
+
+
+
+    line-height: 1 !important;
+
+
+
+}
+
+
+
+#vegetablesGrid .vegetable-price-row .vegetable-quantity-control .vegetable-quantity {
+
+
+
+    flex: 1 1 25px !important;
+
+
+
+    width: 25px !important;
+
+
+
+    min-width: 20px !important;
+
+
+
+    height: 28px !important;
+
+
+
+    margin: 0 !important;
+
+
+
+    padding: 0 2px !important;
+
+
+
+    border: 0 !important;
+
+
+
+    border-radius: 0 !important;
+
+
+
+    background: #fff !important;
+
+
+
+    color: #24272c !important;
+
+
+
+    text-align: center !important;
+
+
+
+    font-size: 11px !important;
+
+
+
+    appearance: textfield;
+
+
+
+    -moz-appearance: textfield;
+
+
+
+}
+
+
+
+#vegetablesGrid .vegetable-price-row .vegetable-quantity-control .vegetable-quantity::-webkit-inner-spin-button,
+
+
+
+#vegetablesGrid .vegetable-price-row .vegetable-quantity-control .vegetable-quantity::-webkit-outer-spin-button {
+
+
+
+    margin: 0;
+
+
+
+    -webkit-appearance: none;
+
+
+
+}
+
+
+
+#vegetablesGrid .vegetable-product-actions {
+
+
+
+    display: grid !important;
+
+
+
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) !important;
+
+
+
+    align-items: stretch !important;
+
+
+
+    gap: 7px !important;
+
+
+
+    width: 100% !important;
+
+
+
+    margin: 0 !important;
+
+
+
+}
+
+
+
+#vegetablesGrid .vegetable-product-actions .vegetable-buy-now,
+
+
+
+#vegetablesGrid .vegetable-product-actions .vegetable-add-cart {
+
+
+
+    display: inline-flex !important;
+
+
+
+    align-items: center !important;
+
+
+
+    justify-content: center !important;
+
+
+
+    width: 100% !important;
+
+
+
+    min-width: 0 !important;
+
+
+
+    min-height: 34px !important;
+
+
+
+    margin: 0 !important;
+
+
+
+    padding: 7px 5px !important;
+
+
+
+    border-radius: 5px !important;
+
+
+
+    font-size: 10px !important;
+
+
+
+    font-weight: 700 !important;
+
+
+
+    line-height: 1.2 !important;
+
+
+
+    white-space: nowrap !important;
+
+
+
+}
+
+
+
+#vegetablesGrid .vegetable-product-actions .vegetable-buy-now {
+
+
+
+    order: 1 !important;
+
+
+
+}
+
+
+
+#vegetablesGrid .vegetable-product-actions .vegetable-add-cart {
+
+
+
+    order: 2 !important;
+
+
+
+}
+
+
+
+#vegetablesGrid .vegetable-details-link {
+
+
+
+    margin-top: 7px !important;
+
+
+
+}
+
+
+
+@media (max-width: 767.98px) {
+
+
+
+    #vegetablesGrid .vegetable-price-row {
+
+
+
+        gap: 4px !important;
+
+
+
+    }
+
+
+
+    #vegetablesGrid .vegetable-price-row .vegetable-quantity-control {
+
+
+
+        flex-basis: 96px !important;
+
+
+
+        width: 96px !important;
+
+
+
+        min-width: 80px !important;
+
+
+
+    }
+
+
+
+    #vegetablesGrid .vegetable-price-row .vegetable-quantity-control .quantity-btn {
+
+
+
+        flex-basis: 23px !important;
+
+
+
+        width: 23px !important;
+
+
+
+    }
+
+
+
+    #vegetablesGrid .current-price {
+
+
+
+        font-size: 16px !important;
+
+
+
+    }
+
+
+
+    #vegetablesGrid .vegetable-unit {
+
+
+
+        font-size: 9px !important;
+
+
+
+    }
+
+
+
+    #vegetablesGrid .vegetable-product-actions {
+
+
+
+        gap: 5px !important;
+
+
+
+    }
+
+
+
+    #vegetablesGrid .vegetable-product-actions .vegetable-buy-now,
+
+
+
+    #vegetablesGrid .vegetable-product-actions .vegetable-add-cart {
+
+
+
+        font-size: 9px !important;
+
+
+
+        padding: 7px 3px !important;
+
+
+
+    }
+
+
+
+}
+
+
+
+/* =========================================================
+
+
+
+   20. VEGETABLE CARD HOVER ANIMATION — VIDEO-INSPIRED
+
+
+
+   Vegetable image gently lifts/zooms when the pointer hovers
+
+
+
+   over a card. Card lifts smoothly; controls remain usable.
+
+
+
+   \========================================================= */
+
+
+
+#vegetablesGrid .product-card {
+
+
+
+    transform: translateY(0);
+
+
+
+    transform-origin: center bottom;
+
+
+
+    transition:
+
+
+
+        transform 280ms cubic-bezier(.2,.75,.25,1),
+
+
+
+        box-shadow 280ms ease,
+
+
+
+        border-color 280ms ease;
+
+
+
+}
+
+
+
+#vegetablesGrid .product-card:hover {
+
+
+
+    transform: translateY(-6px);
+
+
+
+    box-shadow: 0 16px 32px rgba(35, 48, 24, 0.16);
+
+
+
+    border-color: #c6dc8a;
+
+
+
+}
+
+
+
+#vegetablesGrid .product-image-wrapper {
+
+
+
+    perspective: 700px;
+
+
+
+}
+
+
+
+#vegetablesGrid .product-image-wrapper > img {
+
+
+
+    transform: scale(1);
+
+
+
+    transform-origin: center;
+
+
+
+    will-change: transform;
+
+
+
+    transition: transform 420ms cubic-bezier(.2,.75,.25,1), filter 420ms ease;
+
+
+
+}
+
+
+
+#vegetablesGrid .product-card:hover .product-image-wrapper > img {
+
+
+
+    transform: scale(1.12) rotate(-2deg);
+
+
+
+    filter: saturate(1.08);
+
+
+
+}
+
+
+
+#vegetablesGrid .product-badge {
+
+
+
+    transition: transform 280ms ease, box-shadow 280ms ease;
+
+
+
+}
+
+
+
+#vegetablesGrid .product-card:hover .product-badge {
+
+
+
+    transform: translateY(-2px);
+
+
+
+    box-shadow: 0 4px 10px rgba(70, 100, 20, 0.16);
+
+
+
+}
+
+
+
+#vegetablesGrid .vegetable-wishlist-button {
+
+
+
+    transition: transform 220ms ease, box-shadow 220ms ease, background-color 220ms ease;
+
+
+
+}
+
+
+
+#vegetablesGrid .vegetable-wishlist-button:hover {
+
+
+
+    transform: scale(1.1);
+
+
+
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.12);
+
+
+
+}
+
+
+
+#vegetablesGrid .vegetable-add-cart,
+
+
+
+#vegetablesGrid .vegetable-buy-now {
+
+
+
+    transition: transform 200ms ease, filter 200ms ease, box-shadow 200ms ease;
+
+
+
+}
+
+
+
+#vegetablesGrid .vegetable-add-cart:hover,
+
+
+
+#vegetablesGrid .vegetable-buy-now:hover {
+
+
+
+    transform: translateY(-2px);
+
+
+
+    filter: brightness(1.04);
+
+
+
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.12);
+
+
+
+}
+
+
+
+#vegetablesGrid .quantity-btn {
+
+
+
+    transition: background-color 180ms ease, transform 180ms ease;
+
+
+
+}
+
+
+
+#vegetablesGrid .quantity-btn:hover {
+
+
+
+    transform: scale(1.08);
+
+
+
+}
+
+
+
+@media (prefers-reduced-motion: reduce) {
+
+
+
+    #vegetablesGrid .product-card,
+
+
+
+    #vegetablesGrid .product-image-wrapper > img,
+
+
+
+    #vegetablesGrid .product-badge,
+
+
+
+    #vegetablesGrid .vegetable-wishlist-button,
+
+
+
+    #vegetablesGrid .vegetable-add-cart,
+
+
+
+    #vegetablesGrid .vegetable-buy-now,
+
+
+
+    #vegetablesGrid .quantity-btn {
+
+
+
+        transition: none !important;
+
+
+
+        animation: none !important;
+
+
+
+    }
+
+
+
+    #vegetablesGrid .product-card:hover,
+
+
+
+    #vegetablesGrid .product-card:hover .product-image-wrapper > img,
+
+
+
+    #vegetablesGrid .vegetable-wishlist-button:hover,
+
+
+
+    #vegetablesGrid .vegetable-add-cart:hover,
+
+
+
+    #vegetablesGrid .vegetable-buy-now:hover,
+
+
+
+    #vegetablesGrid .quantity-btn:hover {
+
+
+
+        transform: none !important;
+
+
+
+    }
+
+
+
+}
+
+
+
+/* FINAL OVERRIDE: animate ONLY the vegetable image, never the whole card */
+
+
+
+#vegetablesGrid .product-card,
+
+
+
+#vegetablesGrid .product-card:hover {
+
+
+
+    transform: none !important;
+
+
+
+    translate: none !important;
+
+
+
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.06) !important;
+
+
+
+    border-color: #e1e8d8 !important;
+
+
+
+}
+
+
+
+/* Hovering elsewhere on the card must not animate the image */
+
+
+
+#vegetablesGrid .product-card:hover .product-image-wrapper > img {
+
+
+
+    transform: scale(1) !important;
+
+
+
+    filter: none !important;
+
+
+
+}
+
+
+
+/* Animate only when the pointer is directly over the image area */
+
+
+
+#vegetablesGrid .product-card .product-image-wrapper:hover > img {
+
+
+
+    transform: scale(1.12) rotate(-2deg) !important;
+
+
+
+    filter: saturate(1.08) !important;
+
+
+
+}
+
+
+
+#vegetablesGrid .product-card:hover .product-badge {
+
+
+
+    transform: none !important;
+
+
+
+    box-shadow: none !important;
+
+
+
+}
+
+
+
+/* =========================================================
+
+
+
+   UPDATED SLOGAN / SUPPORT LOCAL FARMERS HERO
+
+
+
+   Works with the revised .slogo HTML content
+
+
+
+   \========================================================= */
+
+
+
+.slogo {
+
+
+
+    position: relative;
+
+
+
+    isolation: isolate;
+
+
+
+    width: 100%;
+
+
+
+    min-height: 360px;
+
+
+
+    padding: 30px 0;
+
+
+
+    background-image: url('/Images/strawberry-field.jpg');
+
+
+
+    background-position: center center;
+
+
+
+    background-size: cover;
+
+
+
+    background-repeat: no-repeat;
+
+
+
+    background-attachment: fixed;
+
+
+
+}
+
+
+
+.slogo .slogan {
+
+
+
+    display: flex;
+
+
+
+    align-items: center;
+
+
+
+    justify-content: center;
+
+
+
+    min-height: 360px;
+
+
+
+    padding: 45px 20px;
+
+
+
+    text-align: center;
+
+
+
+    background: rgba(0, 0, 0, 0.56);
+
+
+
+}
+
+
+
+.slogo .content {
+
+
+
+    width: 100%;
+
+
+
+    max-width: 1120px;
+
+
+
+    margin: 0 auto;
+
+
+
+}
+
+
+
+.slogo .heading2 {
+
+
+
+    width: 100%;
+
+
+
+    max-width: 900px;
+
+
+
+    margin: 0 auto;
+
+
+
+    color: #f5f8f0;
+
+
+
+}
+
+
+
+.slogo .heading2 .support-farmers-icon {
+
+
+
+    display: flex;
+
+
+
+    align-items: center;
+
+
+
+    justify-content: center;
+
+
+
+    width: 68px;
+
+
+
+    height: 68px;
+
+
+
+    margin: 0 auto 18px;
+
+
+
+    border: 1px solid rgba(255, 255, 255, 0.42);
+
+
+
+    border-radius: 18px;
+
+
+
+    background: #a5c936;
+
+
+
+    color: #24272c;
+
+
+
+    font-size: 28px;
+
+
+
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+
+
+
+}
+
+
+
+.slogo .heading2 .vegetable-section-label {
+
+
+
+    display: inline-block;
+
+
+
+    margin: 0 0 10px;
+
+
+
+    color: #c9e875;
+
+
+
+    font-size: 12px;
+
+
+
+    font-weight: 800;
+
+
+
+    letter-spacing: 2px;
+
+
+
+    line-height: 1.5;
+
+
+
+    text-transform: uppercase;
+
+
+
+}
+
+
+
+.slogo .heading2 h1 {
+
+
+
+    max-width: 850px;
+
+
+
+    margin: 0 auto 17px;
+
+
+
+    color: #ffffff;
+
+
+
+    font-family: "Roboto", sans-serif;
+
+
+
+    font-size: clamp(27px, 3.5vw, 38px);
+
+
+
+    font-style: normal;
+
+
+
+    font-weight: 800;
+
+
+
+    line-height: 1.25;
+
+
+
+    letter-spacing: 0.2px;
+
+
+
+    text-align: center;
+
+
+
+    text-wrap: balance;
+
+
+
+}
+
+
+
+.slogo .heading2 p {
+
+
+
+    max-width: 740px;
+
+
+
+    margin: 0 auto 25px;
+
+
+
+    color: rgba(255, 255, 255, 0.91);
+
+
+
+    font-family: "Roboto", sans-serif;
+
+
+
+    font-size: 16px;
+
+
+
+    font-weight: 400;
+
+
+
+    line-height: 1.85;
+
+
+
+    text-align: center;
+
+
+
+}
+
+
+
+.slogo .heading2 .btn,
+
+
+
+.slogo .heading2 .support-farmers-btn {
+
+
+
+    display: inline-flex;
+
+
+
+    align-items: center;
+
+
+
+    justify-content: center;
+
+
+
+    gap: 10px;
+
+
+
+    min-height: 46px;
+
+
+
+    padding: 12px 23px;
+
+
+
+    border: 1px solid #a5c936;
+
+
+
+    border-radius: 7px;
+
+
+
+    background: #a5c936;
+
+
+
+    color: #24272c;
+
+
+
+    font-family: "Roboto", sans-serif;
+
+
+
+    font-size: 14px;
+
+
+
+    font-weight: 800;
+
+
+
+    line-height: 1.4;
+
+
+
+    text-align: center;
+
+
+
+    text-decoration: none;
+
+
+
+    transition: background 0.25s ease, color 0.25s ease,
+
+
+
+                border-color 0.25s ease, transform 0.25s ease,
+
+
+
+                box-shadow 0.25s ease;
+
+
+
+}
+
+
+
+.slogo .heading2 .btn:hover,
+
+
+
+.slogo .heading2 .support-farmers-btn:hover {
+
+
+
+    border-color: #ffffff;
+
+
+
+    background: #ffffff;
+
+
+
+    color: #24272c;
+
+
+
+    transform: translateY(-2px);
+
+
+
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.2);
+
+
+
+}
+
+
+
+.slogo .heading2 .btn i,
+
+
+
+.slogo .heading2 .support-farmers-btn i {
+
+
+
+    font-size: 13px;
+
+
+
+    transition: transform 0.25s ease;
+
+
+
+}
+
+
+
+.slogo .heading2 .btn:hover i,
+
+
+
+.slogo .heading2 .support-farmers-btn:hover i {
+
+
+
+    transform: translateX(3px);
+
+
+
+}
+
+
+
+/* Responsive slogan section */
+
+
+
+@media (max-width: 768px) {
+
+
+
+    .slogo {
+
+
+
+        min-height: 320px;
+
+
+
+        padding: 20px 0;
+
+
+
+        background-attachment: scroll;
+
+
+
+        background-position: center;
+
+
+
+    }
+
+
+
+    .slogo .slogan {
+
+
+
+        min-height: 320px;
+
+
+
+        padding: 38px 20px;
+
+
+
+    }
+
+
+
+    .slogo .heading2 .support-farmers-icon {
+
+
+
+        width: 58px;
+
+
+
+        height: 58px;
+
+
+
+        margin-bottom: 15px;
+
+
+
+        border-radius: 15px;
+
+
+
+        font-size: 24px;
+
+
+
+    }
+
+
+
+    .slogo .heading2 .vegetable-section-label {
+
+
+
+        font-size: 11px;
+
+
+
+        letter-spacing: 1.6px;
+
+
+
+    }
+
+
+
+    .slogo .heading2 h1 {
+
+
+
+        margin-bottom: 14px;
+
+
+
+        font-size: clamp(24px, 5vw, 32px);
+
+
+
+        line-height: 1.3;
+
+
+
+    }
+
+
+
+    .slogo .heading2 p {
+
+
+
+        margin-bottom: 21px;
+
+
+
+        font-size: 15px;
+
+
+
+        line-height: 1.75;
+
+
+
+    }
+
+
+
+    .slogo .heading2 .btn,
+
+
+
+    .slogo .heading2 .support-farmers-btn {
+
+
+
+        min-height: 44px;
+
+
+
+        padding: 11px 19px;
+
+
+
+        font-size: 13px;
+
+
+
+    }
+
+
+
+}
+
+
+
+@media (max-width: 480px) {
+
+
+
+    .slogo .slogan {
+
+
+
+        padding: 32px 16px;
+
+
+
+    }
+
+
+
+    .slogo .heading2 .support-farmers-icon {
+
+
+
+        width: 52px;
+
+
+
+        height: 52px;
+
+
+
+        margin-bottom: 13px;
+
+
+
+        font-size: 22px;
+
+
+
+    }
+
+
+
+    .slogo .heading2 .vegetable-section-label {
+
+
+
+        font-size: 10px;
+
+
+
+        letter-spacing: 1.4px;
+
+
+
+    }
+
+
+
+    .slogo .heading2 h1 {
+
+
+
+        font-size: 23px;
+
+
+
+    }
+
+
+
+    .slogo .heading2 p {
+
+
+
+        font-size: 14px;
+
+
+
+        line-height: 1.7;
+
+
+
+    }
+
+
+
+    .slogo .heading2 .btn,
+
+
+
+    .slogo .heading2 .support-farmers-btn {
+
+
+
+        width: auto;
+
+
+
+        max-width: 100%;
+
+
+
+        padding: 10px 16px;
+
+
+
+        font-size: 12px;
+
+
+
+    }
+
+
+
+}
+
+
+
+@media (prefers-reduced-motion: reduce) {
+
+
+
+    .slogo .heading2 .btn,
+
+
+
+    .slogo .heading2 .support-farmers-btn,
+
+
+
+    .slogo .heading2 .btn i,
+
+
+
+    .slogo .heading2 .support-farmers-btn i {
+
+
+
+        transition: none;
+
+
+
+    }
+
+
+
+}
+
+
+
+/* NAVBAR FINAL MATCH: same text sizing and plain Shop dropdown as Home page */
+
+#mainHeader .nav-link.navcontent {
+
+    font-size: 15px !important;
+
+    font-weight: 600 !important;
+
+}
+
+
+
+#mainHeader .profile {
+
+    min-width: 190px !important;
+
+    padding: 8px !important;
+
+    border: 1px solid #3b4147 !important;
+
+    border-radius: 10px !important;
+
+    background: #24272c !important;
+
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.25) !important;
+
+}
+
+
+
+#mainHeader .profile .dropdown-item {
+
+    display: block !important;
+
+    padding: 10px 12px !important;
+
+    font-size: 14px !important;
+
+    font-weight: 400 !important;
+
+    color: #f1f3f5 !important;
+
+    background: transparent !important;
+
+}
+
+
+
+/* Remove category icons from the Shop dropdown, like Home page */
+
+#mainHeader #shopDropdown + .profile .dropdown-item i,
+
+#mainHeader .navbar-nav .dropdown-menu[aria-labelledby="shopDropdown"] .dropdown-item i,
+
+#mainHeader .navbar-nav .dropdown-menu[aria-labelledby="shopDropdown"] .dropdown-item svg {
+
+    display: none !important;
+
+}
+
+
+
+#mainHeader .navbar-nav .dropdown-menu[aria-labelledby="shopDropdown"] .dropdown-item:hover,
+
+#mainHeader .navbar-nav .dropdown-menu[aria-labelledby="shopDropdown"] .dropdown-item:focus,
+
+#mainHeader .navbar-nav .dropdown-menu[aria-labelledby="shopDropdown"] .dropdown-item.active {
+
+    color: #f1f3f5 !important;
+
+    background: #343a40 !important;
+
+}
+
+
+
+/* =========================================================
+
+   VEGETABLES PAGE — MATCH THE ORIGINAL FRUITS CARD LAYOUT
+
+   These overrides keep the same compact price/quantity and action rows.
+
+   \========================================================= */
+
+.vegetables-grid, .vegetables-grid#vegetablesGrid, #vegetablesGrid {
+
+  display: grid !important;
+
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+
+  gap: 18px !important;
+
+  align-items: stretch;
+
+}
+
+#vegetablesGrid .product-card { display:flex; flex-direction:column; min-width:0; height:100%; }
+
+#vegetablesGrid .product-card-content { display:flex; flex-direction:column; flex:1; }
+
+#vegetablesGrid .vegetable-price-row {
+
+  display:grid !important; grid-template-columns:minmax(0,1fr) auto !important;
+
+  align-items:center !important; column-gap:10px; row-gap:0; width:100%;
+
+}
+
+#vegetablesGrid .vegetable-quantity-control { display:flex !important; align-items:center; flex:0 0 auto; }
+
+#vegetablesGrid .vegetable-product-actions { display:grid !important; grid-template-columns:1fr 1fr !important; gap:8px !important; }
+
+#vegetablesGrid .vegetable-buy-now, #vegetablesGrid .vegetable-add-cart { width:100% !important; min-width:0; }
+
+.slogo { background-image:url('/Images/strawberry-field.jpg') !important; background-position:center center !important; background-size:cover !important; background-repeat:no-repeat !important; }
+
+.slogo .slogan { background:rgba(0,0,0,.56) !important; }
+
+@media (max-width: 1100px) { .vegetables-grid, #vegetablesGrid { grid-template-columns:repeat(3,minmax(0,1fr)) !important; } }
+
+@media (max-width: 760px) { .vegetables-grid, #vegetablesGrid { grid-template-columns:repeat(2,minmax(0,1fr)) !important; gap:12px !important; } }
+
+@media (max-width: 480px) { .vegetables-grid, #vegetablesGrid { grid-template-columns:1fr !important; } }
+
+
+
+
+
+/* =========================================================
+
+   22. FINAL CARD ALIGNMENT FIXES
+
+   Keep price, unit and quantity on one aligned row like Fruits.
+
+   These final rules intentionally override earlier legacy card overrides.
+
+   \========================================================= */
+
+
+
+#vegetablesGrid .product-card {
+
+    display: flex;
+
+    flex-direction: column;
+
+    height: 100%;
+
+    min-width: 0;
+
+}
+
+
+
+#vegetablesGrid .product-card-content {
+
+    display: flex;
+
+    flex: 1 1 auto;
+
+    flex-direction: column;
+
+    min-width: 0;
+
+    padding: 12px 12px 12px;
+
+}
+
+
+
+#vegetablesGrid .product-card-content .vegetablesname {
+
+    min-height: 22px;
+
+    margin: 0 0 6px;
+
+    font-size: 15px;
+
+    line-height: 1.35;
+
+}
+
+
+
+#vegetablesGrid .vegetable-rating {
+
+    min-height: 16px;
+
+    margin-bottom: 6px;
+
+    gap: 5px;
+
+}
+
+
+
+#vegetablesGrid .vegetable-farmer {
+
+    min-height: 17px;
+
+    margin: 0 0 4px;
+
+}
+
+
+
+#vegetablesGrid .vegetable-product-labels {
+
+    min-height: 18px;
+
+    margin-bottom: 5px;
+
+}
+
+
+
+#vegetablesGrid .vegetable-price-row {
+
+    display: flex !important;
+
+    flex-direction: row !important;
+
+    align-items: center !important;
+
+    justify-content: space-between !important;
+
+    flex-wrap: nowrap !important;
+
+    gap: 8px !important;
+
+    width: 100%;
+
+    min-width: 0;
+
+    margin: auto 0 10px !important;
+
+    padding: 8px 0 !important;
+
+    border-top: 1px solid #edf0e8 !important;
+
+    border-bottom: 0 !important;
+
+}
+
+
+
+#vegetablesGrid .current-price {
+
+    flex: 0 0 auto;
+
+    margin: 0;
+
+    font-size: 19px !important;
+
+    line-height: 1.2 !important;
+
+    white-space: nowrap;
+
+}
+
+
+
+#vegetablesGrid .vegetable-unit {
+
+    flex: 0 1 auto;
+
+    margin: 0 auto 0 0;
+
+    font-size: 11px !important;
+
+    white-space: nowrap;
+
+}
+
+
+
+#vegetablesGrid .vegetable-quantity-control {
+
+    display: flex !important;
+
+    flex: 0 0 116px !important;
+
+    align-items: center !important;
+
+    justify-content: center !important;
+
+    width: 116px !important;
+
+    min-width: 116px !important;
+
+    max-width: 116px !important;
+
+    min-height: 31px !important;
+
+    height: 31px !important;
+
+    margin: 0 0 0 auto !important;
+
+    padding: 0 !important;
+
+    overflow: hidden !important;
+
+    border: 1px solid #dfe5d7 !important;
+
+    border-radius: 5px !important;
+
+    background: #fff !important;
+
+}
+
+
+
+#vegetablesGrid .vegetable-quantity-control .quantity-btn {
+
+    display: inline-flex !important;
+
+    flex: 0 0 27px !important;
+
+    align-items: center !important;
+
+    justify-content: center !important;
+
+    width: 27px !important;
+
+    min-width: 27px !important;
+
+    height: 30px !important;
+
+    margin: 0 !important;
+
+    padding: 0 !important;
+
+    border: 0 !important;
+
+    background: #f1f4e9 !important;
+
+    color: #355d13 !important;
+
+    font-size: 16px !important;
+
+    line-height: 1 !important;
+
+}
+
+
+
+#vegetablesGrid .vegetable-quantity-control .vegetable-quantity {
+
+    flex: 1 1 0 !important;
+
+    width: 60px !important;
+
+    min-width: 0 !important;
+
+    max-width: 60px !important;
+
+    height: 30px !important;
+
+    margin: 0 !important;
+
+    padding: 0 2px !important;
+
+    border: 0 !important;
+
+    border-right: 1px solid #e5e9df !important;
+
+    border-left: 1px solid #e5e9df !important;
+
+    border-radius: 0 !important;
+
+    text-align: center !important;
+
+    appearance: textfield;
+
+}
+
+
+
+#vegetablesGrid .vegetable-quantity-control .vegetable-quantity::-webkit-inner-spin-button,
+
+#vegetablesGrid .vegetable-quantity-control .vegetable-quantity::-webkit-outer-spin-button {
+
+    margin: 0;
+
+    appearance: none;
+
+}
+
+
+
+#vegetablesGrid .vegetable-product-actions {
+
+    display: grid !important;
+
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) !important;
+
+    align-items: stretch !important;
+
+    gap: 7px !important;
+
+    width: 100% !important;
+
+    margin: 0 !important;
+
+}
+
+
+
+#vegetablesGrid .vegetable-buy-now,
+
+#vegetablesGrid .vegetable-add-cart {
+
+    display: inline-flex !important;
+
+    align-items: center !important;
+
+    justify-content: center !important;
+
+    width: 100% !important;
+
+    min-width: 0 !important;
+
+    min-height: 36px !important;
+
+    height: 36px !important;
+
+    margin: 0 !important;
+
+    padding: 7px 5px !important;
+
+    border-radius: 5px !important;
+
+    font-size: 10px !important;
+
+    line-height: 1.2 !important;
+
+    white-space: nowrap;
+
+}
+
+
+
+#vegetablesGrid .vegetable-details-link {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    min-height: 32px;
+
+    margin-top: 7px;
+
+    padding: 7px 10px 0;
+
+    border-top: 1px solid #edf0e8;
+
+}
+
+
+
+.vegetable-demo-data-note {
+
+    margin: 0 0 12px;
+
+    color: #687078;
+
+    font-size: 11px;
+
+    line-height: 1.5;
+
+}
+
+
+
+.vegetable-demo-data-note i {
+
+    margin-right: 5px;
+
+    color: #648b08;
+
+}
+
+
+
+@media (max-width: 575.98px) {
+
+    #vegetablesGrid .product-card-content {
+
+        padding: 12px 11px;
+
+    }
+
+    #vegetablesGrid .vegetable-price-row {
+
+        gap: 5px !important;
+
+    }
+
+    #vegetablesGrid .current-price {
+
+        font-size: 18px !important;
+
+    }
+
+    #vegetablesGrid .vegetable-quantity-control {
+
+        flex-basis: 108px !important;
+
+        width: 108px !important;
+
+        min-width: 108px !important;
+
+        max-width: 108px !important;
+
+    }
+
+    #vegetablesGrid .vegetable-unit {
+
+        font-size: 10px !important;
+
+    }
+
+}
+
+
+
+
+
+/* =========================================================
+
+   HOME-MATCHING NAVBAR OVERRIDES (VEGETABLES PAGE)
+
+   Same navbar sizing/order/profile treatment as Home and Fruits.
+
+   Keeps the existing vegetables marketplace/card styles untouched.
+
+   \========================================================= */
+
+#mainHeader .nav-right {
+
+    gap: 9px !important;
+
+    flex-wrap: nowrap !important;
+
+    align-items: center;
+
+}
+
+
+
+#mainHeader .nav-link.navcontent {
+
+    font-size: 15px !important;
+
+    font-weight: 500 !important;
+
+}
+
+
+
+#mainHeader .nav-action-btn,
+
+#mainHeader .nav-search-btn {
+
+    min-height: 39px;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 7px;
+
+    padding: 7px 12px;
+
+    border-radius: 7px;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    line-height: 1.2;
+
+    white-space: nowrap;
+
+    text-decoration: none;
+
+    transition: color .2s ease, background .2s ease, border-color .2s ease;
+
+}
+
+
+
+#mainHeader .nav-right > a.nav-action-btn {
+
+    border: 1px solid #59634b;
+
+    color: #d5dfe7;
+
+    background: transparent;
+
+}
+
+
+
+#mainHeader .nav-right > a.nav-action-btn:hover,
+
+#mainHeader .nav-right > a.nav-action-btn:focus-visible {
+
+    border-color: var(--orgo-green);
+
+    color: var(--orgo-green);
+
+    background: rgba(165, 201, 54, .08);
+
+}
+
+
+
+#mainHeader .nav-search-btn {
+
+    border: 1px solid #168753;
+
+    color: #168753;
+
+    background: transparent;
+
+}
+
+
+
+#mainHeader .nav-search-btn:hover,
+
+#mainHeader .nav-search-btn:focus-visible {
+
+    border-color: #168753;
+
+    color: #fff;
+
+    background: #168753;
+
+}
+
+
+
+/* Profile text first, user icon to its right, with no dropdown arrow. */
+
+#mainHeader .nav-right .dropdown > .orgo-profile-toggle {
+
+    gap: 8px;
+
+    padding: 7px 12px;
+
+    border: 1px solid transparent;
+
+    color: #d5dfe7;
+
+    background: transparent;
+
+    font-size: 15px;
+
+    font-weight: 500;
+
+}
+
+
+
+#mainHeader .nav-right .dropdown > .orgo-profile-toggle:hover,
+
+#mainHeader .nav-right .dropdown > .orgo-profile-toggle:focus-visible,
+
+#mainHeader .nav-right .dropdown > .orgo-profile-toggle[aria-expanded="true"] {
+
+    color: var(--orgo-green);
+
+    background: transparent;
+
+    border-color: transparent;
+
+}
+
+
+
+#mainHeader .orgo-profile-toggle::after {
+
+    display: none !important;
+
+    content: none !important;
+
+}
+
+
+
+#mainHeader .orgo-profile-toggle .fa-user {
+
+    order: 2;
+
+    font-size: 15px;
+
+}
+
+
+
+#mainHeader .orgo-profile-toggle span {
+
+    order: 1;
+
+}
+
+
+
+@media (max-width: 1199.98px) {
+
+    #mainHeader .nav-right { gap: 7px !important; }
+
+    #mainHeader .nav-action-btn,
+
+    #mainHeader .nav-search-btn,
+
+    #mainHeader .nav-right .dropdown > .orgo-profile-toggle {
+
+        padding: 7px 9px;
+
+        font-size: 13px;
+
+    }
+
+}
+
+
+
+@media (max-width: 991.98px) {
+
+    #mainHeader .nav-right {
+
+        align-items: flex-start;
+
+        flex-wrap: wrap !important;
+
+        margin: 8px 0 5px;
+
+    }
+
+}
+
+
+/* Backend-driven vegetable cards */
+#vegetablesGrid.vegetables-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 24px;
+}
+#vegetablesGrid .product-card { width: 100%; min-width: 0; }
+#vegetablesGrid .product-image-wrapper img { width: 100%; height: 210px; object-fit: cover; }
+#vegetablesGrid .vegetable-price-row { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; }
+#vegetablesGrid .vegetable-quantity-control { margin-left: auto; display: inline-flex; align-items: center; gap: 0; }
+#vegetablesGrid .vegetable-quantity { width: 48px; min-height: 32px; text-align: center; border: 1px solid var(--orgo-border); }
+#vegetablesGrid .quantity-btn { min-width: 30px; min-height: 32px; border: 1px solid var(--orgo-border); background: var(--orgo-light); color: var(--orgo-green-dark); }
+#vegetablesGrid .vegetable-product-actions { display: flex; gap: 8px; margin-top: 12px; }
+#vegetablesGrid .vegetable-product-actions button { flex: 1; min-width: 0; }
+#vegetablesGrid .vegetables-loading-message { grid-column: 1 / -1; padding: 24px; text-align: center; color: var(--orgo-muted); }
+#orgoLogoutButton { width: 100%; border: 0; text-align: left; }
+@media (max-width: 1100px) {
+  #vegetablesGrid.vegetables-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 767.98px) {
+  #vegetablesGrid.vegetables-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+  #vegetablesGrid .product-image-wrapper img { height: 170px; }
+  #vegetablesGrid .vegetable-product-actions { flex-direction: column; }
+}
+@media (max-width: 420px) {
+  #vegetablesGrid.vegetables-grid { grid-template-columns: 1fr; }
+}
+
+/* Available stock shown separately from the customer's purchase quantity selector. */
+.product-stock {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    margin: 9px 0 10px;
+    padding: 7px 10px;
+    border: 1px solid #d6ead6;
+    border-radius: 7px;
+    background: #edf7ed;
+    color: #24723a;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+
+
+/* ORGO marketplace card polish: Amazon/Meesho-inspired, preserving ORGO colors */
+.product-card {
+    border: 1px solid #dfe5d5;
+    border-radius: 14px;
+    overflow: hidden;
+    background: #fff;
+    box-shadow: 0 5px 18px rgba(26, 43, 20, .07);
+    transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+}
+.product-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 28px rgba(26, 43, 20, .13);
+    border-color: #cbdcae;
+}
+.product-image-wrapper {
+    position: relative;
+    background: #f7f8f3;
+    overflow: hidden;
+}
+.product-image-wrapper img {
+    width: 100%;
+    object-fit: contain;
+    transition: transform .25s ease;
+}
+.product-card:hover .product-image-wrapper img { transform: scale(1.035); }
+.product-card-content { padding: 15px; }
+.product-card-content h3,
+.product-card-content .fruitsname,
+.product-card-content .vegetablesname,
+.product-card-content .seedsname,
+.product-card-content .agriculturalname {
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1.4;
+    color: #282c30;
+    margin: 7px 0;
+}
+.product-card .current-price {
+    color: #176b35;
+    font-size: 1.25rem;
+    font-weight: 800;
+}
+.product-card .product-stock {
+    margin-top: 10px;
+    padding: 8px 10px;
+    border: 1px solid #d3e8d0;
+    border-radius: 8px;
+    background: #eef8ee;
+    color: #176b35;
+    font-size: .82rem;
+    font-weight: 700;
+}
+.product-card .rating-stars { color: #f2a900; letter-spacing: 1px; }
+.product-card .fruit-farmer,
+.product-card .vegetable-farmer,
+.product-card .seed-farmer,
+.product-card .agri-farmer {
+    color: #626d63;
+    font-size: .82rem;
+    overflow-wrap: anywhere;
+}
+.product-card .fruit-product-actions,
+.product-card .vegetable-product-actions,
+.product-card .seed-product-actions,
+.product-card .agri-product-actions {
+    display: flex;
+    gap: 8px;
+    margin-top: 12px;
+}
+.product-card .fruit-product-actions button,
+.product-card .vegetable-product-actions button,
+.product-card .seed-product-actions button,
+.product-card .agri-product-actions button {
+    min-height: 40px;
+    border-radius: 8px;
+    font-weight: 700;
+}
+@media (max-width: 575.98px) {
+    .product-card-content { padding: 12px; }
+    .product-card .current-price { font-size: 1.1rem; }
+}
+
+
+/* PROFILE DROPDOWN - MATCH ABOUT US */
+#mainHeader .profile {
+    min-width: 190px;
+    padding: 8px;
+    border: 1px solid #424a3b;
+    border-radius: 9px;
+    color: #f3f5ef;
+    background: #24272c;
+    box-shadow: var(--orgo-shadow);
+}
+
+#mainHeader .profile .dropdown-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 12px;
+    border-radius: 6px;
+    color: #f3f5ef !important;
+    background: transparent !important;
+    font-size: 14px;
+    white-space: normal;
+}
+
+#mainHeader .profile .dropdown-item i {
+    width: 18px;
+    color: #f3f5ef !important;
+}
+
+#mainHeader .profile .dropdown-item:hover,
+#mainHeader .profile .dropdown-item:focus {
+    color: #d9f29a !important;
+    background: #353c2c !important;
+}
+
+#mainHeader .profile .dropdown-divider {
+    display: block;
+    width: calc(100% - 16px);
+    margin: 8px auto;
+    border-top: 1px solid #59634b;
+    opacity: 1;
+}

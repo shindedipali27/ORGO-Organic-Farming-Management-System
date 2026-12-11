@@ -1,0 +1,66 @@
+
+# ==============================
+# Operating System
+# ==============================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==============================
+# Java / Maven
+# ==============================
+ORGO/target/
+ORGO/**/target/
+ORGO/build/
+ORGO/**/build/
+
+# Keep Maven Wrapper files
+!ORGO/.mvn/wrapper/maven-wrapper.jar
+
+# ==============================
+# Eclipse / Spring Tool Suite
+# ==============================
+ORGO/.classpath
+ORGO/.project
+ORGO/.settings/
+ORGO/.springBeans
+ORGO/.sts4-cache
+ORGO/.apt_generated
+ORGO/.factorypath
+
+# ==============================
+# IntelliJ IDEA
+# ==============================
+ORGO/.idea/
+ORGO/*.iml
+ORGO/*.iws
+ORGO/*.ipr
+
+# ==============================
+# VS Code
+# ==============================
+ORGO/.vscode/
+
+# ==============================
+# Logs and temporary files
+# ==============================
+*.log
+*.tmp
+
+# ==============================
+# Private uploads
+# ==============================
+ORGO/uploads/
+ORGO/src/main/resources/uploads/
+
+# ==============================
+# Database export
+# ==============================
+database/*.sql
+
+# ==============================
+# Secrets and environment files
+# ==============================
+.env
+.env.*
+!.env.example

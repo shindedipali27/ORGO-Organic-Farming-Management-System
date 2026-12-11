@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="Complete your ORGO farm-fresh order.">
+
+  <meta name="theme-color" content="#24272c">
+
+  <title>Checkout | ORGO</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <link rel="stylesheet" href="/css/checkout.css">
+
+</head>
+
+<body>
+
+  <nav class="navbar navbar-expand-lg orgo-nav fixed-top" id="mainHeader">
+
+    <div class="container-fluid">
+
+      <a class="navbar-brand orgo-brand" href="/html/index.html"><img src="/Images/logo.png" alt="ORGO Logo"><span>ORGO</span></a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation"><i class="fas fa-bars"></i></button>
+
+      <div class="collapse navbar-collapse" id="mainNavbar">
+
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+          <li class="nav-item"><a class="nav-link" href="/html/index.html">Home</a></li>
+
+          <li class="nav-item"><a class="nav-link" href="/html/aboutus.html">About Us</a></li>
+
+          <li class="nav-item dropdown">
+
+            <a class="nav-link dropdown-toggle active" href="#" id="shopDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Shop</a>
+
+            <ul class="dropdown-menu orgo-shop-menu" aria-labelledby="shopDropdown">
+
+              <li><a class="dropdown-item" href="/html/fruits.html">Fruits</a></li>
+
+              <li><a class="dropdown-item" href="/html/vegitables.html">Vegetables</a></li>
+
+              <li><a class="dropdown-item" href="/html/seeds.html">Seeds</a></li>
+
+              <li><a class="dropdown-item" href="/html/aggricultural.html">Agricultural Products</a></li>
+
+            </ul>
+
+          </li>
+
+          <li class="nav-item"><a class="nav-link" href="/html/farming-guide.html">Farming Guide</a></li>
+
+          <li class="nav-item"><a class="nav-link" href="/html/index.html#contact">Contact Us</a></li>
+
+        </ul>
+
+        <div class="orgo-nav-actions">
+
+          <a href="/html/shopingcard.html" class="nav-action-btn" aria-label="Shopping cart"><i class="fa-solid fa-basket-shopping"></i><span>Cart</span><span id="cartCount" class="nav-count">0</span></a>
+
+          <a href="/html/wishlist.html" class="nav-action-btn" aria-label="Wishlist"><i class="fa-solid fa-heart"></i><span>Wishlist</span><span id="wishlistCount" class="nav-count">0</span></a>
+
+          <div class="dropdown">
+
+                                <button class="btn navcontent orgo-profile-toggle" id="orgo-profile-toggle" type="button"
+
+                                    data-bs-toggle="dropdown" aria-expanded="false">
+
+                                    <span id="orgo-profile-label">Profile</span>
+
+                                    <i class="fas fa-user orgo-profile-fallback" id="orgo-profile-fallback" aria-hidden="true"></i>
+
+                                    <img class="orgo-profile-avatar d-none" id="orgo-profile-avatar" alt="Customer avatar">
+
+                                </button>
+
+                                <ul class="dropdown-menu dropdown-menu-end profile" id="orgo-profile-menu">
+
+                                    <li id="orgo-guest-login"><a class="dropdown-item btn-login" href="/html/customer-login.html"><i class="fas fa-sign-in-alt me-2" aria-hidden="true"></i>Login</a></li>
+
+                                    <li id="orgo-guest-customer-signup"><a class="dropdown-item btn-login" href="/html/customer-registration.html"><i class="fas fa-user-plus me-2" aria-hidden="true"></i>Customer Sign Up</a></li>
+
+                                    <li id="orgo-guest-farmer-signup"><a class="dropdown-item btn-login" href="/html/farmer-registration.html"><i class="fas fa-tractor me-2" aria-hidden="true"></i>Farmer Sign Up</a></li>
+
+
+                                    <li id="orgo-account-link" class="d-none"><a class="dropdown-item" id="orgo-account-anchor" href="/html/customer-profile.html"><i class="fas fa-id-card me-2" aria-hidden="true"></i>My Profile</a></li>
+
+                                    <li id="orgo-farmer-profile-link" class="d-none"><a class="dropdown-item" id="orgo-farmer-profile-anchor" href="/html/farmer-profile.html"><i class="fas fa-id-card me-2" aria-hidden="true"></i>My Profile</a></li>
+
+                                    <li id="orgo-orders-link" class="d-none"><a class="dropdown-item" id="orgo-orders-anchor" href="/html/my-orders.html"><i class="fas fa-box me-2" aria-hidden="true"></i>My Orders</a></li>
+
+                                    <li id="orgo-dashboard-link" class="d-none"><a class="dropdown-item" id="orgo-dashboard-anchor" href="#"><i class="fas fa-gauge-high me-2" aria-hidden="true"></i><span id="orgo-dashboard-label">Dashboard</span></a></li>
+
+                                    <li id="orgo-profile-divider" class="d-none"><hr class="dropdown-divider"></li>
+                                    <li id="orgo-logout-row" class="d-none"><button type="button" class="dropdown-item orgo-logout-item" id="orgo-logout-button"><i class="fas fa-right-from-bracket me-2" aria-hidden="true"></i>Logout</button></li>
+
+                                </ul>
+
+                            </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </nav>
+
+  <main class="checkout-page">
+
+    <div class="checkout-container">
+
+      <nav class="checkout-breadcrumb" aria-label="Breadcrumb"><a href="/html/index.html">Home</a><i class="fa-solid fa-chevron-right"></i><a href="/html/fruits.html">Shop</a><i class="fa-solid fa-chevron-right"></i><a href="/html/shopingcard.html">Shopping Cart</a><i class="fa-solid fa-chevron-right"></i><span aria-current="page">Checkout</span></nav>
+
+      <header class="checkout-heading"><div><span class="checkout-eyebrow">FRESH FROM FARM TO YOU</span><h1>Checkout</h1><p>Confirm your delivery details and review your ORGO basket.</p></div><a class="checkout-outline-btn" href="/html/shopingcard.html"><i class="fa-solid fa-arrow-left"></i> Back to Cart</a></header>
+
+      <div id="checkoutNotice" class="checkout-notice" role="status" aria-live="polite" hidden></div>
+
+      <div id="emptyCheckout" class="checkout-empty" hidden><div class="checkout-empty-icon"><i class="fa-solid fa-basket-shopping"></i></div><h2>Your cart is empty</h2><p>Add products to your cart before proceeding to checkout.</p><a class="checkout-primary-btn" href="/html/fruits.html"><i class="fa-solid fa-store"></i> Explore Shop</a></div>
+
+      <form id="checkoutForm" class="checkout-layout" novalidate>
+
+        <div class="checkout-main-column">
+
+          <section class="checkout-card" aria-labelledby="deliveryHeading">
+
+            <div class="checkout-card-heading"><span class="checkout-step">1</span><div><h2 id="deliveryHeading">Delivery information</h2><p>Where should we deliver your order?</p></div></div>
+
+            <div class="checkout-fields">
+
+              <label class="checkout-field"><span>Full name <b>\*</b></span><input name="fullName" autocomplete="name" maxlength="100" placeholder="Enter your full name" required></label>
+
+              <label class="checkout-field"><span>Mobile number <b>\*</b></span><input name="phone" type="tel" inputmode="numeric" autocomplete="tel" pattern="[0-9]{10}" maxlength="10" placeholder="10-digit mobile number" required><small>Enter a valid 10-digit Indian mobile number.</small></label>
+
+              <label class="checkout-field field-wide"><span>Address line <b>\*</b></span><textarea name="address" autocomplete="street-address" rows="3" maxlength="400" placeholder="House / flat, street, area" required></textarea></label>
+
+              <label class="checkout-field"><span>City / Town <b>\*</b></span><input name="city" autocomplete="address-level2" maxlength="80" placeholder="City or town" required></label>
+
+              <label class="checkout-field"><span>State <b>\*</b></span><select name="state" autocomplete="address-level1" required><option value="">Select state</option><option>Maharashtra</option><option>Goa</option><option>Gujarat</option><option>Madhya Pradesh</option><option>Karnataka</option><option>Telangana</option><option>Other</option></select></label>
+
+              <label class="checkout-field"><span>PIN code <b>\*</b></span><input name="pincode" inputmode="numeric" autocomplete="postal-code" pattern="[0-9]{6}" maxlength="6" placeholder="6-digit PIN code" required></label>
+
+              <label class="checkout-field"><span>Landmark <small>(optional)</small></span><input name="landmark" maxlength="120" placeholder="Nearby landmark"></label>
+
+              <label class="checkout-field field-wide"><span>Delivery instructions <small>(optional)</small></span><textarea name="instructions" rows="2" maxlength="250" placeholder="Any helpful delivery instructions"></textarea></label>
+
+            </div>
+
+          </section>
+
+          <section class="checkout-card" aria-labelledby="paymentHeading">
+
+            <div class="checkout-card-heading"><span class="checkout-step">2</span><div><h2 id="paymentHeading">Payment method</h2><p>Select how you would like to pay.</p></div></div>
+
+            <div class="payment-options">
+
+              <label class="payment-option"><input type="radio" name="paymentMethod" value="COD" checked><span class="payment-option-icon"><i class="fa-solid fa-money-bill-wave"></i></span><span class="payment-option-copy"><strong>Cash on Delivery</strong><small>Pay when your order arrives.</small></span><span class="payment-option-check"><i class="fa-solid fa-circle-check"></i></span></label>
+
+              <label class="payment-option"><input type="radio" name="paymentMethod" value="DEMO_ONLINE"><span class="payment-option-icon"><i class="fa-regular fa-credit-card"></i></span><span class="payment-option-copy"><strong>Online payment (demo)</strong><small>Preview only; no real payment will be taken.</small></span><span class="payment-option-check"><i class="fa-solid fa-circle-check"></i></span></label>
+
+            </div>
+
+            <div class="checkout-safety-note"><i class="fa-solid fa-shield-halved"></i><span>This frontend currently prepares a local order preview. Real payment and server-side order placement require backend integration.</span></div>
+
+          </section>
+
+        </div>
+
+        <aside class="checkout-summary-card" aria-labelledby="summaryHeading">
+
+          <span class="checkout-eyebrow">YOUR ORGO BASKET</span><h2 id="summaryHeading">Order summary</h2>
+
+          <div id="checkoutItems" class="checkout-items"></div>
+
+          <div class="checkout-price-line"><span>Items subtotal</span><strong id="checkoutSubtotal">₹0.00</strong></div>
+
+          <div class="checkout-price-line"><span>Delivery</span><small>Confirmed later</small></div>
+
+          <div class="checkout-total-line"><span>Estimated total</span><strong id="checkoutTotal">₹0.00</strong></div>
+
+          <p class="checkout-total-note"><i class="fa-solid fa-circle-info"></i> Delivery charges are not included in this estimate.</p>
+
+          <button id="placeOrderBtn" class="checkout-primary-btn checkout-place-btn" type="submit"><i class="fa-solid fa-lock"></i> Place Order</button>
+
+          <p class="checkout-demo-disclaimer"><i class="fa-solid fa-circle-info"></i> Your order will be saved to the ORGO server. Online payment is a demo option and no real payment will be charged.</p>
+
+          <a class="checkout-back-link" href="/html/shopingcard.html"><i class="fa-solid fa-arrow-left"></i> Edit cart</a>
+
+        </aside>
+
+      </form>
+
+      <section id="orderPreviewResult" class="order-preview-result" hidden aria-live="polite"></section>
+
+    </div>
+
+  </main>
+
+
+
+
+
+  <!-- ==================================================
+
+  CLOSING SLOGAN
+
+  \================================================== -->
+
+
+
+  <!-- Slogan Section -->
+
+  <div class="slogo">
+
+      <div class="slogan">
+
+          <div class="content">
+
+              <div class="heading2">
+
+
+
+                  <h1>GROWING TOGETHER</h1>
+
+
+
+                  <p>
+
+                      Explore farm produce, learn about participating farmers and support a more connected farming community through ORGO.
+
+                  </p>
+
+
+
+                  <a href="/html/aboutus.html"
+
+                     class="btn btn-outline-white search_btn">
+
+                      					 Discover ORGO
+
+                  </a>
+
+
+
+              </div>
+
+          </div>
+
+      </div>
+
+  </div>
+
+
+
+
+
+  <!-- Footer Section -->
+
+  <footer class="orgo-footer">
+
+      <div class="ft">
+
+          <div class="fter">
+
+
+
+              <!-- Brand and Description -->
+
+              <div class="s9">
+
+                  <div class="logofooter">
+
+                      <img src="/Images/logo.png"
+
+                           alt="ORGO Logo"
+
+                           class="footer-logo-img">
+
+                      <span>ORGO</span>
+
+                  </div>
+
+
+
+                  <p>
+
+                      Organic Farming Management Software connecting
+
+                      farmers, customers and administrators through
+
+                      one integrated platform.
+
+                  </p>
+
+
+
+                  <div class="footer-tagline">
+
+                      Rooted in Nature, Nourishing Lives.
+
+                  </div>
+
+
+
+                  <div class="social-icons">
+
+                      <a href="#" aria-label="Facebook">
+
+                          <i class="fab fa-facebook-f"></i>
+
+                      </a>
+
+                      <a href="#" aria-label="Instagram">
+
+                          <i class="fab fa-instagram"></i>
+
+                      </a>
+
+                      <a href="#" aria-label="Twitter">
+
+                          <i class="fab fa-twitter"></i>
+
+                      </a>
+
+                      <a href="#" aria-label="YouTube">
+
+                          <i class="fab fa-youtube"></i>
+
+                      </a>
+
+                  </div>
+
+              </div>
+
+
+
+              <!-- Best Category -->
+
+              <div class="best-category">
+
+                  <h2>Best Category</h2>
+
+                  <ul>
+
+                      <li>Fresh Fruits</li>
+
+                      <li>Vegetables</li>
+
+                      <li>Seeds</li>
+
+                      <li>Agricultural Products</li>
+
+                  </ul>
+
+              </div>
+
+
+
+              <!-- Important Links -->
+
+              <div class="imp-links">
+
+                  <h2>Important Links</h2>
+
+                  <ul>
+
+                      <li><a href="index.html#intro">Home</a></li>
+
+                      <li><a href="index.html#about">About Us</a></li>
+
+                      <li><a href="index.html#products">Our Products</a></li>
+
+                      <li><a href="index.html#farming-guide">Farming Guide</a></li>
+
+                      <li><a href="index.html#contact">Contact Us</a></li>
+
+                  </ul>
+
+              </div>
+
+
+
+              <!-- Contact Us -->
+
+              <div class="contact-us">
+
+                  <h2>Contact Us</h2>
+
+                  <ul>
+
+                      <li>
+
+                          <span>Platform:</span>
+
+                          ORGO Organic Farming
+
+                      </li>
+
+                      <li>
+
+                          <span>Email:</span>
+
+                          orgo@gmail.com
+
+                      </li>
+
+                      <li>
+
+                          <span>Location:</span>
+
+                          Pune, Maharashtra
+
+                      </li>
+
+                      <li>
+
+                          <span>Support:</span>
+
+                          Farmer &amp; Customer Help
+
+                      </li>
+
+                  </ul>
+
+              </div>
+
+
+
+          </div>
+
+
+
+          <!-- Copyright -->
+
+          <div class="copy">
+
+              <hr>
+
+              <p>
+
+                  © 2026 <span>ORGO</span> —
+
+                  Organic Farming Management Software.
+
+                  All rights reserved.
+
+              </p>
+
+          </div>
+
+      </div>
+
+  </footer>
+
+
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script src="/js/checkout.js"></script>
+  <script src="/js/commonnavbar.js"></script>
+</body>
+
+</html>

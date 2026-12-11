@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+
+
+
+<html lang="en">
+
+
+
+<head>
+
+
+
+  <meta charset="UTF-8">
+
+
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+
+  <meta name="description" content="View product details and shop farm produce on ORGO Organic Farming Management Software.">
+
+
+
+  <meta name="theme-color" content="#24272c">
+
+
+
+  <title>Product Details | ORGO</title>
+
+
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+
+
+  <!-- Shared ORGO marketplace styles plus product-page-specific styles. -->
+
+
+
+  <link rel="stylesheet" href="/css/fruits.css">
+
+
+
+  <link rel="stylesheet" href="/css/product.css">
+
+
+
+</head>
+
+
+
+<body class="orgo-product-page">
+
+
+
+  <!-- SAME ORGO MARKETPLACE NAVBAR -->
+
+
+
+  <nav class="navbar navbar-expand-lg nav fixed-top" id="mainHeader">
+
+
+
+    <div class="container-fluid">
+
+
+
+      <a class="navbar-brand navcontent" href="/html/index.html">
+
+
+
+        <img src="/Images/logo.png" alt="ORGO Logo" id="logo"><span>ORGO</span>
+
+
+
+      </a>
+
+
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+
+
+
+        <i class="fas fa-bars"></i>
+
+
+
+      </button>
+
+
+
+      <div class="collapse navbar-collapse" id="mainNavbar">
+
+
+
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+
+
+          <li class="nav-item navli"><a class="nav-link navcontent" href="/html/index.html">Home</a></li>
+
+
+
+          <li class="nav-item navli"><a class="nav-link navcontent" href="/html/aboutus.html">About Us</a></li>
+
+
+
+          <li class="nav-item dropdown navli">
+
+
+
+            <a class="nav-link navcontent dropdown-toggle active" href="#" id="shopDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Shop</a>
+
+
+
+            <ul class="dropdown-menu profile" aria-labelledby="shopDropdown">
+
+
+
+              <li><a class="dropdown-item btn-login" href="/html/fruits.html"><i class="fa-solid fa-apple-whole me-2"></i>Fruits</a></li>
+
+
+
+              <li><a class="dropdown-item btn-login" href="/html/vegitables.html"><i class="fa-solid fa-carrot me-2"></i>Vegetables</a></li>
+
+
+
+              <li><a class="dropdown-item btn-login" href="/html/seeds.html"><i class="fa-solid fa-seedling me-2"></i>Seeds</a></li>
+
+
+
+              <li><a class="dropdown-item btn-login" href="/html/aggricultural.html"><i class="fa-solid fa-tractor me-2"></i>Agricultural Products</a></li>
+
+
+
+            </ul>
+
+
+
+          </li>
+
+
+
+          <li class="nav-item navli"><a class="nav-link navcontent" href="/html/farming-guide.html">Farming Guide</a></li>
+
+
+
+          <li class="nav-item navli"><a class="nav-link navcontent" href="/html/index.html#contact">Contact</a></li>
+
+
+
+        </ul>
+
+
+
+        <div class="d-flex align-items-center flex-wrap gap-2 nav-right">
+
+
+
+          <a href="/html/shopingcard.html" class="nav-action-btn" aria-label="Shopping cart"><i class="fa-solid fa-basket-shopping"></i><span>Cart</span><span id="cartCount" class="nav-count">0</span></a>
+
+
+
+          <a href="/html/wishlist.html" class="nav-action-btn" aria-label="Wishlist"><i class="fa-solid fa-heart"></i><span>Wishlist</span><span id="wishlistCount" class="nav-count">0</span></a>
+
+
+
+          <div class="dropdown">
+
+                                <button class="btn navcontent orgo-profile-toggle" id="orgo-profile-toggle" type="button"
+
+                                    data-bs-toggle="dropdown" aria-expanded="false">
+
+                                    <span id="orgo-profile-label">Profile</span>
+
+                                    <i class="fas fa-user orgo-profile-fallback" id="orgo-profile-fallback" aria-hidden="true"></i>
+
+                                    <img class="orgo-profile-avatar d-none" id="orgo-profile-avatar" alt="Customer avatar">
+
+                                </button>
+
+                                <ul class="dropdown-menu dropdown-menu-end profile" id="orgo-profile-menu">
+
+                                    <li id="orgo-guest-login"><a class="dropdown-item btn-login" href="/html/customer-login.html"><i class="fas fa-sign-in-alt me-2" aria-hidden="true"></i>Login</a></li>
+
+                                    <li id="orgo-guest-customer-signup"><a class="dropdown-item btn-login" href="/html/customer-registration.html"><i class="fas fa-user-plus me-2" aria-hidden="true"></i>Customer Sign Up</a></li>
+
+                                    <li id="orgo-guest-farmer-signup"><a class="dropdown-item btn-login" href="/html/farmer-registration.html"><i class="fas fa-tractor me-2" aria-hidden="true"></i>Farmer Sign Up</a></li>
+
+
+                                    <li id="orgo-account-link" class="d-none"><a class="dropdown-item" id="orgo-account-anchor" href="/html/customer-profile.html"><i class="fas fa-id-card me-2" aria-hidden="true"></i>My Profile</a></li>
+
+                                    <li id="orgo-farmer-profile-link" class="d-none"><a class="dropdown-item" id="orgo-farmer-profile-anchor" href="/html/farmer-profile.html"><i class="fas fa-id-card me-2" aria-hidden="true"></i>My Profile</a></li>
+
+                                    <li id="orgo-orders-link" class="d-none"><a class="dropdown-item" id="orgo-orders-anchor" href="/html/my-orders.html"><i class="fas fa-box me-2" aria-hidden="true"></i>My Orders</a></li>
+
+                                    <li id="orgo-dashboard-link" class="d-none"><a class="dropdown-item" id="orgo-dashboard-anchor" href="#"><i class="fas fa-gauge-high me-2" aria-hidden="true"></i><span id="orgo-dashboard-label">Dashboard</span></a></li>
+
+                                    <li id="orgo-profile-divider" class="d-none"><hr class="dropdown-divider"></li>
+                                    <li id="orgo-logout-row" class="d-none"><button type="button" class="dropdown-item orgo-logout-item" id="orgo-logout-button"><i class="fas fa-right-from-bracket me-2" aria-hidden="true"></i>Logout</button></li>
+
+                                </ul>
+
+                            </div>
+
+
+
+        </div>
+
+
+
+      </div>
+
+
+
+    </div>
+
+
+
+  </nav>
+
+
+
+  <main class="product-page-main">
+
+
+
+    <div class="product-page-container">
+
+
+
+      <nav class="product-breadcrumb" aria-label="Breadcrumb">
+
+
+
+        <a href="/html/index.html">Home</a><i class="fa-solid fa-chevron-right"></i>
+
+
+
+        <a id="categoryBreadcrumb" href="/html/fruits.html">Shop</a><i class="fa-solid fa-chevron-right"></i>
+
+
+
+        <span id="breadcrumbProduct">Product Details</span>
+
+
+
+      </nav>
+
+
+
+      <div id="productLoading" class="product-state-card" role="status">
+
+
+
+        <span class="product-loader" aria-hidden="true"></span>
+
+
+
+        <p>Loading product details...</p>
+
+
+
+      </div>
+
+
+
+      <section id="productNotFound" class="product-state-card" hidden>
+
+
+
+        <div class="state-icon"><i class="fa-solid fa-box-open"></i></div>
+
+
+
+        <h1>Product not found</h1>
+
+
+
+        <p>Open this page using Shop → View Product Details so the URL includes a product ID.</p>
+
+
+
+        <a class="orgo-primary-btn" href="/html/fruits.html"><i class="fa-solid fa-store"></i> Explore Shop</a>
+
+
+
+      </section>
+
+
+
+      <section id="productDetails" hidden aria-labelledby="productName">
+
+
+
+        <div class="product-detail-grid">
+
+
+
+          <div class="product-gallery-card">
+
+
+
+            <div class="product-image-stage">
+
+
+
+              <span id="organicBadge" class="detail-organic-badge"><i class="fa-solid fa-leaf"></i> Organic</span>
+
+
+
+              <button id="detailWishlistButton" class="detail-wishlist-button" type="button" aria-label="Add product to wishlist" aria-pressed="false"><i class="fa-regular fa-heart"></i></button>
+
+
+
+              <img id="productImage" src="/Images/product1.jpg" alt="Product image">
+
+
+
+            </div>
+
+
+
+            <div class="product-image-caption"><i class="fa-solid fa-seedling"></i><span>Carefully listed on the ORGO marketplace</span></div>
+
+
+
+          </div>
+
+
+
+          <div class="product-info-card">
+
+
+
+            <span id="productCategoryLabel" class="product-category-label">ORGO MARKETPLACE</span>
+
+
+
+            <h1 id="productName">Product Name</h1>
+
+
+
+            <div class="product-rating-line">
+
+
+
+              <span id="productStars" class="detail-stars" aria-label="Product rating">★★★★☆</span>
+
+
+
+              <strong id="productRating">Not rated</strong>
+
+
+
+              <span class="rating-divider">|</span><span>Marketplace listing</span>
+
+
+
+            </div>
+
+
+
+            <div class="product-detail-price-row"><span id="productPrice" class="product-detail-price">₹0</span><span id="productUnit" class="product-detail-unit">/ unit</span></div>
+
+
+
+            <p id="productDescription" class="product-description">Product description will appear here.</p>
+
+
+
+            <div class="product-facts-grid">
+
+
+
+              <div class="product-fact"><span class="fact-icon"><i class="fa-solid fa-tractor"></i></span><div><small>Listed farmer</small><strong id="productFarmer">Not listed</strong></div></div>
+
+
+
+              <div class="product-fact"><span class="fact-icon"><i class="fa-solid fa-location-dot"></i></span><div><small>Farmer location</small><strong id="productLocation">Not listed in this product card</strong></div></div>
+
+
+
+              <div class="product-fact"><span class="fact-icon"><i class="fa-solid fa-leaf"></i></span><div><small>Organic status</small><strong id="productOrganicStatus">Not specified</strong></div></div>
+
+
+
+              <div class="product-fact"><span class="fact-icon"><i class="fa-solid fa-box"></i></span><div><small>Category</small><strong id="productCategory">—</strong></div></div>
+
+
+
+            </div>
+
+
+
+            <div class="product-purchase-row">
+
+
+
+              <div class="detail-quantity-control" aria-label="Choose quantity">
+
+
+
+                <button id="quantityMinus" type="button" aria-label="Decrease quantity">−</button>
+
+
+
+                <input id="productQuantity" type="number" min="1" max="99" value="1" inputmode="numeric" aria-label="Quantity">
+
+
+
+                <button id="quantityPlus" type="button" aria-label="Increase quantity">+</button>
+
+
+
+              </div>
+
+
+
+              <button id="addToCartButton" class="orgo-primary-btn" type="button"><i class="fa-solid fa-cart-plus"></i><span>Add to Cart</span></button>
+
+
+
+            </div>
+
+
+
+            <div class="product-total-line"><span>Item subtotal</span><strong id="productSubtotal">₹0</strong></div>
+
+
+
+            <div id="productMessage" class="product-inline-message" role="status" aria-live="polite" hidden></div>
+
+
+
+            <div class="product-assurance"><i class="fa-solid fa-shield-halved"></i><span>Product details are shown from the existing ORGO category listing. Farmer location and stock are not assumed when unavailable.</span></div>
+
+
+
+            <a id="backToCategory" class="back-category-link" href="/html/fruits.html"><i class="fa-solid fa-arrow-left"></i> Back to category</a>
+
+
+
+          </div>
+
+
+
+        </div>
+
+
+
+        <section class="product-description-panel" aria-labelledby="aboutProductHeading">
+
+
+
+          <div><span class="section-eyebrow">PRODUCT INFORMATION</span><h2 id="aboutProductHeading">About this product</h2></div>
+
+
+
+          <p id="longProductDescription">Details for this listing are based on the existing category card. For further information, please contact ORGO support.</p>
+
+
+
+          <div class="product-info-note"><i class="fa-solid fa-circle-info"></i><span>🌱 Fresh from the farm, naturally better.</span></div>
+
+
+
+        </section>
+
+        <section class="product-reviews-panel" aria-labelledby="productReviewsHeading">
+          <div class="product-reviews-heading">
+            <div><span class="section-eyebrow">CUSTOMER FEEDBACK</span><h2 id="productReviewsHeading">Reviews &amp; Ratings</h2></div>
+            <p id="productReviewsSummary" aria-live="polite">Loading reviews…</p>
+          </div>
+          <div id="productReviewsList" class="product-reviews-list" aria-live="polite">
+            <p class="product-reviews-empty">Loading reviews…</p>
+          </div>
+          <form id="productReviewForm" class="product-review-form" hidden>
+            <h3>Write a Review</h3>
+            <p id="productReviewLoginHint" class="product-review-hint">Share your experience with this product.</p>
+            <label for="reviewRating">Your rating</label>
+            <select id="reviewRating" name="rating" required>
+              <option value="">Choose a rating</option>
+              <option value="5">★★★★★ — Excellent</option>
+              <option value="4">★★★★☆ — Good</option>
+              <option value="3">★★★☆☆ — Average</option>
+              <option value="2">★★☆☆☆ — Poor</option>
+              <option value="1">★☆☆☆☆ — Very poor</option>
+            </select>
+            <label for="reviewComment">Your review</label>
+            <textarea id="reviewComment" name="comment" rows="4" maxlength="1000" placeholder="Tell other customers about this product…" required></textarea>
+            <div id="productReviewMessage" class="product-review-message" role="status" aria-live="polite" hidden></div>
+            <button id="submitProductReview" class="orgo-primary-btn" type="submit"><i class="fa-solid fa-paper-plane"></i> Submit review</button>
+          </form>
+        </section>
+
+      </section>
+
+    </div>
+
+
+
+  </main>
+
+
+
+  <!-- SAME ORGO CLOSING SLOGAN AND FOOTER STYLE -->
+
+
+
+  <section class="slogo product-slogo">
+
+
+
+    <div class="slogan"><div class="content"><div class="heading2">
+
+
+
+      <div class="support-farmers-icon"><i class="fa-solid fa-people-group"></i></div>
+
+
+
+      <span class="fruit-section-label">GROWING TOGETHER</span>
+
+
+
+      <h1>Support Local Farmers</h1>
+
+
+
+      <p>Explore farm produce, learn about participating farmers and support a more connected farming community through ORGO.</p>
+
+
+
+      <a href="/html/aboutus.html" class="btn btn-outline-white search_btn">Discover ORGO <i class="fa-solid fa-arrow-right"></i></a>
+
+
+
+    </div></div></div>
+
+
+
+  </section>
+
+
+
+  <footer class="orgo-footer">
+
+
+
+    <div class="ft"><div class="fter">
+
+
+
+      <div class="s9">
+
+
+
+        <div class="logofooter"><img src="/Images/logo.png" alt="ORGO Logo" class="footer-logo-img"><span>ORGO</span></div>
+
+
+
+        <p>Organic Farming Management Software connecting farmers, customers and administrators through one integrated platform.</p>
+
+
+
+        <div class="footer-tagline">Rooted in Nature, Nourishing Lives.</div>
+
+
+
+        <div class="social-icons"><a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a><a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a><a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a><a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a></div>
+
+
+
+      </div>
+
+
+
+      <div class="best-category"><h2>Best Category</h2><ul><li>Fresh Fruits</li><li>Vegetables</li><li>Seeds</li><li>Agricultural Products</li></ul></div>
+
+
+
+      <div class="imp-links"><h2>Important Links</h2><ul><li><a href="/html/index.html#intro">Home</a></li><li><a href="/html/aboutus.html">About Us</a></li><li><a href="/html/index.html#products">Our Products</a></li><li><a href="/html/farming-guide.html">Farming Guide</a></li><li><a href="/html/index.html#contact">Contact Us</a></li></ul></div>
+
+
+
+      <div class="contact-us"><h2>Contact Us</h2><ul><li><span>Platform:</span> ORGO Organic Farming</li><li><span>Email:</span> orgo@gmail.com</li><li><span>Location:</span> Pune, Maharashtra</li><li><span>Support:</span> Farmer & Customer Help</li></ul></div>
+
+
+
+    </div><div class="copy"><hr><p>© 2026 <span>ORGO</span> — Organic Farming Management Software. All rights reserved.</p></div></div>
+
+
+
+  </footer>
+
+
+
+  <div id="orgoProductToast" class="orgo-product-toast" role="status" aria-live="polite"></div>
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+  <script src="/js/product.js"></script>
+
+
+
+
+
+    <script src="/js/commonnavbar.js"></script>
+
+</body>
+
+
+
+</html>

@@ -1,0 +1,105 @@
+/* ORGO Admin Profile — independent stylesheet, aligned with Farmer Profile visual language. */
+
+.admin-profile-page{--green:#1f713e;--ink:#292e2b;--muted:#6e776d;--border:#e1e7dc;min-height:100vh;background:#f5f7f1;color:var(--ink);font-family:"DM Sans",sans-serif}
+
+.admin-profile-page [hidden]{display:none!important}
+
+.admin-profile-header{min-height:76px;padding:12px clamp(16px,4vw,54px);display:flex;align-items:center;justify-content:space-between;gap:20px;background:#fff;border-bottom:1px solid var(--border);box-shadow:0 3px 14px rgba(32,50,33,.04)}
+
+.admin-profile-header .brand{display:flex;align-items:center;gap:9px;color:#23663a;text-decoration:none;font:800 23px Manrope,sans-serif}
+
+.admin-profile-header .brand img{width:42px;height:42px;object-fit:contain}
+
+.admin-profile-header nav{display:flex;gap:25px}.admin-profile-header nav a,.back-link{color:#465346;text-decoration:none;font-size:13px;font-weight:700}.admin-profile-header a:hover{color:var(--green)}
+
+.back-link{padding:10px 14px;border:1px solid var(--border);border-radius:8px;background:#fff}
+
+.profile-container{width:min(1120px,100%);margin:0 auto;padding:34px clamp(15px,3vw,38px) 50px}
+
+.profile-page-heading{margin-bottom:23px}.profile-page-heading h1{margin:0;color:var(--ink);font:800 clamp(27px,3vw,36px)/1.2 Manrope,sans-serif}.profile-page-heading h1 span{color:#7da94b}.profile-page-heading p:not(.eyebrow){margin:8px 0 0;color:var(--muted);font-size:13px}
+
+.eyebrow{margin:0 0 5px;color:#66814f;font-size:10px;font-weight:800;letter-spacing:1.2px}
+
+.profile-notice{margin-bottom:17px;padding:12px 15px;border:1px solid #d8e5ca;border-radius:9px;background:#f2f7e9;color:#45672f;font-size:12px}.profile-notice.is-error{border-color:#f0d4ce;background:#fff3f0;color:#a23f32}
+
+.profile-panel{min-width:0;padding:24px;border:1px solid var(--border);border-radius:14px;background:#fff;box-shadow:0 7px 24px rgba(32,50,33,.055)}
+
+.loading{display:flex;align-items:center;justify-content:center;gap:15px;min-height:160px}.loading strong{font-size:14px}.loading p{margin:3px 0 0;color:var(--muted);font-size:12px}.spinner{width:27px;height:27px;border:3px solid #dce7d1;border-top-color:var(--green);border-radius:50%;animation:spin .8s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+
+.profile-hero-card{position:relative;display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:205px;margin-bottom:19px;overflow:hidden;padding:27px clamp(19px,3vw,33px);border-radius:15px;background:linear-gradient(112deg,#1f6037 0%,#287745 55%,#438d4d 100%);color:#fff;box-shadow:0 10px 24px rgba(31,96,55,.12)}
+
+.hero-main{position:relative;z-index:2;display:flex;align-items:center;gap:21px;min-width:0}.hero-main img{width:102px;height:102px;flex:0 0 102px;object-fit:cover;border:4px solid rgba(255,255,255,.85);border-radius:50%;background:#e9f3dc}
+
+.kicker{display:inline-block;margin-bottom:7px;color:#d7f0a5;font-size:10px;font-weight:800;letter-spacing:1.2px}.hero-main h2{margin:0;color:#fff;font:800 clamp(22px,2.5vw,30px)/1.25 Manrope,sans-serif;overflow-wrap:anywhere}.hero-main p{margin:5px 0 12px;color:#e2eddf;font-size:12px;overflow-wrap:anywhere}.status-pill{display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border:1px solid rgba(255,255,255,.23);border-radius:25px;background:rgba(0,0,0,.13);color:#fff;font-size:10px;font-weight:800}
+
+.hero-pattern{position:absolute;right:12%;top:50%;transform:translateY(-50%);color:rgba(224,246,197,.1);font-size:165px;pointer-events:none}
+
+.edit-button,#saveProfileButton{position:relative;z-index:2;flex-shrink:0;min-height:39px;padding:10px 15px;border:1px solid rgba(255,255,255,.7);border-radius:8px;background:#fff;color:#1f713e;font-size:12px;font-weight:800}.edit-button:hover,#saveProfileButton:hover{background:#eff7e4}
+
+.details-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:19px}.section-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;margin-bottom:18px}.section-heading h2{margin:0;color:var(--ink);font:800 19px/1.35 Manrope,sans-serif}.section-heading>i{display:grid;place-items:center;width:42px;height:42px;border-radius:11px;background:#e7f4e4;color:var(--green);font-size:16px}
+
+.info-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 17px;margin:0}.info-grid>div{min-width:0;padding:13px 0;border-bottom:1px solid #edf0e9}.info-grid>div:nth-last-child(-n+2){border-bottom:0}.info-grid dt{margin:0 0 5px;color:#7c8577;font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:.4px}.info-grid dd{margin:0;color:#303a30;font-size:13px;font-weight:700;overflow-wrap:anywhere}
+
+.account-note p{color:#697365;font-size:13px;line-height:1.7}.dashboard-link{display:inline-flex;gap:8px;align-items:center;margin-top:9px;color:var(--green);font-size:12px;font-weight:800;text-decoration:none}
+
+.edit-panel{margin-top:19px}.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.form-grid>div{min-width:0}.form-grid .full{grid-column:1/-1}.form-grid label{display:block;margin-bottom:6px;color:#596353;font-size:11px;font-weight:800}.form-grid input{width:100%;min-height:42px;padding:9px 11px;border:1px solid #dce4d7;border-radius:8px;background:#fff;color:#303a30;font:13px "DM Sans",sans-serif;outline:none}.form-grid input:focus{border-color:#6f9e62;box-shadow:0 0 0 3px rgba(91,145,77,.12)}.form-grid input[readonly]{background:#f5f7f1;color:#6f786b}.form-grid small{display:block;margin-top:5px;color:#7b8576;font-size:10px}
+
+.form-actions{display:flex;justify-content:flex-end;gap:10px;margin-top:21px}.secondary-button{min-height:39px;padding:9px 15px;border:1px solid #dce4d7;border-radius:8px;background:#fff;color:#4d5949;font-size:12px;font-weight:800}#saveProfileButton{border-color:var(--green);background:var(--green);color:#fff}
+
+.profile-footer{padding:22px;text-align:center;color:#7b8576;font-size:11px;border-top:1px solid var(--border);background:#fff}
+
+@media(max-width:760px){.admin-profile-header{flex-wrap:wrap}.admin-profile-header nav{order:3;width:100%;justify-content:center}.details-grid{grid-template-columns:1fr}.profile-hero-card{align-items:flex-start;flex-direction:column}.edit-button{align-self:flex-start}.hero-pattern{right:2%;font-size:120px}}
+
+@media(max-width:480px){.hero-main{align-items:flex-start;gap:13px}.hero-main img{width:76px;height:76px;flex-basis:76px}.info-grid,.form-grid{grid-template-columns:1fr}.form-grid .full{grid-column:auto}.info-grid>div:nth-last-child(-n+2){border-bottom:1px solid #edf0e9}.info-grid>div:last-child{border-bottom:0}.back-link{font-size:11px}}
+
+/* Admin profile page: reuse the established ORGO admin navbar. */
+.admin-profile-page .orgo-header{position:relative;z-index:1050}
+.admin-profile-page .orgo-navbar .nav-link{font-size:14px}
+.admin-profile-page .navbar-admin-actions{padding-left:0}
+.admin-profile-page .admin-profile{border-left:0!important;padding-left:0!important}
+.admin-profile-page .profile-button{border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important}
+.admin-profile-page .profile-button:hover,
+.admin-profile-page .profile-button:focus{border:0!important;color:#fff!important}
+.admin-profile-page .profile-button.dropdown-toggle::after{display:none!important}
+.admin-profile-page .admin-profile-dropdown>.dropdown-menu{margin-top:8px}
+.admin-profile-page .profile-notice.is-success{border-color:#d8e5ca;background:#f2f7e9;color:#45672f}
+.admin-profile-page .profile-container{width:min(1280px,100%)}
+@media(max-width:575.98px){
+  .admin-profile-page .profile-container{padding:23px 13px 34px}
+  .admin-profile-page .profile-page-heading{align-items:flex-start;flex-direction:column}
+}
+
+
+/* Admin Profile page layout polish: keep the heading and return link on separate, aligned areas. */
+.admin-profile-page .profile-page-heading{
+  display:flex;
+  align-items:flex-end;
+  justify-content:space-between;
+  gap:24px;
+  margin:4px 0 26px;
+}
+.admin-profile-page .profile-page-heading>div{min-width:0}
+.admin-profile-page .profile-page-heading>div>p:last-child{margin-bottom:0}
+.admin-profile-page .profile-page-heading .back-link{
+  position:static;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:7px;
+  flex:0 0 auto;
+  min-height:40px;
+  margin:0 0 2px;
+  white-space:nowrap;
+}
+.admin-profile-page .profile-hero-card{min-width:0}
+.admin-profile-page .details-grid>article{min-width:0}
+.admin-profile-page .admin-profile-dropdown>.dropdown-menu{min-width:190px}
+@media(max-width:575.98px){
+  .admin-profile-page .profile-page-heading{
+    align-items:flex-start;
+    flex-direction:column;
+    gap:13px;
+    margin-bottom:21px;
+  }
+  .admin-profile-page .profile-page-heading .back-link{align-self:flex-start}
+}

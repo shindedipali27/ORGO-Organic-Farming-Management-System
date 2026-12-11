@@ -1,0 +1,3933 @@
+/* =========================================================
+
+   ORGO FARMER DASHBOARD — matches ORGO home visual language
+
+   \========================================================= */
+
+:root{--orgo-charcoal:#24262b;--orgo-green:#1f713e;--orgo-lime:yellowgreen;--orgo-bg:#f5f7f1;--orgo-text:#292e2b;--orgo-muted:#6e776d;--orgo-border:#e1e7dc;--orgo-radius:14px;--orgo-shadow:0 7px 24px rgba(32,50,33,.055)}
+
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:140px}body.farmer-dashboard-page{margin:0;background:var(--orgo-bg);color:var(--orgo-text);font-family:"DM Sans",Arial,sans-serif;font-size:14px;line-height:1.55}button,input,select,textarea{font:inherit}a{color:inherit;text-decoration:none}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid rgba(154,205,50,.55);outline-offset:2px}
+
+.orgo-header{position:sticky;top:0;z-index:1030}.orgo-navbar{min-height:76px;padding:8px clamp(14px,3vw,42px);background:#24262b;box-shadow:0 4px 16px rgba(0,0,0,.15)}.orgo-brand{display:inline-flex;align-items:center;gap:10px;margin-right:25px;color:#fff;font-family:Manrope,sans-serif;font-size:25px;font-weight:800;letter-spacing:.5px}.orgo-brand:hover{color:yellowgreen}.orgo-brand img{width:38px;height:38px;object-fit:contain}.orgo-navbar .navbar-nav{align-items:center;gap:4px}.orgo-navbar .nav-link{position:relative;display:inline-flex;align-items:center;min-height:45px;padding:9px 11px;color:#d5dfe7;font-size:14px;font-weight:500;white-space:nowrap}.orgo-navbar .nav-link:hover,.orgo-navbar .nav-link:focus{color:yellowgreen}.orgo-navbar .dropdown-menu{min-width:205px;padding:7px;border:1px solid #e7eadf;border-radius:9px;box-shadow:0 12px 30px rgba(0,0,0,.14)}.orgo-navbar .dropdown-item{padding:9px 12px;border-radius:6px;font-size:13px}.orgo-navbar .dropdown-item:hover{background:#edf5e4;color:#355d13}.orgo-navbar .navbar-toggler{border:1px solid #59634b;color:#fff}.navbar-farmer{display:flex;align-items:center;gap:12px;margin-left:15px}.farmer-mode{padding:7px 11px;border:1px solid rgba(154,205,50,.35);border-radius:30px;background:rgba(154,205,50,.09);color:yellowgreen;font-size:12px;font-weight:700;white-space:nowrap}.farmer-mode i{margin-right:5px}.nav-icon-button{width:38px;height:38px;border:1px solid #4a5047;border-radius:8px;background:transparent;color:#e1e7dc}.nav-icon-button:hover{border-color:yellowgreen;color:yellowgreen}.profile-button{display:flex;align-items:center;gap:8px;padding:5px 10px 5px 5px;border:1px solid #4a5047;border-radius:30px;background:transparent;color:#fff;font-size:12px}.avatar{display:inline-grid;width:29px;height:29px;place-items:center;border-radius:50%;background:yellowgreen;color:#243018;font-weight:800}
+
+.dashboard-subnav{position:sticky;top:76px;z-index:1020;border-bottom:1px solid var(--orgo-border);background:#fff}.subnav-inner{display:flex;align-items:center;justify-content:space-between;min-height:54px;gap:20px}.subnav-title{flex-shrink:0;color:#1f713e;font-size:11px;font-weight:800;letter-spacing:1.1px}.subnav-title i{margin-right:6px}.subnav-links{display:flex;align-items:center;gap:4px;overflow-x:auto;scrollbar-width:thin}.subnav-link{display:inline-flex;align-items:center;min-height:54px;padding:0 12px;border-bottom:3px solid transparent;color:#59625a;font-size:12px;font-weight:600;white-space:nowrap}.subnav-link:hover,.subnav-link.active{border-bottom-color:yellowgreen;color:#1f713e}
+
+.dashboard-container{width:min(1530px,100%);margin:0 auto;padding:30px clamp(16px,3vw,42px) 36px}.welcome-row{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:22px}.eyebrow{margin:0 0 6px;color:#1f713e;font-size:10px;font-weight:800;letter-spacing:1.35px;text-transform:uppercase}.welcome-row h1,h2,h3{font-family:Manrope,sans-serif;font-weight:800;letter-spacing:-.4px}.welcome-row h1{margin:0;font-size:clamp(25px,3vw,34px)}.leaf-dot{color:#1f713e}.welcome-text{margin:8px 0 3px;color:var(--orgo-muted);font-size:13px}.current-date{margin:0;color:#7d857b;font-size:11px}.welcome-actions{display:flex;flex-wrap:wrap;gap:9px}.btn-orgo,.btn-outline-orgo{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:39px;padding:9px 14px;border-radius:7px;font-size:12px;font-weight:700;transition:.2s}.btn-orgo{border:1px solid #1f713e;background:#1f713e;color:#fff}.btn-orgo:hover{border-color:#164d2b;background:#164d2b;color:#fff}.btn-outline-orgo{border:1px solid #d3dfc8;background:#fff;color:#1f713e}.btn-outline-orgo:hover{border-color:yellowgreen;background:#edf5e4;color:#1f713e}
+
+.farm-banner{position:relative;display:flex;align-items:center;justify-content:space-between;min-height:190px;margin-bottom:22px;overflow:hidden;padding:27px clamp(20px,3vw,36px);border-radius:var(--orgo-radius);background:linear-gradient(112deg,#1f6037 0%,#287745 55%,#438d4d 100%);color:#fff;box-shadow:0 10px 24px rgba(31,96,55,.12)}.farm-banner-content{position:relative;z-index:2}.banner-tag{display:inline-block;margin-bottom:10px;color:#d6f0a4;font-size:10px;font-weight:800;letter-spacing:1.3px}.farm-banner h2{margin:0 0 5px;font-size:clamp(23px,3vw,31px)}.farm-banner p{margin:0;color:#e1ecdf;font-size:12px}.banner-meta{display:flex;flex-wrap:wrap;gap:18px;margin-top:17px;font-size:12px}.banner-meta i{margin-right:5px;color:#c3e879}.farm-banner-art{position:absolute;top:50%;right:12%;width:220px;height:220px;color:rgba(224,246,197,.13);transform:translateY(-50%)}.farm-banner-art .fa-seedling{position:absolute;right:8px;bottom:-20px;font-size:190px}.farm-banner-art .fa-leaf{position:absolute;top:3px;left:0;font-size:80px;transform:rotate(-30deg)}.banner-edit{position:absolute;top:16px;right:16px;z-index:3;width:34px;height:34px;border:1px solid rgba(255,255,255,.35);border-radius:8px;background:rgba(255,255,255,.12);color:#fff}
+
+.stats-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px;margin-bottom:20px}.stat-card{display:flex;align-items:center;gap:13px;min-height:116px;padding:19px;border:1px solid #e4e8de;border-radius:12px;background:#fff;box-shadow:var(--orgo-shadow)}.stat-icon{display:grid;flex:0 0 43px;width:43px;height:43px;place-items:center;border-radius:11px;font-size:17px}.icon-green{background:#e7f4e4;color:#287745}.icon-lime{background:#f1f6d9;color:#688b11}.icon-orange{background:#fff0df;color:#bf7620}.icon-purple{background:#f0eaff;color:#7953ae}.stat-label{display:block;color:var(--orgo-muted);font-size:11px;font-weight:600}.stat-card strong{display:block;margin:2px 0;font-family:Manrope,sans-serif;font-size:clamp(20px,2vw,27px);font-weight:800;overflow-wrap:anywhere}.stat-card small{color:#8b9288;font-size:10px}.demo-notice{display:flex;align-items:flex-start;gap:9px;margin-bottom:20px;padding:11px 14px;border:1px solid #dce7cd;border-radius:8px;background:#f2f7e9;color:#526c36;font-size:11px}.demo-notice i{margin-top:2px}
+
+.dashboard-grid{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(300px,1fr);align-items:start;gap:19px;margin-bottom:20px}.panel{min-width:0;padding:22px;border:1px solid #e1e6dc;border-radius:var(--orgo-radius);background:#fff;box-shadow:var(--orgo-shadow)}.section-panel{margin-bottom:20px}.panel-heading{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:19px}.panel-heading h2{margin:0;font-size:19px}.panel-heading .eyebrow{margin-bottom:3px}.panel-description{margin:6px 0 0;color:var(--orgo-muted);font-size:12px}.panel-heading select{max-width:145px;padding:8px 10px;border:1px solid var(--orgo-border);border-radius:7px;background:#fff;color:#49534a;font-size:11px}.text-link{color:#1f713e;font-size:11px;font-weight:700;white-space:nowrap}.chart-summary{display:flex;align-items:flex-end;justify-content:space-between;gap:10px;margin-bottom:20px}.chart-summary span{display:block;color:var(--orgo-muted);font-size:11px}.chart-summary strong{display:block;margin-top:3px;font-family:Manrope,sans-serif;font-size:25px;font-weight:800}.chart-label{font-size:10px!important;color:#7b8576!important}.chart-label i{margin-right:4px;color:#1f713e}.chart-area{display:grid;grid-template-columns:48px minmax(0,1fr);height:200px;gap:8px}.chart-y-labels{display:flex;flex-direction:column;justify-content:space-between;padding-bottom:23px;color:#899087;font-size:9px;text-align:right}.bar-chart{display:flex;align-items:stretch;justify-content:space-around;gap:12px;min-width:0;padding:0 5px;border-bottom:1px solid #e4e9de;background:repeating-linear-gradient(to bottom,transparent 0,transparent 48px,#edf0e9 49px,transparent 50px)}.bar-column{display:flex;flex:1;flex-direction:column;align-items:center;justify-content:flex-end;min-width:0;gap:7px}.bar-column span{display:block;width:min(34px,85%);min-height:3px;border-radius:5px 5px 0 0;background:linear-gradient(180deg,#a5c936,#43864a)}.bar-column small{padding-bottom:5px;color:#7b8576;font-size:9px;white-space:nowrap}.chart-footnote,.disclaimer{margin:13px 0 0;color:#899087;font-size:10px;line-height:1.6}.empty-message{align-self:center;margin:auto;color:#8a9186;font-size:12px;text-align:center}.crop-status-list{display:grid;gap:18px}.crop-status-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:8px}.crop-status-name{font-size:12px;font-weight:700}.crop-status-percent{color:#1f713e;font-size:11px;font-weight:800}.progress-track{height:7px;overflow:hidden;border-radius:20px;background:#edf0e9}.progress-fill{height:100%;border-radius:inherit;background:linear-gradient(90deg,#5e9a4b,#a5c936)}.crop-status-meta{display:flex;justify-content:space-between;gap:8px;margin-top:5px;color:#899087;font-size:10px}
+
+.farm-detail-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.farm-detail{min-width:0;padding:15px;border:1px solid #e7ebdf;border-radius:9px;background:#fbfcf8}.farm-detail span{display:block;margin-bottom:6px;color:#7c8577;font-size:10px;font-weight:600}.farm-detail strong{display:block;overflow-wrap:anywhere;color:#303a30;font-size:13px}.table-toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:13px;color:var(--orgo-muted);font-size:11px}.search-field{display:flex;align-items:center;gap:8px;width:min(300px,100%);padding:8px 11px;border:1px solid var(--orgo-border);border-radius:8px;color:#7b8576}.search-field input{width:100%;min-width:0;border:0;outline:none;background:transparent;color:var(--orgo-text);font-size:12px}.orgo-table{margin-bottom:0;vertical-align:middle;white-space:nowrap}.orgo-table thead th{padding:12px 11px;border-bottom:1px solid #e2e8dc;background:#f7f9f3;color:#6d7867;font-size:10px;font-weight:800;letter-spacing:.25px;text-transform:uppercase}.orgo-table tbody td{padding:13px 11px;border-color:#edf0e9;color:#4e574e;font-size:11px}.orgo-table tbody tr:hover td{background:#fcfdf9}.crop-name-cell,.product-name-cell{color:#303b30!important;font-weight:700}.crop-subtext{display:block;margin-top:3px;color:#899087;font-size:10px;font-weight:400}.status-badge{display:inline-block;padding:5px 8px;border-radius:20px;background:#edf5e4;color:#416e28;font-size:10px;font-weight:700}.status-pending,.status-placed{background:#fff2dd;color:#98611c}.status-growing,.status-confirmed{background:#e5f1ff;color:#285e92}.status-ready-for-harvest,.status-packed{background:#f3eaff;color:#7143a3}.status-harvested,.status-delivered,.status-approved{background:#e3f4e6;color:#277342}.status-rejected,.status-cancelled,.status-out-of-stock{background:#ffe9e5;color:#a44032}.table-action{width:30px;height:30px;margin-right:3px;border:1px solid #e1e8d9;border-radius:7px;background:#fff;color:#52743b}.table-action:hover{border-color:yellowgreen;background:#edf5e4}.table-action.delete{color:#ad5044}.table-status-select{min-width:125px;padding:6px;border:1px solid #dfe5d5;border-radius:6px;background:#fff;font-size:10px}.empty-cell{padding:25px!important;color:#8b9386!important;text-align:center;white-space:normal}
+
+.recommendation-input-summary{display:flex;align-items:flex-start;gap:10px;margin-bottom:15px;padding:13px;border:1px solid #dfe9d2;border-radius:8px;background:#f6f9f0;color:#617250;font-size:11px}.recommendation-input-summary i{margin-top:2px;color:#1f713e}.recommendation-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.recommendation-card{display:flex;align-items:flex-start;gap:12px;padding:15px;border:1px solid #e5eadf;border-radius:10px;background:#fff}.crop-emoji{display:grid;flex:0 0 42px;width:42px;height:42px;place-items:center;border-radius:10px;background:#eff5e6;font-size:22px}.recommendation-card h3{margin:0 0 4px;font-size:13px}.recommendation-card p{margin:0;color:#778071;font-size:11px}.fit-badge{display:inline-block;margin-top:8px;padding:4px 7px;border-radius:20px;background:#edf5e4;color:#426c2d;font-size:9px;font-weight:700}.lower-grid{grid-template-columns:1fr 1fr;margin-top:0}.checklist-count{padding:6px 9px;border-radius:20px;background:#edf5e4;color:#355d13;font-size:11px;font-weight:800}.checklist-items{display:grid}.checklist-items label{display:flex;align-items:center;gap:10px;padding:13px 0;border-bottom:1px solid #edf0e9;color:#535d51;font-size:12px;cursor:pointer}.checklist-items label:last-child{border-bottom:0}.checklist-items input{width:16px;height:16px;accent-color:#1f713e}.checklist-items input:checked+span{color:#8a9384;text-decoration:line-through}.verification-icon{color:#1f713e;font-size:24px}.form-label{color:#4c5849;font-size:11px;font-weight:700}.verification-status{margin:12px 0 0;color:#63715c;font-size:11px;overflow-wrap:anywhere}.quick-actions{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:22px;border:1px solid #e1e6dc;border-radius:var(--orgo-radius);background:#fff}.quick-actions h2{margin:0;font-size:18px}.quick-action-buttons{display:flex;flex-wrap:wrap;gap:8px}.quick-action-buttons button{display:inline-flex;align-items:center;gap:7px;padding:9px 11px;border:1px solid #dfe7d5;border-radius:7px;background:#fbfcf8;color:#4d6f36;font-size:11px;font-weight:700}.quick-action-buttons button:hover{border-color:yellowgreen;background:#edf5e4}
+
+.orgo-modal-content{overflow:hidden;border:0;border-radius:14px;box-shadow:0 20px 70px rgba(0,0,0,.2)}.orgo-modal-content .modal-header{padding:22px 24px;border-bottom:1px solid #e8ecdf;background:#fbfcf8}.orgo-modal-content .modal-title{font-family:Manrope,sans-serif;font-size:21px;font-weight:800}.orgo-modal-content .modal-body{padding:24px}.modal-form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.form-field{min-width:0}.form-field.full{grid-column:1/-1}.form-field label{display:block;margin-bottom:6px;color:#596353;font-size:11px;font-weight:700}.form-field input,.form-field select,.form-field textarea{width:100%;min-height:41px;padding:9px 11px;border:1px solid #dfe5d5;border-radius:7px;background:#fff;color:#303930;font-size:12px}.form-field textarea{min-height:85px;resize:vertical}.modal-actions{display:flex;justify-content:flex-end;gap:8px;margin-top:20px;padding-top:16px;border-top:1px solid #edf0e9}.orgo-toast{border:1px solid #dce7d1;background:#fff;color:#345d24;box-shadow:0 10px 30px rgba(0,0,0,.12)}.orgo-toast .toast-body{padding:13px 16px;font-size:12px}.orgo-toast i{margin-right:6px;color:#1f713e}
+
+@media(max-width:1199.98px){.orgo-navbar .navbar-collapse{padding:12px 0 6px}.orgo-navbar .navbar-nav{align-items:stretch}.orgo-navbar .nav-link{width:100%}.navbar-farmer{justify-content:flex-start;margin:10px 0 0;padding-top:10px;border-top:1px solid #41473e}.subnav-inner{align-items:flex-start;flex-direction:column;gap:0;padding-top:9px}.subnav-links{width:100%}.subnav-link{min-height:43px}.dashboard-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.stats-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.farm-detail-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.quick-actions{align-items:flex-start;flex-direction:column}}
+
+@media(max-width:767.98px){html{scroll-padding-top:160px}.orgo-navbar{min-height:66px;padding:8px 13px}.orgo-brand{gap:8px;font-size:23px}.orgo-brand img{width:32px;height:32px}.dashboard-subnav{top:66px}.subnav-inner{padding-right:12px;padding-left:12px}.subnav-title{padding-bottom:3px}.dashboard-container{padding:22px 13px 28px}.welcome-row{align-items:flex-start;flex-direction:column;gap:13px}.welcome-actions{width:100%}.farm-banner{min-height:180px;padding:22px 18px}.farm-banner-art{right:-65px;opacity:.7}.banner-meta{gap:10px}.stats-grid{gap:10px}.stat-card{align-items:flex-start;flex-direction:column;gap:9px;min-height:130px;padding:14px}.stat-card strong{font-size:23px}.dashboard-grid,.lower-grid{grid-template-columns:1fr;gap:14px}.panel{padding:17px}.panel-heading{align-items:flex-start;gap:10px}.panel-heading h2{font-size:17px}.panel-description{font-size:11px}.chart-area{grid-template-columns:40px minmax(0,1fr);gap:5px}.bar-chart{gap:4px;padding:0 2px}.bar-column span{width:min(23px,85%)}.bar-column small{font-size:8px}.recommendation-grid{grid-template-columns:1fr}.farm-detail-grid{gap:8px}.farm-detail{padding:11px}.farm-detail span{font-size:9px}.farm-detail strong{font-size:11px}.quick-actions{padding:17px}.quick-action-buttons button{flex:1 1 145px;justify-content:center}.orgo-modal-content .modal-header,.orgo-modal-content .modal-body{padding:18px}.modal-form-grid{grid-template-columns:1fr}.form-field.full{grid-column:1}}
+
+@media(max-width:380px){.stats-grid{grid-template-columns:1fr 1fr}.stat-card{padding:11px}.stat-icon{width:36px;height:36px;flex-basis:36px;font-size:14px}.stat-card strong{font-size:20px}.chart-summary{align-items:flex-start;flex-direction:column}.panel-heading{flex-wrap:wrap}}
+
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+
+
+/* The following slogan/footer styles are copied unchanged from the ORGO homepage CSS. */
+
+.slogo {
+
+    width: 100%;
+
+    min-height: 360px;
+
+    padding: 30px 0;
+
+
+
+    background-image: url('/Images/strawberry-field.jpg');
+
+    background-position: center center;
+
+    background-size: cover;
+
+    background-repeat: no-repeat;
+
+    background-attachment: fixed;
+
+
+
+    position: relative;
+
+}
+
+
+
+.slogan {
+
+
+
+    min-height: 360px;
+
+    padding: 45px 20px;
+
+
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+
+
+    text-align: center;
+
+
+
+    background-color: rgba(0, 0, 0, 0.5);
+
+}
+
+
+
+.heading2 {
+
+    max-width: 1000px;
+
+    margin: 0 auto;
+
+}
+
+
+
+.heading2 h1 {
+
+    margin: 0 0 20px;
+
+
+
+    font-size: 30px;
+
+    line-height: 1.4;
+
+
+
+    color: rgb(197, 219, 238);
+
+
+
+    font-style: italic;
+
+    font-weight: bolder;
+
+    font-family: "Roboto", sans-serif;
+
+}
+
+
+
+.heading2 p {
+
+    max-width: 800px;
+
+    margin: 0 auto 25px;
+
+
+
+    font-size: 18px;
+
+    line-height: 1.8;
+
+
+
+    color: rgb(197, 219, 238);
+
+    font-family: "Roboto", sans-serif;
+
+}
+
+
+
+.heading2 .btn {
+
+    display: inline-block;
+
+    padding: 12px 25px;
+
+
+
+    color: rgb(197, 219, 238);
+
+    background-color: #24262b;
+
+
+
+    border: 1px solid rgb(197, 219, 238);
+
+    border-radius: 5px;
+
+
+
+    font-size: 18px;
+
+    text-transform: capitalize;
+
+    font-family: "Roboto", sans-serif;
+
+    text-decoration: none;
+
+
+
+    transition: 0.3s ease;
+
+}
+
+
+
+.heading2 .btn:hover {
+
+    color: #24262b;
+
+    background-color: yellowgreen;
+
+    border-color: yellowgreen;
+
+}
+
+
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    .slogo {
+
+        min-height: 320px;
+
+        background-attachment: scroll;
+
+    }
+
+
+
+    .slogan {
+
+        min-height: 320px;
+
+        padding: 35px 18px;
+
+    }
+
+
+
+    .heading2 h1 {
+
+        font-size: 24px;
+
+    }
+
+
+
+    .heading2 p {
+
+        font-size: 16px;
+
+        line-height: 1.7;
+
+    }
+
+
+
+    .heading2 .btn {
+
+        font-size: 16px;
+
+        padding: 10px 20px;
+
+    }
+
+}
+
+
+
+@media (max-width: 480px) {
+
+    .heading2 h1 {
+
+        font-size: 21px;
+
+    }
+
+
+
+    .heading2 p {
+
+        font-size: 15px;
+
+    }
+
+}
+
+
+
+
+
+/* ==================================================
+
+   FOOTER
+
+\================================================== */
+
+
+
+.orgo-footer {
+
+    width: 100%;
+
+    padding: 40px 0 18px;
+
+    background: #24262b;
+
+    color: rgb(197, 219, 238);
+
+    box-sizing: border-box;
+
+}
+
+
+
+.orgo-footer *,
+
+.orgo-footer *::before,
+
+.orgo-footer *::after {
+
+    box-sizing: border-box;
+
+}
+
+
+
+.orgo-footer .ft {
+
+    width: 100%;
+
+    max-width: 1400px;
+
+    margin: 0 auto;
+
+    padding: 0 6%;
+
+}
+
+
+
+.orgo-footer .fter {
+
+    display: grid;
+
+    grid-template-columns: 1.35fr 1fr 1fr 1.2fr;
+
+    gap: 35px;
+
+    align-items: start;
+
+    padding-bottom: 30px;
+
+}
+
+
+
+.orgo-footer .fter > div {
+
+    min-width: 0;
+
+}
+
+
+
+/* Brand and Footer Logo */
+
+
+
+.orgo-footer .s9 {
+
+    padding: 0;
+
+}
+
+
+
+.orgo-footer .logofooter {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    margin: 0 0 15px;
+
+    padding: 0;
+
+    color: rgb(197, 219, 238);
+
+    font-size: 36px;
+
+    font-weight: 800;
+
+    text-transform: uppercase;
+
+    letter-spacing: 1px;
+
+}
+
+
+
+/* ORGO Logo Image */
+
+.orgo-footer .footer-logo-img {
+
+    display: block;
+
+    width: 42px;
+
+    height: 42px;
+
+    object-fit: contain;
+
+    flex-shrink: 0;
+
+}
+
+
+
+.orgo-footer .logofooter span {
+
+    display: inline-block;
+
+    line-height: 1.2;
+
+}
+
+
+
+.orgo-footer .s9 p {
+
+    width: 100%;
+
+    max-width: 300px;
+
+    margin: 0 0 15px;
+
+    padding: 0;
+
+    color: #bbbbbb;
+
+    font-size: 14px;
+
+    line-height: 1.8;
+
+}
+
+
+
+.orgo-footer .footer-tagline {
+
+    margin: 0 0 18px;
+
+    color: yellowgreen;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    line-height: 1.6;
+
+}
+
+
+
+/* Social Icons */
+
+
+
+.orgo-footer .social-icons {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+    margin: 0;
+
+    padding: 0;
+
+    font-size: 16px;
+
+    text-align: left;
+
+}
+
+
+
+.orgo-footer .social-icons a {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 40px;
+
+    height: 40px;
+
+    margin: 0;
+
+    padding: 0;
+
+    color: rgb(197, 219, 238);
+
+    background: rgba(255, 255, 255, 0.12);
+
+    border: 1px solid rgba(197, 219, 238, 0.35);
+
+    border-radius: 50%;
+
+    text-decoration: none;
+
+    transition: all 0.3s ease;
+
+}
+
+
+
+.orgo-footer .social-icons a:hover {
+
+    color: #24262b;
+
+    background: yellowgreen;
+
+    border-color: yellowgreen;
+
+}
+
+
+
+.orgo-footer .social-icons i {
+
+    display: inline;
+
+    width: auto;
+
+    height: auto;
+
+    margin: 0;
+
+    padding: 0;
+
+    color: inherit;
+
+    background: transparent;
+
+    border-radius: 0;
+
+    line-height: normal;
+
+    transition: none;
+
+}
+
+
+
+/* Footer Columns */
+
+
+
+.orgo-footer .best-category,
+
+.orgo-footer .imp-links,
+
+.orgo-footer .contact-us {
+
+    position: static;
+
+    margin: 0;
+
+    padding: 0;
+
+}
+
+
+
+.orgo-footer .best-category h2,
+
+.orgo-footer .imp-links h2,
+
+.orgo-footer .contact-us h2 {
+
+    position: relative;
+
+    margin: 0 0 22px;
+
+    padding-bottom: 10px;
+
+    color: rgb(197, 219, 238);
+
+    font-size: 21px;
+
+    font-weight: 700;
+
+    text-transform: capitalize;
+
+}
+
+
+
+.orgo-footer .best-category h2::after,
+
+.orgo-footer .imp-links h2::after,
+
+.orgo-footer .contact-us h2::after {
+
+    content: "";
+
+    position: absolute;
+
+    bottom: 0;
+
+    left: 0;
+
+    width: 42px;
+
+    height: 3px;
+
+    background: yellowgreen;
+
+    border-radius: 3px;
+
+}
+
+
+
+/* Footer Lists */
+
+
+
+.orgo-footer ul {
+
+    margin: 0;
+
+    padding: 0;
+
+    list-style: none;
+
+}
+
+
+
+.orgo-footer .best-category li,
+
+.orgo-footer .imp-links li,
+
+.orgo-footer .contact-us li {
+
+    margin: 0 0 13px;
+
+    color: rgb(197, 219, 238);
+
+    font-size: 14px;
+
+    line-height: 1.7;
+
+    overflow-wrap: anywhere;
+
+}
+
+
+
+.orgo-footer .best-category li,
+
+.orgo-footer .imp-links li {
+
+    text-transform: capitalize;
+
+}
+
+
+
+.orgo-footer .best-category li::before,
+
+.orgo-footer .imp-links li::before {
+
+    content: "›";
+
+    margin-right: 10px;
+
+    color: yellowgreen;
+
+    font-size: 20px;
+
+    font-weight: bold;
+
+}
+
+
+
+.orgo-footer .imp-links a {
+
+    color: rgb(197, 219, 238);
+
+    text-decoration: none;
+
+    transition: color 0.3s ease;
+
+}
+
+
+
+.orgo-footer .imp-links a:hover {
+
+    color: yellowgreen;
+
+    text-decoration: underline;
+
+}
+
+
+
+.orgo-footer .contact-us li span {
+
+    color: rgb(197, 219, 238);
+
+    font-weight: bold;
+
+}
+
+
+
+/* Copyright */
+
+
+
+.orgo-footer .copy {
+
+    width: 100%;
+
+    max-width: 100%;
+
+    margin: 0;
+
+    padding: 0;
+
+}
+
+
+
+.orgo-footer .copy hr {
+
+    margin: 0 0 18px;
+
+    border: 0;
+
+    border-top: 1px solid rgba(197, 219, 238, 0.22);
+
+}
+
+
+
+.orgo-footer .copy p {
+
+    margin: 0;
+
+    padding: 0;
+
+    color: rgb(197, 219, 238);
+
+    font-size: 13px;
+
+    line-height: 1.8;
+
+    text-align: center;
+
+    text-transform: none;
+
+}
+
+
+
+.orgo-footer .copy span {
+
+    color: yellowgreen;
+
+    font-weight: 700;
+
+}
+
+
+
+
+
+/* ==================================================
+
+   RESPONSIVE SLOGAN AND FOOTER
+
+\================================================== */
+
+
+
+@media (max-width: 992px) {
+
+    .orgo-footer .fter {
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        gap: 35px 28px;
+
+    }
+
+
+
+    .heading2 h1 {
+
+        font-size: 26px;
+
+    }
+
+
+
+    .heading2 p {
+
+        font-size: 17px;
+
+    }
+
+}
+
+
+
+@media (max-width: 768px) {
+
+    .slogo {
+
+        min-height: 320px;
+
+        background-attachment: scroll;
+
+    }
+
+
+
+    .slogan {
+
+        min-height: 320px;
+
+        padding: 35px 18px;
+
+    }
+
+
+
+    .heading2 h1 {
+
+        font-size: 24px;
+
+    }
+
+
+
+    .heading2 p {
+
+        font-size: 16px;
+
+        line-height: 1.7;
+
+    }
+
+
+
+    .heading2 .btn {
+
+        font-size: 16px;
+
+        padding: 10px 20px;
+
+    }
+
+}
+
+
+
+@media (max-width: 576px) {
+
+    .slogo {
+
+        min-height: 330px;
+
+        background-attachment: scroll;
+
+    }
+
+
+
+    .slogan {
+
+        min-height: 330px;
+
+        padding: 35px 18px;
+
+    }
+
+
+
+    .heading2 h1 {
+
+        font-size: 23px;
+
+    }
+
+
+
+    .heading2 p {
+
+        font-size: 15px;
+
+    }
+
+
+
+    .heading2 .btn {
+
+        font-size: 16px;
+
+    }
+
+
+
+    .orgo-footer {
+
+        padding-top: 32px;
+
+    }
+
+
+
+    .orgo-footer .ft {
+
+        padding: 0 22px;
+
+    }
+
+
+
+    .orgo-footer .fter {
+
+        grid-template-columns: minmax(0, 1fr);
+
+        gap: 28px;
+
+        padding-bottom: 22px;
+
+    }
+
+
+
+    .orgo-footer .logofooter {
+
+        font-size: 32px;
+
+        gap: 9px;
+
+    }
+
+
+
+    .orgo-footer .footer-logo-img {
+
+        width: 38px;
+
+        height: 38px;
+
+    }
+
+
+
+    .orgo-footer .best-category h2,
+
+    .orgo-footer .imp-links h2,
+
+    .orgo-footer .contact-us h2 {
+
+        font-size: 20px;
+
+    }
+
+
+
+    .orgo-footer .copy p {
+
+        font-size: 12px;
+
+    }
+
+}
+
+
+
+@media (max-width: 480px) {
+
+    .heading2 h1 {
+
+        font-size: 21px;
+
+    }
+
+
+
+    .heading2 p {
+
+        font-size: 15px;
+
+    }
+
+}
+
+
+
+
+
+
+
+/* =========================
+
+   RESPONSIVE FOOTER
+
+\========================= */
+
+
+
+@media (max-width: 992px) {
+
+    .orgo-footer .fter {
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        gap: 35px 28px;
+
+    }
+
+
+
+    .heading2 h1 {
+
+        font-size: 26px;
+
+    }
+
+
+
+    .heading2 p {
+
+        font-size: 17px;
+
+    }
+
+}
+
+
+
+@media (max-width: 576px) {
+
+    .slogo {
+
+        min-height: 330px;
+
+        background-attachment: scroll;
+
+    }
+
+
+
+    .slogan {
+
+        min-height: 330px;
+
+        padding: 35px 18px;
+
+    }
+
+
+
+    .heading2 h1 {
+
+        font-size: 23px;
+
+    }
+
+
+
+    .heading2 p {
+
+        font-size: 15px;
+
+    }
+
+
+
+    .heading2 .btn {
+
+        font-size: 16px;
+
+    }
+
+
+
+    .orgo-footer {
+
+        padding-top: 32px;
+
+    }
+
+
+
+    .orgo-footer .ft {
+
+        padding: 0 22px;
+
+    }
+
+
+
+    .orgo-footer .fter {
+
+        grid-template-columns: minmax(0, 1fr);
+
+        gap: 28px;
+
+        padding-bottom: 22px;
+
+    }
+
+
+
+    .orgo-footer .logofooter {
+
+        font-size: 32px;
+
+    }
+
+
+
+    .orgo-footer .best-category h2,
+
+    .orgo-footer .imp-links h2,
+
+    .orgo-footer .contact-us h2 {
+
+        font-size: 20px;
+
+    }
+
+
+
+    .orgo-footer .copy p {
+
+        font-size: 12px;
+
+    }
+
+}
+
+
+
+/* -------------------- CART MODAL -------------------- */
+
+
+
+.cart-modal {
+
+    position: fixed;
+
+    inset: 0;
+
+    z-index: 2000;
+
+    display: none;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 20px;
+
+    background: rgba(0, 0, 0, 0.62);
+
+}
+
+
+
+.cart-modal.show,
+
+.cart-modal.active {
+
+    display: flex;
+
+}
+
+
+
+.cart-dialog {
+
+    width: min(540px, 100%);
+
+    max-height: 85vh;
+
+    display: flex;
+
+    flex-direction: column;
+
+    overflow: hidden;
+
+    border-radius: 12px;
+
+    background: #fff;
+
+    box-shadow: 0 25px 70px rgba(0, 0, 0, 0.3);
+
+    animation: modalReveal 0.25s ease both;
+
+}
+
+
+
+@keyframes modalReveal {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(15px) scale(0.98);
+
+    }
+
+
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0) scale(1);
+
+    }
+
+}
+
+
+
+.cart-heading {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 12px;
+
+    padding: 20px 22px;
+
+    border-bottom: 1px solid var(--orgo-border);
+
+}
+
+
+
+.cart-heading h3 {
+
+    margin: 0;
+
+    color: #282c30;
+
+    font-size: 21px;
+
+    font-weight: 800;
+
+}
+
+
+
+.cart-heading h3 i {
+
+    color: var(--orgo-green-dark);
+
+}
+
+
+
+#closebtn {
+
+    width: 36px;
+
+    height: 36px;
+
+    border: 0;
+
+    border-radius: 50%;
+
+    color: #333;
+
+    background: #f0f1ec;
+
+    font-size: 26px;
+
+    line-height: 1;
+
+}
+
+
+
+#closebtn:hover {
+
+    background: #e4e8da;
+
+}
+
+
+
+#cart-items {
+
+    min-height: 90px;
+
+    overflow-y: auto;
+
+    padding: 8px 20px;
+
+}
+
+
+
+#cart-items .list-group-item {
+
+    padding: 14px 5px;
+
+    border-color: #edf0e8;
+
+}
+
+
+
+.cart-summary {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 15px;
+
+    padding: 18px 22px;
+
+    border-top: 1px solid var(--orgo-border);
+
+    background: #fafbf8;
+
+}
+
+
+
+.cart-summary strong {
+
+    color: #2b351b;
+
+    font-size: 18px;
+
+}
+
+
+
+.cart-summary .btn {
+
+    font-weight: 700;
+
+}
+
+
+
+[hidden] {
+
+    display: none !important;
+
+}
+
+
+
+/* =========================================================
+
+   RESPONSIVE DESIGN
+
+   \========================================================= */
+
+
+
+@media (max-width: 1199px) {
+
+    :root {
+
+        --orgo-navbar-height: 74px;
+
+    }
+
+
+
+    .nav {
+
+        padding-right: 2%;
+
+        padding-left: 2%;
+
+    }
+
+
+
+    .nav .container-fluid {
+
+        gap: 12px;
+
+    }
+
+
+
+    .navbar-brand.navcontent {
+
+        font-size: 23px;
+
+    }
+
+
+
+    .navbar-nav {
+
+        gap: 1px;
+
+    }
+
+
+
+    .nav .nav-link.navcontent {
+
+        padding-right: 9px;
+
+        padding-left: 9px;
+
+        font-size: 14px;
+
+    }
+
+
+
+    .nav-actions {
+
+        gap: 5px;
+
+    }
+
+
+
+    .nav-actions > .btn,
+
+    .nav-actions .dropdown > .btn {
+
+        padding-right: 8px;
+
+        padding-left: 8px;
+
+        font-size: 13px;
+
+    }
+
+
+
+    .product-toolbar {
+
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    }
+
+
+
+    .product-toolbar label {
+
+        grid-column: 1 / -1;
+
+    }
+
+
+
+    .main {
+
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    }
+
+
+
+    .footer-grid {
+
+        gap: 25px;
+
+    }
+
+}
+
+
+
+@media (max-width: 991.98px) {
+
+    .nav .container-fluid {
+
+        flex-wrap: wrap;
+
+    }
+
+
+
+    .navbar-brand.navcontent {
+
+        margin-right: auto;
+
+    }
+
+
+
+    .navbar-toggler {
+
+        order: 2;
+
+    }
+
+
+
+    .navbar-collapse {
+
+        flex-basis: 100%;
+
+        width: 100%;
+
+        padding: 16px 0 10px;
+
+    }
+
+
+
+    .navbar-nav {
+
+        align-items: stretch;
+
+        gap: 3px;
+
+        margin-bottom: 12px !important;
+
+    }
+
+
+
+    .navli {
+
+        display: block;
+
+    }
+
+
+
+    .nav .nav-link.navcontent {
+
+        width: 100%;
+
+        justify-content: flex-start;
+
+        padding: 10px 12px;
+
+    }
+
+
+
+    .nav .nav-link.navcontent::after {
+
+        display: none;
+
+    }
+
+
+
+    .nav-actions {
+
+        display: flex;
+
+        flex-wrap: wrap;
+
+        align-items: center;
+
+        justify-content: flex-start;
+
+        gap: 8px;
+
+    }
+
+
+
+    .search_container {
+
+        top: auto;
+
+        right: 0;
+
+    }
+
+
+
+    .main {
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    }
+
+
+
+    .product-toolbar {
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    }
+
+
+
+    .product-toolbar label {
+
+        grid-column: 1 / -1;
+
+    }
+
+
+
+    .feature-grid {
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    }
+
+
+
+    .footer-grid {
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    }
+
+
+
+    .contact-cta {
+
+        align-items: flex-start;
+
+        flex-direction: column;
+
+        padding: 30px;
+
+    }
+
+
+
+    .contact-cta > .hero-btn {
+
+        align-self: flex-start;
+
+    }
+
+}
+
+
+
+@media (max-width: 767.98px) {
+
+    :root {
+
+        --orgo-navbar-height: 70px;
+
+    }
+
+
+
+    .nav {
+
+        padding: 10px 16px;
+
+    }
+
+
+
+    .navbar-brand.navcontent {
+
+        font-size: 22px;
+
+    }
+
+
+
+    #logo {
+
+        width: 32px;
+
+        height: 32px;
+
+    }
+
+
+
+    .nav-actions {
+
+        align-items: stretch;
+
+    }
+
+
+
+    .nav-actions > .btn,
+
+    .nav-actions .dropdown > .btn {
+
+        min-height: 40px;
+
+    }
+
+
+
+    .hero-section {
+
+        min-height: 500px;
+
+        height: 580px;
+
+    }
+
+
+
+    .hero-content {
+
+        padding: 50px 24px 65px;
+
+    }
+
+
+
+    .hero-label {
+
+        margin-bottom: 17px;
+
+        font-size: 11px;
+
+    }
+
+
+
+    .hero-content h1 {
+
+        font-size: clamp(33px, 7vw, 48px);
+
+        letter-spacing: -0.6px;
+
+    }
+
+
+
+    .hero-content h2 {
+
+        font-size: clamp(20px, 4.5vw, 27px);
+
+    }
+
+
+
+    .hero-content > p:not(.hero-label) {
+
+        font-size: 14px;
+
+    }
+
+
+
+    .hero-btn {
+
+        min-height: 46px;
+
+        padding: 11px 17px;
+
+        font-size: 13px;
+
+    }
+
+
+
+    .section-wrap {
+
+        width: calc(100% - 32px);
+
+    }
+
+
+
+    .homeheading {
+
+        padding-top: 48px;
+
+        padding-bottom: 40px;
+
+    }
+
+
+
+    .homeheading h2,
+
+    .section-heading h2 {
+
+        font-size: 28px;
+
+    }
+
+
+
+    .homeheading > p:last-child,
+
+    .section-heading > span {
+
+        font-size: 14px;
+
+    }
+
+
+
+    .servcontainer {
+
+        padding-top: 15px;
+
+        padding-bottom: 50px;
+
+    }
+
+
+
+    .section-heading {
+
+        margin-bottom: 28px;
+
+    }
+
+
+
+    .service-grid {
+
+        grid-template-columns: 1fr;
+
+        gap: 20px;
+
+    }
+
+
+
+    .service-card-image {
+
+        height: 230px;
+
+    }
+
+
+
+    .card-why-us {
+
+        grid-template-columns: 1fr;
+
+        gap: 27px;
+
+        padding-bottom: 55px;
+
+    }
+
+
+
+    .why-us-image img {
+
+        min-height: 250px;
+
+        max-height: 380px;
+
+    }
+
+
+
+    .why-us-content h2 {
+
+        font-size: 29px;
+
+    }
+
+
+
+    .products {
+
+        padding: 48px 16px 50px;
+
+    }
+
+
+
+    .product-toolbar {
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        align-items: stretch;
+
+        gap: 10px;
+
+        padding: 14px;
+
+    }
+
+
+
+    .product-toolbar label {
+
+        grid-column: 1 / -1;
+
+    }
+
+
+
+    .product-toolbar input,
+
+    .product-toolbar select {
+
+        width: 100%;
+
+        min-width: 0;
+
+        max-width: none;
+
+        font-size: 13px;
+
+    }
+
+
+
+    #product-status {
+
+        grid-column: 1 / -1;
+
+    }
+
+
+
+    .main {
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        gap: 12px;
+
+    }
+
+
+
+    .product-card {
+
+        padding: 10px;
+
+    }
+
+
+
+    .img-card {
+
+        height: 150px;
+
+    }
+
+
+
+    .fruitsname {
+
+        min-height: 44px;
+
+        font-size: 15px;
+
+    }
+
+
+
+    .rate {
+
+        gap: 4px;
+
+        font-size: 11px;
+
+    }
+
+
+
+    .stars {
+
+        font-size: 12px;
+
+    }
+
+
+
+    .product-meta {
+
+        font-size: 11px;
+
+    }
+
+
+
+    .price h4 {
+
+        font-size: 17px;
+
+    }
+
+
+
+    .price h4 small {
+
+        font-size: 11px;
+
+    }
+
+
+
+    .product-actions {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+
+    .product-actions button {
+
+        min-height: 38px;
+
+        font-size: 12px;
+
+    }
+
+
+
+    .wishlist-product-button {
+
+        font-size: 11px;
+
+    }
+
+
+
+    .feature-section {
+
+        padding-top: 50px;
+
+        padding-bottom: 55px;
+
+    }
+
+
+
+    .feature-grid {
+
+        grid-template-columns: 1fr;
+
+        gap: 18px;
+
+    }
+
+
+
+    .feature-card {
+
+        min-height: 255px;
+
+    }
+
+
+
+    .guide-section {
+
+        grid-template-columns: 1fr;
+
+        gap: 25px;
+
+        padding: 27px 20px;
+
+        margin-bottom: 50px;
+
+    }
+
+
+
+    .guide-content h2 {
+
+        font-size: 29px;
+
+    }
+
+
+
+    .guide-topics {
+
+        gap: 10px;
+
+    }
+
+
+
+    .guide-topics > div {
+
+        min-height: 105px;
+
+        padding: 15px 8px;
+
+    }
+
+
+
+    .guide-topics span {
+
+        font-size: 12px;
+
+    }
+
+
+
+    .reviews-section {
+
+        padding-top: 45px;
+
+        padding-bottom: 50px;
+
+    }
+
+
+
+    .review-grid {
+
+        grid-template-columns: 1fr;
+
+        gap: 18px;
+
+        padding: 0;
+
+    }
+
+
+
+    .review-card {
+
+        padding: 25px 20px;
+
+    }
+
+
+
+    .section-note {
+
+        font-size: 12px;
+
+    }
+
+
+
+    .contact-cta {
+
+        gap: 20px;
+
+        margin-bottom: 50px;
+
+        padding: 25px 20px;
+
+    }
+
+
+
+    .contact-cta > .hero-btn {
+
+        align-self: flex-start;
+
+    }
+
+
+
+    .slogan-section {
+
+        min-height: 270px;
+
+        padding: 40px 18px;
+
+    }
+
+
+
+    .slogan-section h2 {
+
+        font-size: 29px;
+
+    }
+
+
+
+    .site-footer {
+
+        padding: 40px 20px 18px;
+
+    }
+
+
+
+    .footer-grid {
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        gap: 28px 20px;
+
+    }
+
+
+
+    .footer-bottom {
+
+        align-items: flex-start;
+
+    }
+
+
+
+    .footer-bottom p {
+
+        max-width: 80%;
+
+        line-height: 1.8;
+
+    }
+
+}
+
+
+
+@media (max-width: 420px) {
+
+    .product-toolbar {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+
+    .product-toolbar label,
+
+    #product-status {
+
+        grid-column: 1;
+
+    }
+
+
+
+    .hero-content {
+
+        padding-right: 18px;
+
+        padding-left: 18px;
+
+    }
+
+
+
+    .hero-content h1 {
+
+        font-size: 32px;
+
+    }
+
+
+
+    .hero-actions {
+
+        align-items: stretch;
+
+    }
+
+
+
+    .hero-actions .hero-btn {
+
+        flex: 1 1 100%;
+
+    }
+
+
+
+    .main {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+
+    .product-card {
+
+        padding: 15px;
+
+    }
+
+
+
+    .img-card {
+
+        height: 190px;
+
+    }
+
+
+
+    .product-actions {
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    }
+
+
+
+    .footer-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+
+    .guide-topics {
+
+        grid-template-columns: 1fr 1fr;
+
+    }
+
+
+
+    .contact-cta > .hero-btn {
+
+        width: 100%;
+
+    }
+
+}
+
+
+
+/* -------------------- ACCESSIBILITY -------------------- */
+
+
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+
+    *::before,
+
+    *::after {
+
+        scroll-behavior: auto !important;
+
+        animation-duration: 0.01ms !important;
+
+        animation-iteration-count: 1 !important;
+
+        transition-duration: 0.01ms !important;
+
+    }
+
+}
+
+
+
+/* =========================================================
+
+   ORGO FOOTER - UPDATED DESIGN
+
+   Append this section at the END of home.css
+
+   \========================================================= */
+
+
+
+.site-footer {
+
+    position: relative;
+
+    padding: 60px max(24px, calc((100% - 1195px) / 2)) 0;
+
+    color: #d6e0e8;
+
+    background: #22272d;
+
+    border-top: 4px solid #a5c936;
+
+}
+
+
+
+/* FOOTER GRID */
+
+
+
+.site-footer .footer-grid {
+
+    display: grid;
+
+    grid-template-columns: 1.45fr 1fr 1fr 1.15fr;
+
+    gap: 38px;
+
+    padding-bottom: 42px;
+
+}
+
+
+
+.site-footer .footer-grid > div {
+
+    min-width: 0;
+
+}
+
+
+
+/* BRAND */
+
+
+
+.site-footer .footer-brand-title {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    margin: 0 0 20px;
+
+    color: #a5c936;
+
+    font-size: 29px;
+
+    font-weight: 900;
+
+    letter-spacing: 1px;
+
+}
+
+
+
+.site-footer #footer-logo {
+
+    width: 48px;
+
+    height: 48px;
+
+    flex-shrink: 0;
+
+    object-fit: contain;
+
+    border-radius: 50%;
+
+    background: transparent;
+
+}
+
+
+
+.site-footer .footer-description {
+
+    max-width: 340px;
+
+    margin: 0 0 18px;
+
+    color: #c6cdd2;
+
+    font-size: 14px;
+
+    line-height: 1.9;
+
+}
+
+
+
+.site-footer .footer-tagline {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 9px;
+
+    margin: 0 0 22px;
+
+    color: #c6e66b;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    line-height: 1.7;
+
+}
+
+
+
+.site-footer .footer-tagline i {
+
+    color: #a5c936;
+
+    font-size: 16px;
+
+}
+
+
+
+/* FOOTER COLUMN HEADINGS */
+
+
+
+.site-footer .footer-column h3 {
+
+    position: relative;
+
+    margin: 5px 0 25px;
+
+    padding-bottom: 13px;
+
+    color: #ffffff;
+
+    font-size: 17px;
+
+    font-weight: 800;
+
+}
+
+
+
+.site-footer .footer-column h3::after {
+
+    content: "";
+
+    position: absolute;
+
+    bottom: 0;
+
+    left: 0;
+
+    width: 42px;
+
+    height: 3px;
+
+    border-radius: 3px;
+
+    background: #a5c936;
+
+}
+
+
+
+/* FOOTER LINKS */
+
+
+
+.site-footer .footer-column ul {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 12px;
+
+    margin: 0;
+
+    padding: 0;
+
+    list-style: none;
+
+}
+
+
+
+.site-footer .footer-column li {
+
+    margin: 0;
+
+    padding: 0;
+
+}
+
+
+
+.site-footer .footer-column a {
+
+    display: inline-flex;
+
+    align-items: flex-start;
+
+    gap: 9px;
+
+    width: auto;
+
+    max-width: 100%;
+
+    margin: 0;
+
+    padding: 0;
+
+    color: #cbd3d9;
+
+    font-size: 13px;
+
+    line-height: 1.8;
+
+    overflow-wrap: anywhere;
+
+    transition:
+
+        color 0.25s ease,
+
+        transform 0.25s ease;
+
+}
+
+
+
+.site-footer .footer-column a i {
+
+    flex-shrink: 0;
+
+    margin-top: 6px;
+
+    color: #a5c936;
+
+    font-size: 11px;
+
+}
+
+
+
+.site-footer .footer-column a:hover {
+
+    color: #c8e66a;
+
+    transform: translateX(4px);
+
+}
+
+
+
+/* SOCIAL LINKS */
+
+
+
+.site-footer .footer-social {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    align-items: center;
+
+    gap: 10px;
+
+    margin-top: 20px;
+
+}
+
+
+
+.site-footer .footer-social a {
+
+    width: 39px;
+
+    height: 39px;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    margin: 0;
+
+    padding: 0;
+
+    border: 1px solid #59634b;
+
+    border-radius: 50%;
+
+    color: #dce5d1;
+
+    background: #2c3238;
+
+    font-size: 15px;
+
+    transition:
+
+        color 0.25s ease,
+
+        background 0.25s ease,
+
+        border-color 0.25s ease,
+
+        transform 0.25s ease;
+
+}
+
+
+
+.site-footer .footer-social a:hover {
+
+    color: #22272d;
+
+    border-color: #a5c936;
+
+    background: #a5c936;
+
+    transform: translateY(-3px);
+
+}
+
+
+
+/* FOOTER BOTTOM / COPYRIGHT */
+
+
+
+.site-footer .footer-bottom {
+
+    min-height: 75px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 20px;
+
+    padding: 20px 0;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+
+}
+
+
+
+.site-footer .footer-bottom p {
+
+    margin: 0;
+
+    color: #bfc8cf;
+
+    font-size: 12px;
+
+    line-height: 1.8;
+
+}
+
+
+
+.site-footer .footer-bottom strong {
+
+    color: #c8e66a;
+
+    font-weight: 800;
+
+}
+
+
+
+/* BACK TO TOP */
+
+
+
+.site-footer #back-to-top {
+
+    width: 42px;
+
+    height: 42px;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    margin: 0;
+
+    border: 1px solid #a5c936;
+
+    border-radius: 5px;
+
+    color: #22272d;
+
+    background: #a5c936;
+
+    font-size: 15px;
+
+    text-decoration: none;
+
+    transition:
+
+        color 0.25s ease,
+
+        background 0.25s ease,
+
+        transform 0.25s ease;
+
+}
+
+
+
+.site-footer #back-to-top:hover {
+
+    color: #c8e66a;
+
+    background: transparent;
+
+    transform: translateY(-3px);
+
+}
+
+
+
+/* TABLET RESPONSIVE */
+
+
+
+@media (max-width: 992px) {
+
+    .site-footer {
+
+        padding: 45px 28px 0;
+
+    }
+
+
+
+    .site-footer .footer-grid {
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        gap: 36px 30px;
+
+    }
+
+
+
+    .site-footer .footer-brand {
+
+        grid-column: 1 / -1;
+
+    }
+
+
+
+    .site-footer .footer-description {
+
+        max-width: 500px;
+
+    }
+
+}
+
+
+
+/* MOBILE RESPONSIVE */
+
+
+
+@media (max-width: 576px) {
+
+    .site-footer {
+
+        padding: 38px 22px 0;
+
+    }
+
+
+
+    .site-footer .footer-grid {
+
+        grid-template-columns: minmax(0, 1fr);
+
+        gap: 30px;
+
+        padding-bottom: 30px;
+
+    }
+
+
+
+    .site-footer .footer-brand {
+
+        grid-column: auto;
+
+    }
+
+
+
+    .site-footer .footer-brand-title {
+
+        font-size: 26px;
+
+    }
+
+
+
+    .site-footer #footer-logo {
+
+        width: 43px;
+
+        height: 43px;
+
+    }
+
+
+
+    .site-footer .footer-column h3 {
+
+        margin-bottom: 18px;
+
+    }
+
+
+
+    .site-footer .footer-column ul {
+
+        gap: 10px;
+
+    }
+
+
+
+    .site-footer .footer-bottom {
+
+        align-items: flex-start;
+
+        gap: 15px;
+
+        padding: 18px 0;
+
+    }
+
+
+
+    .site-footer .footer-bottom p {
+
+        font-size: 11px;
+
+    }
+
+
+
+    .site-footer #back-to-top {
+
+        width: 38px;
+
+        height: 38px;
+
+    }
+
+}
+
+
+
+/* ACCESSIBILITY */
+
+
+
+@media (prefers-reduced-motion: reduce) {
+
+    .site-footer *,
+
+    .site-footer *::before,
+
+    .site-footer *::after {
+
+        animation: none !important;
+
+        transition: none !important;
+
+    }
+
+}
+
+
+
+
+
+/* =========================================================
+
+   ORGO NATURE THEME — VISUAL POLISH
+
+   Keeps the existing layout, IDs, interactions and footer.
+
+   \========================================================= */
+
+.farmer-dashboard-page {
+
+    background: #eef3e8;
+
+    background-image: radial-gradient(circle at 8% 15%, rgba(166, 201, 91, .10), transparent 25%),
+
+                      radial-gradient(circle at 92% 38%, rgba(48, 116, 65, .07), transparent 28%);
+
+}
+
+.dashboard-subnav {
+
+    background: linear-gradient(180deg, #fffef9 0%, #f1f5e9 100%);
+
+    border-bottom-color: #d6e2cb;
+
+    box-shadow: 0 4px 12px rgba(35, 73, 40, .045);
+
+}
+
+.subnav-title { color: #236b3d; }
+
+.subnav-link { color: #465a46; }
+
+.subnav-link:hover,
+
+.subnav-link.active { color: #1f713e; }
+
+.dashboard-container { position: relative; }
+
+.welcome-row { padding-bottom: 3px; }
+
+.welcome-row h1 { color: #203c29; }
+
+.welcome-text { color: #5d6e5c; }
+
+
+
+/* KPI cards: soft, distinct nature-inspired tones instead of plain white */
+
+.stat-card {
+
+    position: relative;
+
+    overflow: hidden;
+
+    border-color: #d7e3cc;
+
+    background: linear-gradient(135deg, #fffef9 0%, #f5f8ed 100%);
+
+    box-shadow: 0 8px 22px rgba(38, 75, 40, .07);
+
+}
+
+.stat-card::after {
+
+    position: absolute;
+
+    right: -19px;
+
+    bottom: -27px;
+
+    width: 86px;
+
+    height: 86px;
+
+    border: 13px solid rgba(86, 139, 61, .07);
+
+    border-radius: 50%;
+
+    content: "";
+
+    pointer-events: none;
+
+}
+
+.stat-card:nth-child(2) { background: linear-gradient(135deg, #fbfce9 0%, #f0f5dc 100%); }
+
+.stat-card:nth-child(3) { background: linear-gradient(135deg, #fff9ed 0%, #f9efdc 100%); }
+
+.stat-card:nth-child(4) { background: linear-gradient(135deg, #f7f2ff 0%, #eee8fa 100%); }
+
+.stat-card strong { color: #203e2a; }
+
+
+
+/* Dashboard panels have subtle green/ivory surfaces and a clear hierarchy */
+
+.panel,
+
+.quick-actions {
+
+    border-color: #d8e3cf;
+
+    background: linear-gradient(145deg, #fffef9 0%, #f8faf2 100%);
+
+    box-shadow: 0 9px 26px rgba(39, 75, 41, .065);
+
+}
+
+.panel { position: relative; }
+
+.panel-heading h2,
+
+.quick-actions h2 { color: #233e2a; }
+
+.sales-panel {
+
+    background: linear-gradient(145deg, #f8fbf1 0%, #eef5e6 100%);
+
+}
+
+.crop-status-panel {
+
+    background: linear-gradient(145deg, #fffdf4 0%, #f4f5e5 100%);
+
+}
+
+.section-panel:nth-of-type(even) {
+
+    background: linear-gradient(145deg, #fffef9 0%, #f3f7ec 100%);
+
+}
+
+.panel-description,
+
+.chart-summary span { color: #63745f; }
+
+.farm-detail {
+
+    border-color: #dce6d2;
+
+    background: linear-gradient(135deg, #f4f8ec, #fffef9);
+
+}
+
+.farm-detail:nth-child(2) { background: linear-gradient(135deg, #f7f8e9, #fffef9); }
+
+.farm-detail:nth-child(3) { background: linear-gradient(135deg, #eef5e8, #fffef9); }
+
+.farm-detail:nth-child(4) { background: linear-gradient(135deg, #f7f4e5, #fffef9); }
+
+.farm-detail strong { color: #27462e; }
+
+
+
+/* Data tables: tinted header and a calm alternating row treatment */
+
+.orgo-table thead th {
+
+    background: linear-gradient(90deg, #e7efdc 0%, #f0f4e7 100%);
+
+    border-bottom-color: #cdddc1;
+
+    color: #355b39;
+
+}
+
+.orgo-table tbody td { border-color: #e4ebdc; }
+
+.orgo-table tbody tr:nth-child(even) td { background: rgba(232, 241, 222, .42); }
+
+.orgo-table tbody tr:hover td { background: #eaf4df; }
+
+.empty-cell { background: rgba(246, 249, 239, .75); }
+
+.table-action,
+
+.table-status-select,
+
+.search-field {
+
+    border-color: #d4e1c9;
+
+    background-color: #fffef9;
+
+}
+
+.search-field:focus-within { border-color: #76a84c; box-shadow: 0 0 0 3px rgba(118, 168, 76, .12); }
+
+
+
+/* Recommendations, checklist and verification */
+
+.recommendation-input-summary,
+
+.demo-notice {
+
+    border-color: #d3e3c3;
+
+    background: linear-gradient(100deg, #eaf3df 0%, #f6f8e9 100%);
+
+}
+
+.recommendation-card {
+
+    border-color: #dce6d1;
+
+    background: linear-gradient(135deg, #fffef9 0%, #f1f6e9 100%);
+
+}
+
+.recommendation-card:nth-child(even) {
+
+    background: linear-gradient(135deg, #fbfbeF 0%, #f4f5e6 100%);
+
+}
+
+.crop-emoji { background: #e2efd5; }
+
+.checklist-count { background: #e4efd6; }
+
+.checklist-items label { border-bottom-color: #dfe8d6; }
+
+.verification-status { color: #536a4f; }
+
+.form-label { color: #35583a; }
+
+.farmer-dashboard-page .form-control,
+
+.farmer-dashboard-page .form-select {
+
+    border-color: #d5e1ca;
+
+    background-color: #fffef9;
+
+}
+
+.farmer-dashboard-page .form-control:focus,
+
+.farmer-dashboard-page .form-select:focus {
+
+    border-color: #79a950;
+
+    box-shadow: 0 0 0 .2rem rgba(121, 169, 80, .15);
+
+}
+
+.quick-actions {
+
+    background: linear-gradient(105deg, #edf4e4 0%, #fffef8 65%, #f5f4e3 100%);
+
+}
+
+.quick-action-buttons button {
+
+    border-color: #d3e1c6;
+
+    background: #fffef8;
+
+}
+
+.quick-action-buttons button:hover { background: #e7f1dc; }
+
+.orgo-modal-content {
+
+    overflow: hidden;
+
+    border: 1px solid #d4e2c9;
+
+    border-radius: 16px;
+
+    background: #fbfcf5;
+
+    box-shadow: 0 20px 60px rgba(23, 53, 29, .22);
+
+}
+
+.orgo-modal-content .modal-header {
+
+    border-bottom-color: #dce7d2;
+
+    background: linear-gradient(105deg, #e7f0dc, #fbfcf5);
+
+}
+
+.orgo-modal-content .modal-body { background: #fbfcf5; }
+
+
+
+@media (max-width: 768px) {
+
+    .farmer-dashboard-page { background-image: none; }
+
+    .stat-card { box-shadow: 0 5px 15px rgba(38, 75, 40, .055); }
+
+}
+
+
+
+/* =========================================================
+
+   ORGO HOME NAVBAR MATCH — Farmer Dashboard
+
+   Match home hover underline and dark charcoal dropdowns.
+
+   Navbar text/content and dashboard functionality unchanged.
+
+   \========================================================= */
+
+.orgo-header{position:sticky;top:0;z-index:1050}
+
+.orgo-navbar{min-height:76px;padding:10px 3.4%;background:#24272c;box-shadow:0 4px 16px rgba(0,0,0,.17)}
+
+.orgo-navbar>.container-fluid{display:flex;align-items:center;gap:18px}
+
+.orgo-brand{display:inline-flex;align-items:center;gap:10px;flex-shrink:0;margin-right:0;padding:0;color:#dce7ef;font-size:25px;font-weight:800;letter-spacing:.4px;text-decoration:none;transition:color .25s ease}
+
+.orgo-brand:hover,.orgo-brand:focus{color:#a5c936}
+
+.orgo-brand img{width:36px;height:36px;object-fit:contain;border-radius:50%;background:transparent}
+
+.orgo-navbar .navbar-collapse{align-items:center}
+
+.orgo-navbar .navbar-nav{align-items:center;gap:8px}
+
+.orgo-navbar .nav-item{display:flex;align-items:center}
+
+.orgo-navbar .nav-link{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 13px;position:relative;color:#d5dfe7;font-size:15px;font-weight:500;white-space:nowrap;text-decoration:none;transition:color .25s ease}
+
+.orgo-navbar .nav-link::after{content:"";position:absolute;left:13px;right:13px;bottom:1px;height:2px;background:#a5c936;transform:scaleX(0);transform-origin:left;transition:transform .25s ease}
+
+.orgo-navbar .nav-link:hover,.orgo-navbar .nav-link:focus,.orgo-navbar .nav-link.show{color:#a5c936}
+
+.orgo-navbar .nav-link:hover::after,.orgo-navbar .nav-link:focus::after,.orgo-navbar .nav-link.show::after{transform:scaleX(1)}
+
+/* Shop and Farmer dropdowns use the same dark menu as Home's .profile menu. */
+
+.orgo-navbar .dropdown-menu{min-width:190px;margin-top:0;padding:8px;border:1px solid #424a3b;border-radius:9px;color:#f3f5ef;background:#24272c;box-shadow:0 12px 30px rgba(0,0,0,.24);z-index:1100}
+
+.orgo-navbar .dropdown-item{display:block;width:100%;padding:9px 12px;border-radius:6px;color:#f3f5ef;background:transparent;font-size:13px;text-decoration:none;transition:color .2s ease,background .2s ease}
+
+.orgo-navbar .dropdown-item:hover,.orgo-navbar .dropdown-item:focus,.orgo-navbar .dropdown-item:active{color:#d9f29a;background:#353c2c}
+
+.orgo-navbar .dropdown-divider{border-top-color:#424a3b}
+
+.orgo-navbar .navbar-nav .dropdown-toggle::after{margin-left:7px;vertical-align:middle;border-top-color:currentColor}
+/* Farmer profile: hide the dropdown arrow; open the menu only on click. */
+.orgo-navbar .profile-button.dropdown-toggle::after{display:none!important;content:none!important}
+
+.navbar-farmer{display:flex;align-items:center;gap:9px;margin-left:0;flex-shrink:0}
+
+.farmer-mode{border-color:rgba(165,201,54,.38);color:#a5c936;background:rgba(165,201,54,.08)}
+
+.nav-icon-button{min-width:39px;min-height:39px;border:1px solid #59634b;border-radius:7px;color:#d5dfe7;background:transparent;transition:color .2s ease,border-color .2s ease,background .2s ease}
+
+.nav-icon-button:hover,.nav-icon-button:focus{border-color:#a5c936;color:#a5c936;background:rgba(165,201,54,.08)}
+
+.profile-button{min-height:39px;border:1px solid transparent;border-radius:7px;color:#d5dfe7;background:transparent;transition:color .2s ease,background .2s ease,border-color .2s ease}
+
+.profile-button:hover,.profile-button:focus{border-color:transparent!important;color:#d5dfe7!important;background:transparent!important;box-shadow:none!important;outline:none!important}
+.profile-button.show{border-color:transparent;color:#d5dfe7;background:transparent;box-shadow:none}
+
+.avatar{background:#a5c936;color:#26320e}
+
+@media(min-width:992px){
+ /* Shop and profile dropdowns must be opened by click, never by hover. */
+ .orgo-navbar .navbar-nav .dropdown>.dropdown-menu,.orgo-navbar .navbar-farmer .dropdown>.dropdown-menu{top:calc(100% - 1px)}
+}
+
+@media(max-width:1199.98px){.orgo-navbar{padding:8px clamp(14px,3vw,42px)}}
+
+@media(max-width:991.98px){
+
+ .orgo-navbar .navbar-collapse{padding:12px 0 6px}
+
+ .orgo-navbar .navbar-nav{align-items:stretch;gap:0}
+
+ .orgo-navbar .nav-item{display:block}
+
+ .orgo-navbar .nav-link{width:100%;justify-content:flex-start}
+
+ .orgo-navbar .nav-link::after{left:13px;right:auto;width:42px}
+
+ .navbar-farmer{justify-content:flex-start;flex-wrap:wrap;margin:10px 0 0;padding-top:10px;border-top:1px solid #41473e}
+
+}
+
+@media(max-width:767.98px){.orgo-navbar{min-height:66px;padding:8px 13px}.orgo-brand{gap:8px;font-size:23px}.orgo-brand img{width:32px;height:32px}}
+
+
+
+/* ============================================================
+
+   ORGO FARMER DASHBOARD — DARK TRANSPARENT FORM THEME
+
+   Applies to every dashboard modal/form, including:
+
+   Edit Farm, Add/Edit Crop, Add/Edit Product and Update forms.
+
+   Sales Overview period dropdown also uses the dark theme.
+
+   \============================================================ */
+
+:root {
+
+    --orgo-modal-glass: rgba(12, 25, 15, 0.94);
+
+    --orgo-modal-glass-soft: rgba(20, 38, 23, 0.90);
+
+    --orgo-modal-border: rgba(177, 211, 145, 0.30);
+
+    --orgo-modal-text: #f1f6ec;
+
+    --orgo-modal-muted: #c1cfb9;
+
+}
+
+body.farmer-dashboard-page .modal-backdrop.show {
+
+    opacity: 1;
+
+    background: rgba(0, 0, 0, 0.62);
+
+    backdrop-filter: blur(2px);
+
+    -webkit-backdrop-filter: blur(2px);
+
+}
+
+body.farmer-dashboard-page .orgo-modal-content {
+
+    color: var(--orgo-modal-text);
+
+    background: var(--orgo-modal-glass);
+
+    border: 1px solid var(--orgo-modal-border);
+
+    border-radius: 16px;
+
+    box-shadow: 0 24px 75px rgba(0, 0, 0, 0.48);
+
+    backdrop-filter: blur(16px);
+
+    -webkit-backdrop-filter: blur(16px);
+
+}
+
+body.farmer-dashboard-page .orgo-modal-content .modal-header {
+
+    color: var(--orgo-modal-text);
+
+    background: linear-gradient(135deg, rgba(37, 69, 39, 0.72), rgba(14, 29, 17, 0.76));
+
+    border-bottom: 1px solid var(--orgo-modal-border);
+
+}
+
+body.farmer-dashboard-page .orgo-modal-content .modal-title { color: #f5f8f1; }
+
+body.farmer-dashboard-page .orgo-modal-content .eyebrow { color: #a5d66c; }
+
+body.farmer-dashboard-page .orgo-modal-content .modal-body {
+
+    color: var(--orgo-modal-text);
+
+    background: rgba(8, 19, 11, 0.30);
+
+}
+
+body.farmer-dashboard-page .orgo-modal-content .modal-footer {
+
+    color: var(--orgo-modal-text);
+
+    background: transparent;
+
+    border-top-color: var(--orgo-modal-border);
+
+}
+
+body.farmer-dashboard-page .orgo-modal-content .btn-close {
+
+    opacity: 1;
+
+    filter: invert(1) grayscale(1) brightness(1.8);
+
+    box-shadow: none;
+
+}
+
+body.farmer-dashboard-page .orgo-modal-content .btn-close:hover {
+
+    filter: invert(78%) sepia(35%) saturate(650%) hue-rotate(35deg) brightness(1.1);
+
+}
+
+body.farmer-dashboard-page .orgo-modal-content label,
+
+body.farmer-dashboard-page .orgo-modal-content .form-label,
+
+body.farmer-dashboard-page .orgo-modal-content .form-field label { color: #e5efdf; }
+
+body.farmer-dashboard-page .orgo-modal-content small,
+
+body.farmer-dashboard-page .orgo-modal-content .form-text,
+
+body.farmer-dashboard-page .orgo-modal-content .text-muted { color: var(--orgo-modal-muted) !important; }
+
+body.farmer-dashboard-page .orgo-modal-content input:not([type="checkbox"]):not([type="radio"]):not([type="file"]),
+
+body.farmer-dashboard-page .orgo-modal-content select,
+
+body.farmer-dashboard-page .orgo-modal-content textarea,
+
+body.farmer-dashboard-page .orgo-modal-content .form-control,
+
+body.farmer-dashboard-page .orgo-modal-content .form-select {
+
+    color: #f3f7ef !important;
+
+    background-color: rgba(255, 255, 255, 0.075) !important;
+
+    border: 1px solid rgba(194, 219, 177, 0.34) !important;
+
+    border-radius: 8px;
+
+    box-shadow: none;
+
+}
+
+body.farmer-dashboard-page .orgo-modal-content input::placeholder,
+
+body.farmer-dashboard-page .orgo-modal-content textarea::placeholder { color: #aab9a4 !important; opacity: 1; }
+
+body.farmer-dashboard-page .orgo-modal-content input:focus,
+
+body.farmer-dashboard-page .orgo-modal-content select:focus,
+
+body.farmer-dashboard-page .orgo-modal-content textarea:focus,
+
+body.farmer-dashboard-page .orgo-modal-content .form-control:focus,
+
+body.farmer-dashboard-page .orgo-modal-content .form-select:focus {
+
+    border-color: #a5c936 !important;
+
+    background-color: rgba(255, 255, 255, 0.11) !important;
+
+    box-shadow: 0 0 0 3px rgba(165, 201, 54, 0.18) !important;
+
+    color: #fff !important;
+
+}
+
+body.farmer-dashboard-page .orgo-modal-content select option,
+
+body.farmer-dashboard-page .orgo-modal-content select optgroup,
+
+body.farmer-dashboard-page #salesRange option { color: #f3f7ef; background: #17251a; }
+
+body.farmer-dashboard-page .orgo-modal-content .modal-actions { border-top-color: rgba(194, 219, 177, 0.20); }
+
+body.farmer-dashboard-page .orgo-modal-content .btn-outline-orgo,
+
+body.farmer-dashboard-page .orgo-modal-content .btn-secondary {
+
+    color: #eaf3e4;
+
+    background: rgba(255, 255, 255, 0.07);
+
+    border-color: rgba(194, 219, 177, 0.35);
+
+}
+
+body.farmer-dashboard-page .orgo-modal-content .btn-outline-orgo:hover,
+
+body.farmer-dashboard-page .orgo-modal-content .btn-secondary:hover {
+
+    color: #dff5bf;
+
+    background: rgba(165, 201, 54, 0.12);
+
+    border-color: #a5c936;
+
+}
+
+body.farmer-dashboard-page #salesRange,
+
+body.farmer-dashboard-page .panel-heading select {
+
+    color: #eef5e9;
+
+    background-color: rgba(19, 36, 22, 0.96);
+
+    border: 1px solid rgba(113, 151, 87, 0.62);
+
+    color-scheme: dark;
+
+}
+
+body.farmer-dashboard-page #salesRange:focus,
+
+body.farmer-dashboard-page .panel-heading select:focus {
+
+    border-color: #a5c936;
+
+    box-shadow: 0 0 0 3px rgba(165, 201, 54, 0.17);
+
+}
+
+body.farmer-dashboard-page #salesRange option,
+
+body.farmer-dashboard-page .panel-heading select option { color:#f3f7ef; background-color: #17251a; }
+
+body.farmer-dashboard-page .orgo-modal-content input[type="file"] {
+
+    color: #eaf3e4 !important;
+
+    background: rgba(255, 255, 255, 0.06) !important;
+
+}
+
+body.farmer-dashboard-page .orgo-modal-content input[type="file"]::file-selector-button {
+
+    color: #eaf3e4;
+
+    background: rgba(165, 201, 54, 0.16);
+
+    border: 0;
+
+    border-right: 1px solid var(--orgo-modal-border);
+
+    padding: 9px 12px;
+
+    margin: -9px 12px -9px -11px;
+
+}
+
+@media (max-width: 767.98px) {
+
+    body.farmer-dashboard-page .orgo-modal-content { border-radius: 13px; margin: 0 5px; }
+
+    body.farmer-dashboard-page .orgo-modal-content .modal-header,
+
+    body.farmer-dashboard-page .orgo-modal-content .modal-body { padding: 18px; }
+
+}
+
+/* =========================================================
+   FINAL SIZE MATCH — ORGO HOME NAVBAR + READABLE DASHBOARD
+   Added to the supplied stylesheet. Existing layout and behavior
+   remain unchanged; these rules only adjust visual sizing.
+   ========================================================= */
+
+body.farmer-dashboard-page {
+    font-size: 15px;
+}
+
+/* Main navbar: same visible scale as the Home page */
+body.farmer-dashboard-page .orgo-navbar {
+    min-height: 76px;
+    padding: 10px 3.4%;
+}
+
+body.farmer-dashboard-page .orgo-navbar > .container-fluid {
+    gap: 18px;
+}
+
+body.farmer-dashboard-page .orgo-brand {
+    gap: 10px;
+    margin-right: 0;
+    font-size: 25px;
+    line-height: 1.2;
+}
+
+body.farmer-dashboard-page .orgo-brand img {
+    width: 36px;
+    height: 36px;
+}
+
+body.farmer-dashboard-page .orgo-navbar .navbar-nav {
+    gap: 8px;
+}
+
+body.farmer-dashboard-page .orgo-navbar .nav-link {
+    min-height: 48px;
+    padding: 10px 13px;
+    font-size: 15px !important;
+    font-weight: 500;
+}
+
+body.farmer-dashboard-page .orgo-navbar .dropdown-menu {
+    min-width: 190px;
+    padding: 8px;
+}
+
+body.farmer-dashboard-page .orgo-navbar .dropdown-item {
+    padding: 10px 13px;
+    font-size: 14px;
+}
+
+body.farmer-dashboard-page .navbar-farmer {
+    gap: 9px;
+    margin-left: 0;
+}
+
+body.farmer-dashboard-page .farmer-mode {
+    padding: 8px 12px;
+    font-size: 13px;
+}
+
+body.farmer-dashboard-page .nav-icon-button {
+    min-width: 40px;
+    min-height: 40px;
+    font-size: 15px;
+}
+
+body.farmer-dashboard-page .profile-button {
+    min-height: 42px;
+    gap: 9px;
+    padding: 5px 8px;
+    font-size: 14px;
+}
+
+body.farmer-dashboard-page .avatar {
+    width: 32px;
+    height: 32px;
+}
+
+/* Dashboard's secondary navigation */
+body.farmer-dashboard-page .subnav-title {
+    font-size: 12px;
+}
+
+body.farmer-dashboard-page .subnav-link {
+    min-height: 56px;
+    padding-right: 13px;
+    padding-left: 13px;
+    font-size: 13px;
+}
+
+/* Dashboard headings, action buttons and farm banner */
+body.farmer-dashboard-page .eyebrow {
+    font-size: 11px;
+}
+
+body.farmer-dashboard-page .welcome-row h1 {
+    font-size: clamp(29px, 3vw, 36px);
+}
+
+body.farmer-dashboard-page .welcome-text {
+    font-size: 14px;
+}
+
+body.farmer-dashboard-page .current-date {
+    font-size: 12px;
+}
+
+body.farmer-dashboard-page .btn-orgo,
+body.farmer-dashboard-page .btn-outline-orgo {
+    min-height: 41px;
+    padding: 10px 15px;
+    font-size: 13px;
+}
+
+body.farmer-dashboard-page .banner-tag {
+    font-size: 11px;
+}
+
+body.farmer-dashboard-page .farm-banner p {
+    font-size: 13px;
+}
+
+body.farmer-dashboard-page .banner-meta {
+    font-size: 13px;
+}
+
+/* Metric cards */
+body.farmer-dashboard-page .stat-label {
+    font-size: 12px;
+}
+
+body.farmer-dashboard-page .stat-card strong {
+    font-size: clamp(22px, 2vw, 29px);
+}
+
+body.farmer-dashboard-page .stat-card small {
+    font-size: 11px;
+}
+
+/* Panels, charts and supporting text */
+body.farmer-dashboard-page .panel-heading h2 {
+    font-size: 20px;
+}
+
+body.farmer-dashboard-page .panel-description {
+    font-size: 13px;
+}
+
+body.farmer-dashboard-page .text-link,
+body.farmer-dashboard-page .chart-summary span,
+body.farmer-dashboard-page .crop-status-name,
+body.farmer-dashboard-page .crop-status-percent,
+body.farmer-dashboard-page .table-toolbar,
+body.farmer-dashboard-page .recommendation-input-summary,
+body.farmer-dashboard-page .verification-status,
+body.farmer-dashboard-page .form-label {
+    font-size: 12px;
+}
+
+body.farmer-dashboard-page .chart-footnote,
+body.farmer-dashboard-page .disclaimer {
+    font-size: 11px;
+}
+
+/* Farm information and tables */
+body.farmer-dashboard-page .farm-detail span {
+    font-size: 11px;
+}
+
+body.farmer-dashboard-page .farm-detail strong {
+    font-size: 14px;
+}
+
+body.farmer-dashboard-page .orgo-table thead th {
+    font-size: 11px;
+}
+
+body.farmer-dashboard-page .orgo-table tbody td {
+    font-size: 12px;
+}
+
+body.farmer-dashboard-page .crop-subtext {
+    font-size: 11px;
+}
+
+body.farmer-dashboard-page .status-badge {
+    font-size: 11px;
+}
+
+body.farmer-dashboard-page .recommendation-card h3 {
+    font-size: 14px;
+}
+
+body.farmer-dashboard-page .recommendation-card p {
+    font-size: 12px;
+}
+
+body.farmer-dashboard-page .checklist-items label {
+    font-size: 13px;
+}
+
+body.farmer-dashboard-page .quick-actions h2 {
+    font-size: 20px;
+}
+
+body.farmer-dashboard-page .quick-action-buttons button {
+    font-size: 12px;
+}
+
+/* Forms and modal labels remain readable without changing their layout */
+body.farmer-dashboard-page .form-field label {
+    font-size: 12px;
+}
+
+body.farmer-dashboard-page .form-field input,
+body.farmer-dashboard-page .form-field select,
+body.farmer-dashboard-page .form-field textarea,
+body.farmer-dashboard-page .orgo-modal-content .modal-body {
+    font-size: 13px;
+}
+
+body.farmer-dashboard-page .orgo-modal-content .modal-title {
+    font-size: 22px;
+}
+
+@media (max-width: 1199.98px) {
+    body.farmer-dashboard-page .orgo-navbar {
+        padding: 8px clamp(14px, 3vw, 42px);
+    }
+
+    body.farmer-dashboard-page .orgo-navbar .navbar-nav {
+        gap: 0;
+    }
+}
+
+@media (max-width: 991.98px) {
+    body.farmer-dashboard-page .orgo-navbar .nav-link {
+        min-height: 44px;
+        padding: 10px 13px;
+        font-size: 15px !important;
+    }
+
+    body.farmer-dashboard-page .navbar-farmer {
+        margin-top: 10px;
+        padding-top: 10px;
+    }
+}
+
+@media (max-width: 767.98px) {
+    body.farmer-dashboard-page .orgo-navbar {
+        min-height: 66px;
+        padding: 8px 13px;
+    }
+
+    body.farmer-dashboard-page .orgo-brand {
+        gap: 8px;
+        font-size: 23px;
+    }
+
+    body.farmer-dashboard-page .orgo-brand img {
+        width: 32px;
+        height: 32px;
+    }
+
+    body.farmer-dashboard-page .subnav-link {
+        min-height: 44px;
+        font-size: 12px;
+    }
+
+    body.farmer-dashboard-page .welcome-row h1 {
+        font-size: clamp(28px, 7vw, 34px);
+    }
+
+    body.farmer-dashboard-page .welcome-text {
+        font-size: 14px;
+    }
+
+    body.farmer-dashboard-page .stat-card strong {
+        font-size: 23px;
+    }
+}
+
+
+/* Final click-only dropdown behavior for the Farmer Dashboard navbar. */
+body.farmer-dashboard-page .orgo-navbar .profile-button.dropdown-toggle::after{display:none!important;content:none!important}
+body.farmer-dashboard-page .orgo-navbar .profile-button:hover,
+body.farmer-dashboard-page .orgo-navbar .profile-button:focus{border-color:transparent!important;color:#d5dfe7!important;background:transparent!important;box-shadow:none!important;outline:none!important}
+body.farmer-dashboard-page .orgo-navbar .profile-button.show{border-color:transparent!important;color:#d5dfe7!important;background:transparent!important;box-shadow:none!important}
+@media(min-width:992px){
+ body.farmer-dashboard-page .orgo-navbar .navbar-nav .dropdown:hover>.dropdown-menu,
+ body.farmer-dashboard-page .orgo-navbar .navbar-farmer .dropdown:hover>.dropdown-menu{display:none}
+ body.farmer-dashboard-page .orgo-navbar .navbar-nav .dropdown>.dropdown-menu.show,
+ body.farmer-dashboard-page .orgo-navbar .navbar-farmer .dropdown>.dropdown-menu.show{display:block}
+}

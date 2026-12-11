@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="theme-color" content="#24262b">
+
+  <meta name="description" content="Manage your ORGO farmer and farm profile.">
+
+  <title>My Farmer Profile | ORGO</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="/css/farmer-dashboard.css">
+
+  <link rel="stylesheet" href="/css/farmer-profile.css">
+
+</head>
+
+<body class="farmer-dashboard-page farmer-profile-page">
+
+<header class="orgo-header">
+
+  <nav class="navbar navbar-expand-lg orgo-navbar">
+
+    <div class="container-fluid px-lg-4">
+
+      <a class="navbar-brand orgo-brand" href="/html/index.html"><img src="/Images/logo.png" alt="ORGO logo"><span>ORGO</span></a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#orgoFarmerNav" aria-controls="orgoFarmerNav" aria-expanded="false" aria-label="Toggle navigation"><i class="fa-solid fa-bars"></i></button>
+
+      <div class="collapse navbar-collapse" id="orgoFarmerNav">
+
+        <ul class="navbar-nav me-auto">
+
+          <li class="nav-item"><a class="nav-link" href="/html/index.html#intro">Home</a></li>
+
+          <li class="nav-item"><a class="nav-link" href="/html/index.html#about">About Us</a></li>
+
+          <li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Shop</a>
+
+            <ul class="dropdown-menu">
+
+              <li><a class="dropdown-item" href="/html/fruits.html">Fresh Fruits</a></li>
+
+              <li><a class="dropdown-item" href="/html/vegitables.html">Vegetables</a></li>
+
+              <li><a class="dropdown-item" href="/html/seeds.html">Seeds</a></li>
+
+              <li><a class="dropdown-item" href="/html/aggricultural.html">Agricultural Products</a></li>
+
+            </ul>
+
+          </li>
+
+          <li class="nav-item"><a class="nav-link" href="/html/farming-guide.html">Farming Guide</a></li>
+
+          <li class="nav-item"><a class="nav-link" href="/html/index.html#contact">Contact Us</a></li>
+
+        </ul>
+
+        <div class="navbar-farmer">
+
+          <a class="farmer-mode" href="/html/farmer-dashboard.html#overview"><i class="fa-solid fa-leaf"></i> Farmer Panel</a>
+
+          <div class="dropdown farmer-profile-dropdown nav-farmer-profile">
+            <button class="btn navcontent orgo-profile-toggle farmer-profile-trigger"
+                    id="orgo-profile-toggle"
+                    type="button"
+                    data-bs-toggle="dropdown"
+                    aria-expanded="false"
+                    aria-label="Farmer profile menu">
+                <span id="navFarmerName" class="profile-label orgo-profile-label">Farmer</span>
+                <img id="navAvatar" class="avatar orgo-profile-avatar"
+                     data-orgo-avatar="true"
+                     src="/Images/profile1.png"
+                     alt="Farmer profile avatar">
+            </button>
+
+            <ul class="dropdown-menu dropdown-menu-end profile farmer-profile-menu"
+                id="farmer-profile-menu">
+                <li>
+                    <a class="dropdown-item" href="/html/farmer-dashboard.html#overview">
+                        <i class="fa-solid fa-gauge-high me-2" aria-hidden="true"></i>
+                        Farmer Dashboard
+                    </a>
+                </li>
+                <li><hr class="dropdown-divider"></li>
+                <li>
+                    <button class="dropdown-item orgo-logout-item profile-logout-item"
+                            id="logoutButton" type="button">
+                        <i class="fa-solid fa-right-from-bracket me-2" aria-hidden="true"></i>
+                        Logout
+                    </button>
+                </li>
+            </ul>
+        </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </nav>
+
+</header>
+
+<main class="profile-container">
+
+  <section class="profile-page-heading">
+
+    <div>
+
+      <p class="eyebrow">YOUR ORGO ACCOUNT</p>
+
+      <h1>My Profile <span class="leaf-dot">.</span></h1>
+
+      <p>Keep your personal and farm information up to date.</p>
+
+    </div>
+
+    <a class="btn btn-outline-orgo" href="/html/farmer-dashboard.html#overview"><i class="fa-solid fa-arrow-left"></i> Back to Dashboard</a>
+
+  </section>
+
+  <div id="profileNotice" class="profile-notice" role="status" aria-live="polite" hidden></div>
+
+  <section id="profileLoading" class="profile-panel profile-loading" role="status">
+
+    <span class="profile-spinner" aria-hidden="true"></span>
+
+    <div><strong>Loading your profile</strong><p>Connecting to your ORGO account…</p></div>
+
+  </section>
+
+  <div id="profileContent" hidden>
+
+    <section class="profile-hero-card">
+
+      <div class="profile-hero-pattern" aria-hidden="true"><i class="fa-solid fa-seedling"></i><i class="fa-solid fa-leaf"></i></div>
+
+      <div class="profile-hero-main">
+
+        <img id="profileAvatar" class="profile-large-avatar" src="/Images/profile1.png" alt="Farmer avatar">
+
+        <div class="profile-identity">
+
+          <span class="profile-kicker"><i class="fa-solid fa-circle-check"></i> FARMER ACCOUNT</span>
+
+          <h2 id="heroProfileName">Farmer</h2>
+
+          <p id="heroProfileEmail">Loading email…</p>
+
+          <div class="profile-status-row">
+
+            <span class="profile-status-pill" id="farmerStatusPill">Account status: —</span>
+
+            <span class="profile-status-pill profile-status-organic" id="organicStatusPill">Organic verification: —</span>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <button id="editProfileButton" class="btn btn-light profile-edit-button" type="button"><i class="fa-solid fa-pen-to-square"></i> Edit Profile</button>
+
+    </section>
+
+    <div id="profileDetails" class="profile-details-grid">
+
+      <section class="profile-panel">
+
+        <div class="profile-section-heading"><div><p class="eyebrow">PERSONAL DETAILS</p><h2>Personal Information</h2></div><span class="profile-section-icon"><i class="fa-regular fa-id-card"></i></span></div>
+
+        <dl class="profile-info-grid">
+
+          <div><dt>Full Name</dt><dd id="detailFullName">—</dd></div>
+
+          <div><dt>Email Address</dt><dd id="detailEmail">—</dd></div>
+
+          <div><dt>Mobile Number</dt><dd id="detailPhone">—</dd></div>
+
+          <div><dt>Gender</dt><dd id="detailGender">—</dd></div>
+
+          <div class="profile-info-full"><dt>Residential Address</dt><dd id="detailAddress">—</dd></div>
+
+        </dl>
+
+      </section>
+
+      <section class="profile-panel">
+
+        <div class="profile-section-heading"><div><p class="eyebrow">FARM DETAILS</p><h2>My Farm Information</h2></div><span class="profile-section-icon"><i class="fa-solid fa-tractor"></i></span></div>
+
+        <dl class="profile-info-grid">
+
+          <div><dt>Farm Name</dt><dd id="detailFarmName">—</dd></div>
+
+          <div><dt>Farm Location</dt><dd id="detailLocation">—</dd></div>
+
+          <div><dt>Land Area</dt><dd id="detailArea">—</dd></div>
+
+          <div><dt>Farming Method</dt><dd id="detailFarmingMethod">—</dd></div>
+
+          <div class="profile-info-full"><dt>Main Crops</dt><dd id="detailMainCrops">—</dd></div>
+
+        </dl>
+
+      </section>
+
+    </div>
+
+    <section id="profileEditPanel" class="profile-panel profile-edit-panel" role="dialog" aria-modal="true" aria-labelledby="profileEditTitle" hidden>
+
+      <div class="profile-section-heading"><div><p class="eyebrow">UPDATE YOUR DETAILS</p><h2 id="profileEditTitle">Edit Profile</h2><p class="profile-helper">Email, account ownership, account status and organic verification are read-only.</p></div><span class="profile-section-icon"><i class="fa-solid fa-pen-to-square"></i></span></div>
+
+      <form id="profileForm" novalidate>
+
+        <div class="profile-form-grid">
+
+          <div class="profile-form-field"><label for="fullName">Full Name</label><input id="fullName" name="fullName" type="text" minlength="2" maxlength="100" autocomplete="name" required></div>
+
+          <div class="profile-form-field"><label for="phone">Mobile Number</label><input id="phone" name="phone" type="tel" maxlength="30" autocomplete="tel" required></div>
+
+          <div class="profile-form-field"><label for="gender">Gender</label><select id="gender" name="gender" required><option value="">Select gender</option><option value="MALE">Male</option><option value="FEMALE">Female</option><option value="OTHER">Other</option><option value="PREFER_NOT_TO_SAY">Prefer not to say</option></select></div>
+
+          <div class="profile-form-field"><label for="emailReadOnly">Email Address</label><input id="emailReadOnly" name="emailReadOnly" type="email" readonly aria-readonly="true"><small>Email is linked to your login account and cannot be changed here.</small></div>
+
+          <div class="profile-form-field profile-form-full"><label for="address">Residential Address</label><textarea id="address" name="address" rows="2" minlength="5" maxlength="255" autocomplete="street-address" required></textarea></div>
+
+          <div class="profile-form-field"><label for="farmName">Farm Name</label><input id="farmName" name="farmName" type="text" maxlength="255" required></div>
+
+          <div class="profile-form-field"><label for="location">Farm Location</label><input id="location" name="location" type="text" maxlength="255" autocomplete="address-level2" required></div>
+
+          <div class="profile-form-field"><label for="area">Land Area</label><input id="area" name="area" type="number" min="0.01" step="0.01" required></div>
+
+          <div class="profile-form-field"><label for="landUnit">Land Unit</label><input id="landUnit" name="landUnit" type="text" readonly aria-readonly="true"><small>The registered land unit is shown here to keep existing farm records consistent.</small></div>
+
+          <div class="profile-form-field"><label for="farmingMethod">Farming Method</label><input id="farmingMethod" name="farmingMethod" type="text" maxlength="100" required></div>
+
+          <div class="profile-form-field profile-form-full"><label for="mainCrops">Main Crops</label><textarea id="mainCrops" name="mainCrops" rows="2" maxlength="255" required placeholder="For example: Tomato, Onion, Soybean"></textarea></div>
+
+        </div>
+
+        <div class="profile-form-actions"><button id="cancelEditButton" class="btn btn-outline-orgo" type="button">Cancel</button><button id="saveProfileButton" class="btn btn-orgo" type="submit"><i class="fa-solid fa-floppy-disk"></i> Save Changes</button></div>
+
+      </form>
+
+    </section>
+
+    <p class="profile-footnote"><i class="fa-solid fa-lock"></i> Your profile is loaded from the signed-in farmer account. Account approval and organic verification can only be changed through the authorised ORGO workflow.</p>
+
+  </div>
+
+</main>
+
+<!-- ==================================================
+
+CLOSING SLOGAN
+
+\\\\================================================== -->
+
+<!-- Slogan Section -->
+
+<div class="slogo">
+
+    <div class="slogan">
+
+        <div class="content">
+
+            <div class="heading2">
+
+                <h1>YOUR PROFILE, YOUR FARM, YOUR FUTURE</h1>
+
+                <p>
+
+                   Manage your personal information, update your farm details, and keep your farming profile accurate. Stay connected with ORGO to manage your organic farming journey with confidence.
+
+                </p>
+
+                <a href="/html/farmer-profile.html"
+
+                   class="btn btn-outline-white search_btn">
+
+                    				   Manage My Profile
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- Footer Section -->
+
+<footer class="orgo-footer">
+
+    <div class="ft">
+
+        <div class="fter">
+
+            <!-- Brand and Description -->
+
+            <div class="s9">
+
+                <div class="logofooter">
+
+                    <img src="/Images/logo.png"
+
+                         alt="ORGO Logo"
+
+                         class="footer-logo-img">
+
+                    <span>ORGO</span>
+
+                </div>
+
+                <p>
+
+                    Organic Farming Management Software connecting
+
+                    farmers, customers and administrators through
+
+                    one integrated platform.
+
+                </p>
+
+                <div class="footer-tagline">
+
+                    Rooted in Nature, Nourishing Lives.
+
+                </div>
+
+                <div class="social-icons">
+
+                    <a href="#" aria-label="Facebook">
+
+                        <i class="fab fa-facebook-f"></i>
+
+                    </a>
+
+                    <a href="#" aria-label="Instagram">
+
+                        <i class="fab fa-instagram"></i>
+
+                    </a>
+
+                    <a href="#" aria-label="Twitter">
+
+                        <i class="fab fa-twitter"></i>
+
+                    </a>
+
+                    <a href="#" aria-label="YouTube">
+
+                        <i class="fab fa-youtube"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- Best Category -->
+
+            <div class="best-category">
+
+                <h2>Best Category</h2>
+
+                <ul>
+
+                    <li>Fresh Fruits</li>
+
+                    <li>Vegetables</li>
+
+                    <li>Seeds</li>
+
+                    <li>Agricultural Products</li>
+
+                </ul>
+
+            </div>
+
+            <!-- Important Links -->
+
+            <div class="imp-links">
+
+                <h2>Important Links</h2>
+
+                <ul>
+
+                    <li><a href="index.html#intro">Home</a></li>
+
+                    <li><a href="index.html#about">About Us</a></li>
+
+                    <li><a href="index.html#products">Our Products</a></li>
+
+                    <li><a href="index.html#farming-guide">Farming Guide</a></li>
+
+                    <li><a href="index.html#contact">Contact Us</a></li>
+
+                </ul>
+
+            </div>
+
+            <!-- Contact Us -->
+
+            <div class="contact-us">
+
+                <h2>Contact Us</h2>
+
+                <ul>
+
+                    <li>
+
+                        <span>Platform:</span>
+
+                        ORGO Organic Farming
+
+                    </li>
+
+                    <li>
+
+                        <span>Email:</span>
+
+                        orgo\@gmail.com
+
+                    </li>
+
+                    <li>
+
+                        <span>Location:</span>
+
+                        Pune, Maharashtra
+
+                    </li>
+
+                    <li>
+
+                        <span>Support:</span>
+
+                        Farmer & Customer Help
+
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+        <!-- Copyright -->
+
+        <div class="copy">
+
+            <hr>
+
+            <p>
+
+                © <span id="footerYear">2026</span> <span>ORGO</span> —
+
+                Organic Farming Management Software.
+
+                All rights reserved.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="/js/commonnavbar.js"></script>
+
+<script src="/js/farmer-profile.js"></script>
+
+</body>
+
+</html>

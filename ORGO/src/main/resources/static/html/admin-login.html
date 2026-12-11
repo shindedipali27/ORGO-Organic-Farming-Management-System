@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#24262b">
+    <meta name="description" content="Secure administrator sign in for ORGO Organic Farming Management Software.">
+    <title>Admin Login | ORGO</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="/css/admin-login.css">
+</head>
+<body class="admin-login-page">
+    <header class="orgo-header">
+        <nav class="navbar navbar-expand-xl orgo-navbar" aria-label="Main navigation">
+            <div class="container-fluid orgo-nav-container">
+                <a class="navbar-brand orgo-brand" href="/html/index.html" aria-label="ORGO Home">
+                    <img src="/Images/logo.png" alt="" class="orgo-brand-logo" onerror="this.style.display='none'">
+                    <span>ORGO</span>
+                </a>
+
+                <button class="navbar-toggler orgo-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#adminLoginNav" aria-controls="adminLoginNav"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="adminLoginNav">
+                    <ul class="navbar-nav orgo-main-links me-auto">
+                        <li class="nav-item"><a class="nav-link" href="/html/index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/html/aboutus.html">About Us</a></li>
+                        <li class="nav-item dropdown orgo-shop-dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="adminShopDropdown"
+                               role="button" data-bs-toggle="dropdown" aria-expanded="false">Shop</a>
+                            <ul class="dropdown-menu orgo-shop-menu" aria-labelledby="adminShopDropdown">
+                                <li><a class="dropdown-item" href="/html/fruits.html">Fruits</a></li>
+                                <li><a class="dropdown-item" href="/html/vegitables.html">Vegetables</a></li>
+                                <li><a class="dropdown-item" href="/html/seeds.html">Seeds</a></li>
+                                <li><a class="dropdown-item" href="/html/aggricultural.html">Agricultural Products</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="/html/farming-guide.html">Farming Guide</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/html/contact.html">Contact Us</a></li>
+                    </ul>
+
+                    <div class="orgo-nav-actions">
+                        <span class="admin-secure-pill"><i class="fa-solid fa-shield-halved"></i> Admin Access</span>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="admin-main">
+        <section class="admin-layout admin-layout-centered" aria-labelledby="adminLoginTitle">
+            <section class="admin-card" aria-label="Administrator sign in">
+                <div class="admin-heading">
+                    <span class="heading-icon"><i class="fa-solid fa-user-shield"></i></span>
+                    <div>
+                        <p class="heading-eyebrow">WELCOME BACK</p>
+                        <h2 id="adminLoginTitle">Admin <span>Login</span></h2>
+                        <p>Enter your registered administrator account details to sign in to ORGO.</p>
+                    </div>
+                </div>
+
+                <div id="adminLoginMessage" class="login-message" role="status" aria-live="polite" hidden></div>
+
+                <form id="adminLoginForm" novalidate>
+                    <div class="form-field">
+                        <label for="adminUsername">Admin Username or Email <span>*</span></label>
+                        <div class="input-wrap">
+                            <i class="fa-regular fa-user" aria-hidden="true"></i>
+                            <input type="text" id="adminUsername" name="username"
+                                   placeholder="Enter your admin username or email"
+                                   autocomplete="username" maxlength="254" required>
+                        </div>
+                        <small class="field-error" id="adminUsernameError"></small>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="adminPassword">Password <span>*</span></label>
+                        <div class="input-wrap">
+                            <i class="fa-solid fa-lock" aria-hidden="true"></i>
+                            <input type="password" id="adminPassword" name="password"
+                                   placeholder="Enter your password"
+                                   autocomplete="current-password" maxlength="72" required>
+                            <button type="button" class="password-toggle" data-password-target="adminPassword"
+                                    aria-label="Show password" aria-pressed="false">
+                                <i class="fa-regular fa-eye"></i>
+                            </button>
+                        </div>
+                        <small class="field-error" id="adminPasswordError"></small>
+                    </div>
+
+                    <div class="login-options">
+                        <label class="remember-row" for="adminRememberMe">
+                            <input type="checkbox" id="adminRememberMe" name="rememberMe">
+                            <span>Remember me</span>
+                        </label>
+                        <a href="#forgotPassword" id="adminForgotPasswordLink" class="forgot-link">Forgot password?</a>
+                    </div>
+
+                    <button type="submit" id="adminLoginButton" class="admin-submit">
+                        <span>Login to ORGO</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+
+                    <p class="admin-only-note"><i class="fa-solid fa-shield-halved"></i> Authorized administrators only</p>
+                    <p class="back-to-site">
+                        <i class="fa-solid fa-house"></i>
+                        <a href="/html/index.html">Back to ORGO Home</a>
+                    </p>
+                </form>
+            </section>
+        </section>
+    </main>
+
+	<!-- ==================================================
+	CLOSING SLOGAN
+	================================================== -->
+
+	<!-- Slogan Section -->
+	<div class="slogo">
+	    <div class="slogan">
+	        <div class="content">
+	            <div class="heading2">
+
+	                <h1>GROWING A HEALTHIER FUTURE TOGETHER</h1>
+
+	                <p>
+	                    ORGO connects farmers, customers and administrators
+	                    through one integrated organic farming management
+	                    platform. Discover fresh produce and support
+	                    sustainable agriculture.
+	                </p>
+
+	                <a href="/html/farming-guide.html"
+	                   class="btn btn-outline-white search_btn">
+	                    Explore Farming Guide
+	                </a>
+
+	            </div>
+	        </div>
+	    </div>
+	</div>
+
+
+	<!-- Footer Section -->
+	<footer class="orgo-footer">
+	    <div class="ft">
+	        <div class="fter">
+
+	            <!-- Brand and Description -->
+	            <div class="s9">
+	                <div class="logofooter">
+	                    <img src="/Images/logo.png"
+	                         alt="ORGO Logo"
+	                         class="footer-logo-img">
+	                    <span>ORGO</span>
+	                </div>
+
+	                <p>
+	                    Organic Farming Management Software connecting
+	                    farmers, customers and administrators through
+	                    one integrated platform.
+	                </p>
+
+	                <div class="footer-tagline">
+	                    Rooted in Nature, Nourishing Lives.
+	                </div>
+
+	                <div class="social-icons">
+	                    <a href="#" aria-label="Facebook">
+	                        <i class="fab fa-facebook-f"></i>
+	                    </a>
+	                    <a href="#" aria-label="Instagram">
+	                        <i class="fab fa-instagram"></i>
+	                    </a>
+	                    <a href="#" aria-label="Twitter">
+	                        <i class="fab fa-twitter"></i>
+	                    </a>
+	                    <a href="#" aria-label="YouTube">
+	                        <i class="fab fa-youtube"></i>
+	                    </a>
+	                </div>
+	            </div>
+
+	            <!-- Best Category -->
+	            <div class="best-category">
+	                <h2>Best Category</h2>
+	                <ul>
+	                    <li>Fresh Fruits</li>
+	                    <li>Vegetables</li>
+	                    <li>Seeds</li>
+	                    <li>Agricultural Products</li>
+	                </ul>
+	            </div>
+
+	            <!-- Important Links -->
+	            <div class="imp-links">
+	                <h2>Important Links</h2>
+	                <ul>
+	                    <li><a href="index.html#intro">Home</a></li>
+	                    <li><a href="index.html#about">About Us</a></li>
+	                    <li><a href="index.html#products">Our Products</a></li>
+	                    <li><a href="index.html#farming-guide">Farming Guide</a></li>
+	                    <li><a href="index.html#contact">Contact Us</a></li>
+	                </ul>
+	            </div>
+
+	            <!-- Contact Us -->
+	            <div class="contact-us">
+	                <h2>Contact Us</h2>
+	                <ul>
+	                    <li>
+	                        <span>Platform:</span>
+	                        ORGO Organic Farming
+	                    </li>
+	                    <li>
+	                        <span>Email:</span>
+	                        orgo@gmail.com
+	                    </li>
+	                    <li>
+	                        <span>Location:</span>
+	                        Pune, Maharashtra
+	                    </li>
+	                    <li>
+	                        <span>Support:</span>
+	                        Farmer &amp; Customer Help
+	                    </li>
+	                </ul>
+	            </div>
+
+	        </div>
+
+	        <!-- Copyright -->
+	        <div class="copy">
+	            <hr>
+	            <p>
+	                © 2026 <span>ORGO</span> —
+	                Organic Farming Management Software.
+	                All rights reserved.
+	            </p>
+	        </div>
+	    </div>
+	</footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="/js/admin-login.js"></script>
+</body>
+</html>

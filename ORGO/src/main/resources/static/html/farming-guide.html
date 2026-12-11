@@ -1,0 +1,1355 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Organic Farming Guide | ORGO</title>
+
+
+
+    <link rel="stylesheet" href="/css/farming-guide.css">
+
+    <link rel="stylesheet"
+
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+
+
+
+
+</head>
+
+<body>
+
+
+
+<!-- NAVBAR: matched to the ORGO Home navbar -->
+<header class="navbar orgo-guide-navbar">
+    <a href="/html/index.html" class="logo" aria-label="ORGO Home">
+        <img src="/Images/logo.png" alt="ORGO Logo" class="orgo-logo">
+        <span>ORGO</span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle menu" aria-expanded="false">
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+    </button>
+
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="/html/index.html">Home</a>
+        <a href="/html/aboutus.html">About Us</a>
+        <div class="guide-nav-dropdown" id="guideShopDropdown">
+            <a href="/html/index.html#products" class="guide-dropdown-toggle" id="guideShopToggle" aria-haspopup="true" aria-expanded="false">Shop <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></a>
+            <div class="guide-dropdown-menu" role="menu">
+                <a role="menuitem" href="/html/fruits.html">Fruits</a>
+                <a role="menuitem" href="/html/vegitables.html">Vegetables</a>
+                <a role="menuitem" href="/html/seeds.html">Seeds</a>
+                <a role="menuitem" href="/html/aggricultural.html">Agricultural Products</a>
+            </div>
+        </div>
+        <a href="/html/farming-guide.html" class="active">Farming Guide</a>
+        <a href="/html/contactus.html">Contact Us</a>
+    </nav>
+
+    <div class="nav-actions" aria-label="Shopping and profile actions">
+        <a href="/html/index.html#product-search" class="guide-action guide-search" aria-label="Search products">
+            <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i><span>Search</span>
+        </a>
+		
+		
+        <a href="/html/shopingcard.html" class="guide-action guide-cart" aria-label="Open shopping cart">
+            <i class="fa-solid fa-basket-shopping" aria-hidden="true"></i>
+			<span>Cart</span><span class="guide-count" id="guide-cart-count">0</span>
+        </a>
+		
+		
+        <a href="/html/index.html#products" class="guide-action guide-wishlist" aria-label="Open wishlist on home page">
+            <i class="fa-solid fa-heart" aria-hidden="true"></i><span>Wishlist</span><span class="guide-count" id="guide-wishlist-count">0</span>
+        </a>
+        <div class="guide-profile-dropdown" id="guideProfileDropdown">
+    <button type="button" class="guide-profile-toggle orgo-profile-toggle"
+            id="orgo-profile-toggle" aria-haspopup="true" aria-expanded="false">
+        <span id="orgo-profile-name">Profile</span>
+        <i class="fa-solid fa-user" aria-hidden="true"></i>
+    </button>
+
+    <div class="guide-profile-menu orgo-profile-menu" id="orgo-profile-menu" role="menu">
+        <a role="menuitem" href="/html/customer-login.html" id="orgo-guest-login" class="d-none">
+            <i class="fa-solid fa-right-to-bracket" aria-hidden="true"></i> Login
+        </a>
+        <a role="menuitem" href="/html/customer-registration.html" id="orgo-guest-customer-signup" class="d-none">
+            <i class="fa-solid fa-user-plus" aria-hidden="true"></i> Customer Sign Up
+        </a>
+        <a role="menuitem" href="/html/farmer-registration.html" id="orgo-guest-farmer-signup" class="d-none">
+            <i class="fa-solid fa-tractor" aria-hidden="true"></i> Farmer Sign Up
+        </a>
+
+        <a role="menuitem" href="/html/customer-profile.html" id="orgo-account-link" class="d-none">
+            <i class="fas fa-id-card me-2" aria-hidden="true"></i> My Profile
+        </a>
+        <a role="menuitem" href="/html/farmer-profile.html" id="orgo-farmer-profile-link" class="d-none">
+            <i class="fa-solid fa-user" aria-hidden="true"></i> My Profile
+        </a>
+        <a role="menuitem" href="/html/my-orders.html" id="orgo-orders-link" class="d-none">
+            <i class="fa-solid fa-box" aria-hidden="true"></i> My Orders
+        </a>
+
+        <div id="orgo-dashboard-link" class="d-none">
+            <a role="menuitem" href="/html/farmer-dashboard.html" id="orgo-dashboard-anchor">
+                <i class="fa-solid fa-tractor" aria-hidden="true"></i>
+                <span id="orgo-dashboard-label">Farmer Dashboard</span>
+            </a>
+        </div>
+
+        <span class="guide-profile-divider d-none" id="orgo-profile-divider"
+              role="separator" aria-hidden="true"></span>
+
+        <div id="orgo-logout-row" class="d-none">
+            <a role="menuitem" href="#" id="orgo-logout-button">
+                <i class="fa-solid fa-right-from-bracket" aria-hidden="true"></i> Logout
+            </a>
+        </div>
+    </div>
+</div>
+    </div>
+</header>
+
+
+
+<!-- HERO -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <span class="eyebrow">GROW NATURALLY, LIVE HEALTHILY</span>
+
+
+
+        <h1>Organic Farming Guide</h1>
+
+
+
+        <p>
+
+            Learn practical organic farming methods to improve soil health,
+
+            grow healthier crops, conserve water and protect your farm naturally.
+
+        </p>
+
+
+
+        <a href="#topics" class="primary-btn">
+
+            Explore Farming Topics
+
+            <i class="fa-solid fa-arrow-right"></i>
+
+        </a>
+
+
+
+        <div class="hero-points">
+
+            <span><i class="fa-solid fa-circle-check"></i> Healthy Soil</span>
+
+            <span><i class="fa-solid fa-circle-check"></i> Natural Methods</span>
+
+            <span><i class="fa-solid fa-circle-check"></i> Sustainable Farming</span>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- INTRODUCTION -->
+
+<section class="introduction container">
+
+    <div class="intro-icon">
+
+        <i class="fa-solid fa-seedling"></i>
+
+    </div>
+
+
+
+    <div>
+
+        <span class="section-label">LEARN THE BASICS</span>
+
+        <h2>What Is Organic Farming?</h2>
+
+
+
+        <p>
+
+            Organic farming is a farming approach that focuses on soil health,
+
+            biodiversity and responsible use of natural resources. It emphasizes
+
+            practices such as composting, crop rotation, mulching and preventive
+
+            pest management.
+
+        </p>
+
+
+
+        <p>
+
+            ORGO helps farmers and customers learn about organic farming,
+
+            understand crop management and discover organic products through
+
+            one integrated platform.
+
+        </p>
+
+    </div>
+
+</section>
+
+
+
+<!-- BENEFITS -->
+
+<section class="benefits section">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span class="section-label">WHY GO ORGANIC?</span>
+
+            <h2>Benefits of Organic Farming</h2>
+
+            <p>Build a healthier and more sustainable farming system.</p>
+
+        </div>
+
+
+
+        <div class="benefit-grid">
+
+            <article class="benefit-card">
+
+                <i class="fa-solid fa-earth-asia"></i>
+
+                <h3>Healthy Soil</h3>
+
+                <p>
+
+                    Organic matter can improve soil structure and support
+
+                    beneficial soil organisms.
+
+                </p>
+
+            </article>
+
+
+
+            <article class="benefit-card">
+
+                <i class="fa-solid fa-bug"></i>
+
+                <h3>Biodiversity</h3>
+
+                <p>
+
+                    Diverse crops and suitable habitats can support
+
+                    beneficial insects.
+
+                </p>
+
+            </article>
+
+
+
+            <article class="benefit-card">
+
+                <i class="fa-solid fa-droplet"></i>
+
+                <h3>Water Conservation</h3>
+
+                <p>
+
+                    Mulching and efficient irrigation help reduce unnecessary
+
+                    water loss.
+
+                </p>
+
+            </article>
+
+
+
+            <article class="benefit-card">
+
+                <i class="fa-solid fa-recycle"></i>
+
+                <h3>Resource Recycling</h3>
+
+                <p>
+
+                    Composting suitable farm residues helps recycle nutrients
+
+                    back into the soil.
+
+                </p>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- FARMING TOPICS -->
+
+<section class="topics-section container" id="topics">
+
+    <div class="section-heading">
+
+        <span class="section-label">PRACTICAL FARMING KNOWLEDGE</span>
+
+        <h2>Explore Organic Farming Topics</h2>
+
+        <p>Search for a topic or select a card to read its guide.</p>
+
+    </div>
+
+
+
+    <div class="topic-tools">
+
+        <div class="search-box">
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            <input type="search" id="topicSearch"
+
+                   placeholder="Search soil, compost, water..."
+
+                   aria-label="Search farming topics">
+
+        </div>
+
+        <span id="topicCount">8 topics</span>
+
+    </div>
+
+
+
+    <div class="topic-grid" id="topicGrid">
+
+
+
+        <article class="topic-card" data-keywords="soil preparation land soil type">
+
+            <div class="topic-image soil">
+
+                <i class="fa-solid fa-seedling"></i>
+
+                <span>01</span>
+
+            </div>
+
+            <div class="topic-body">
+
+                <small>FARMING BASICS</small>
+
+                <h3>Soil Preparation</h3>
+
+                <p>Prepare healthy soil before sowing seeds or planting crops.</p>
+
+                <button class="read-btn" data-target="soilDetails">
+
+                    Read Guide <i class="fa-solid fa-arrow-right"></i>
+
+                </button>
+
+            </div>
+
+        </article>
+
+
+
+        <article class="topic-card" data-keywords="compost vermicompost earthworms manure">
+
+            <div class="topic-image compost">
+
+                <i class="fa-solid fa-recycle"></i>
+
+                <span>02</span>
+
+            </div>
+
+            <div class="topic-body">
+
+                <small>NATURAL NUTRIENTS</small>
+
+                <h3>Compost &amp; Vermicompost</h3>
+
+                <p>Learn how suitable organic waste becomes useful manure.</p>
+
+                <button class="read-btn" data-target="compostDetails">
+
+                    Read Guide <i class="fa-solid fa-arrow-right"></i>
+
+                </button>
+
+            </div>
+
+        </article>
+
+
+
+        <article class="topic-card" data-keywords="neem natural pest insect control">
+
+            <div class="topic-image pest">
+
+                <i class="fa-solid fa-shield-halved"></i>
+
+                <span>03</span>
+
+            </div>
+
+            <div class="topic-body">
+
+                <small>CROP PROTECTION</small>
+
+                <h3>Natural Pest Control</h3>
+
+                <p>Understand preventive and neem-based pest management.</p>
+
+                <button class="read-btn" data-target="pestDetails">
+
+                    Read Guide <i class="fa-solid fa-arrow-right"></i>
+
+                </button>
+
+            </div>
+
+        </article>
+
+
+
+        <article class="topic-card" data-keywords="water management irrigation drip rain">
+
+            <div class="topic-image water">
+
+                <i class="fa-solid fa-droplet"></i>
+
+                <span>04</span>
+
+            </div>
+
+            <div class="topic-body">
+
+                <small>SAVE WATER</small>
+
+                <h3>Water Management</h3>
+
+                <p>Plan irrigation according to crop and soil needs.</p>
+
+                <button class="read-btn" data-target="waterDetails">
+
+                    Read Guide <i class="fa-solid fa-arrow-right"></i>
+
+                </button>
+
+            </div>
+
+        </article>
+
+
+
+        <article class="topic-card" data-keywords="crop rotation legumes pulses seasons">
+
+            <div class="topic-image rotation">
+
+                <i class="fa-solid fa-arrows-rotate"></i>
+
+                <span>05</span>
+
+            </div>
+
+            <div class="topic-body">
+
+                <small>SOIL HEALTH</small>
+
+                <h3>Crop Rotation</h3>
+
+                <p>Plan different crops across seasons to support soil health.</p>
+
+                <button class="read-btn" data-target="rotationDetails">
+
+                    Read Guide <i class="fa-solid fa-arrow-right"></i>
+
+                </button>
+
+            </div>
+
+        </article>
+
+
+
+        <article class="topic-card" data-keywords="organic fertilizer nutrients manure">
+
+            <div class="topic-image fertilizer">
+
+                <i class="fa-solid fa-flask"></i>
+
+                <span>06</span>
+
+            </div>
+
+            <div class="topic-body">
+
+                <small>PLANT NUTRITION</small>
+
+                <h3>Organic Fertilizers</h3>
+
+                <p>Understand organic nutrient sources and their use.</p>
+
+                <button class="read-btn" data-target="fertilizerDetails">
+
+                    Read Guide <i class="fa-solid fa-arrow-right"></i>
+
+                </button>
+
+            </div>
+
+        </article>
+
+
+
+        <article class="topic-card" data-keywords="benefits organic farming environment">
+
+            <div class="topic-image benefits-image">
+
+                <i class="fa-solid fa-heart"></i>
+
+                <span>07</span>
+
+            </div>
+
+            <div class="topic-body">
+
+                <small>SUSTAINABILITY</small>
+
+                <h3>Benefits of Organic Farming</h3>
+
+                <p>Explore soil, biodiversity and resource-management benefits.</p>
+
+                <button class="read-btn" data-target="benefitsDetails">
+
+                    Read Guide <i class="fa-solid fa-arrow-right"></i>
+
+                </button>
+
+            </div>
+
+        </article>
+
+
+
+        <article class="topic-card" data-keywords="crop wise tips vegetables fruits seeds tomato">
+
+            <div class="topic-image crop-tips">
+
+                <i class="fa-solid fa-carrot"></i>
+
+                <span>08</span>
+
+            </div>
+
+            <div class="topic-body">
+
+                <small>CROP-WISE ADVICE</small>
+
+                <h3>Crop-wise Farming Tips</h3>
+
+                <p>Review basic tips for vegetables, fruits, seeds and pulses.</p>
+
+                <button class="read-btn" data-target="cropTipsDetails">
+
+                    Read Guide <i class="fa-solid fa-arrow-right"></i>
+
+                </button>
+
+            </div>
+
+        </article>
+
+
+
+    </div>
+
+
+
+    <div id="noResults" class="no-results" hidden>
+
+        <i class="fa-solid fa-magnifying-glass"></i>
+
+        <h3>No matching topics found</h3>
+
+        <p>Try searching for soil, compost, water or crops.</p>
+
+    </div>
+
+</section>
+
+
+
+<!-- DETAILED GUIDES -->
+
+<section class="details-section section">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span class="section-label">STEP-BY-STEP KNOWLEDGE</span>
+
+            <h2>Practical Organic Farming Tips</h2>
+
+            <p>Read the detailed guidance for each farming topic.</p>
+
+        </div>
+
+
+
+        <article class="detail-panel" id="soilDetails">
+
+            <div class="detail-icon">
+
+                <i class="fa-solid fa-seedling"></i>
+
+            </div>
+
+            <div>
+
+                <span class="section-label">TOPIC 01</span>
+
+                <h3>Soil Preparation</h3>
+
+                <p>Good soil preparation helps seeds establish and roots grow.</p>
+
+                <ul>
+
+                    <li>Understand soil texture, drainage and soil pH if possible.</li>
+
+                    <li>Remove weeds and unsuitable crop residues where necessary.</li>
+
+                    <li>Add mature compost according to soil and crop needs.</li>
+
+                    <li>Avoid unnecessary soil compaction and excessive tillage.</li>
+
+                    <li>Prepare suitable beds and plan irrigation before sowing.</li>
+
+                </ul>
+
+                <div class="tip-box">
+
+                    <strong>Farmer Tip:</strong> A soil test helps identify nutrient needs
+
+                    and prevents unsuitable fertilizer application.
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+
+        <article class="detail-panel" id="compostDetails">
+
+            <div class="detail-icon">
+
+                <i class="fa-solid fa-recycle"></i>
+
+            </div>
+
+            <div>
+
+                <span class="section-label">TOPIC 02</span>
+
+                <h3>Compost &amp; Vermicompost</h3>
+
+                <p>
+
+                    Composting turns suitable organic materials into a useful soil amendment.
+
+                    Vermicomposting uses earthworms to help decompose organic matter.
+
+                </p>
+
+                <ul>
+
+                    <li>Collect suitable dry leaves, plant residues and vegetable scraps.</li>
+
+                    <li>Balance dry materials with suitable green materials.</li>
+
+                    <li>Keep the compost moist but not waterlogged.</li>
+
+                    <li>Allow the compost to mature before applying it to crops.</li>
+
+                    <li>For vermicompost, provide shade and a suitable environment for earthworms.</li>
+
+                </ul>
+
+                <div class="tip-box">
+
+                    <strong>Farmer Tip:</strong> Avoid applying unfinished compost around
+
+                    sensitive roots or using contaminated materials.
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+
+        <article class="detail-panel" id="pestDetails">
+
+            <div class="detail-icon">
+
+                <i class="fa-solid fa-shield-halved"></i>
+
+            </div>
+
+            <div>
+
+                <span class="section-label">TOPIC 03</span>
+
+                <h3>Natural / Neem-based Pest Control</h3>
+
+                <p>
+
+                    Integrated pest management combines monitoring, prevention and
+
+                    appropriate control methods.
+
+                </p>
+
+                <ul>
+
+                    <li>Inspect leaves and stems regularly for pests and damage.</li>
+
+                    <li>Remove affected plant parts where appropriate.</li>
+
+                    <li>Use crop rotation and field sanitation to reduce some pest problems.</li>
+
+                    <li>Neem-based products may help control certain pests when used correctly.</li>
+
+                    <li>Use only products permitted for the crop and follow label directions.</li>
+
+                </ul>
+
+                <div class="tip-box">
+
+                    <strong>Safety Tip:</strong> Natural products can still be harmful.
+
+                    Protect pollinators and follow product safety instructions.
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+
+        <article class="detail-panel" id="waterDetails">
+
+            <div class="detail-icon">
+
+                <i class="fa-solid fa-droplet"></i>
+
+            </div>
+
+            <div>
+
+                <span class="section-label">TOPIC 04</span>
+
+                <h3>Water Management</h3>
+
+                <p>
+
+                    Efficient irrigation supplies crops with the water they need while
+
+                    reducing unnecessary losses.
+
+                </p>
+
+                <ul>
+
+                    <li>Check soil moisture before deciding when to irrigate.</li>
+
+                    <li>Use drip irrigation where practical and suitable.</li>
+
+                    <li>Water near the root zone and avoid excessive irrigation.</li>
+
+                    <li>Use suitable mulch to reduce evaporation.</li>
+
+                    <li>Consider local rainfall, drainage and crop growth stage.</li>
+
+                </ul>
+
+                <div class="tip-box">
+
+                    <strong>Farmer Tip:</strong> Water needs vary by crop, soil, weather
+
+                    and growth stage.
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+
+        <article class="detail-panel" id="rotationDetails">
+
+            <div class="detail-icon">
+
+                <i class="fa-solid fa-arrows-rotate"></i>
+
+            </div>
+
+            <div>
+
+                <span class="section-label">TOPIC 05</span>
+
+                <h3>Crop Rotation</h3>
+
+                <p>
+
+                    Crop rotation means growing different crop families in sequence
+
+                    on the same land across seasons.
+
+                </p>
+
+                <ul>
+
+                    <li>Avoid repeatedly growing the same crop family in one plot.</li>
+
+                    <li>Include suitable legumes such as beans or pulses where appropriate.</li>
+
+                    <li>Plan crops based on season, soil, water and market needs.</li>
+
+                    <li>Record previous crops and recurring pest problems.</li>
+
+                    <li>Combine rotation with suitable organic matter management.</li>
+
+                </ul>
+
+                <div class="tip-box">
+
+                    <strong>Farmer Tip:</strong> Plan rotations around local conditions,
+
+                    crop families and common pests.
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+
+        <article class="detail-panel" id="fertilizerDetails">
+
+            <div class="detail-icon">
+
+                <i class="fa-solid fa-flask"></i>
+
+            </div>
+
+            <div>
+
+                <span class="section-label">TOPIC 06</span>
+
+                <h3>Organic Fertilizers</h3>
+
+                <p>
+
+                    Organic nutrient sources can support soil fertility when selected
+
+                    and applied according to crop needs.
+
+                </p>
+
+                <ul>
+
+                    <li>Use mature compost and well-decomposed farmyard manure.</li>
+
+                    <li>Consider vermicompost and permitted organic nutrient products.</li>
+
+                    <li>Use soil test results where available to guide nutrient management.</li>
+
+                    <li>Store manure and compost to reduce nutrient losses and contamination.</li>
+
+                    <li>Follow applicable organic certification requirements if selling certified produce.</li>
+
+                </ul>
+
+                <div class="tip-box">
+
+                    <strong>Farmer Tip:</strong> Nutrient content varies between materials.
+
+                    Avoid applying more than the crop and soil require.
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+
+        <article class="detail-panel" id="benefitsDetails">
+
+            <div class="detail-icon">
+
+                <i class="fa-solid fa-heart"></i>
+
+            </div>
+
+            <div>
+
+                <span class="section-label">TOPIC 07</span>
+
+                <h3>Benefits of Organic Farming</h3>
+
+                <p>
+
+                    Well-managed organic farming can support soil health and biodiversity.
+
+                    Results depend on local conditions and practices.
+
+                </p>
+
+                <ul>
+
+                    <li>Organic matter management can improve soil structure.</li>
+
+                    <li>Diverse cropping systems can support biodiversity.</li>
+
+                    <li>Composting can recycle suitable plant residues.</li>
+
+                    <li>Mulching and careful irrigation can help conserve water.</li>
+
+                    <li>Regular monitoring supports informed farming decisions.</li>
+
+                </ul>
+
+                <div class="tip-box">
+
+                    <strong>Remember:</strong> Good results depend on careful planning,
+
+                    pest monitoring and nutrient management.
+
+                </div>
+
+            </div>
+
+        </article>
+
+
+
+        <article class="detail-panel" id="cropTipsDetails">
+
+            <div class="detail-icon">
+
+                <i class="fa-solid fa-carrot"></i>
+
+            </div>
+
+            <div>
+
+                <span class="section-label">TOPIC 08</span>
+
+                <h3>Basic Crop-wise Farming Tips</h3>
+
+
+
+                <div class="crop-tip-grid">
+
+                    <div class="crop-tip">
+
+                        <h4><i class="fa-solid fa-carrot"></i> Vegetables</h4>
+
+                        <p>
+
+                            Choose a suitable season and variety, maintain spacing,
+
+                            monitor pests and avoid waterlogging.
+
+                        </p>
+
+                    </div>
+
+
+
+                    <div class="crop-tip">
+
+                        <h4><i class="fa-solid fa-apple-whole"></i> Fruits</h4>
+
+                        <p>
+
+                            Maintain drainage, prune appropriately and monitor
+
+                            fruit pests and plant health.
+
+                        </p>
+
+                    </div>
+
+
+
+                    <div class="crop-tip">
+
+                        <h4><i class="fa-solid fa-wheat-awn"></i> Pulses</h4>
+
+                        <p>
+
+                            Choose suitable varieties, ensure drainage and rotate
+
+                            with crops from different families.
+
+                        </p>
+
+                    </div>
+
+
+
+                    <div class="crop-tip">
+
+                        <h4><i class="fa-solid fa-seedling"></i> Seeds</h4>
+
+                        <p>
+
+                            Use healthy seeds from a reliable source and sow at
+
+                            a suitable depth and season.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="tip-box">
+
+                    <strong>Farmer Tip:</strong> Choose crops according to local season,
+
+                    soil type, water availability and market demand.
+
+                </div>
+
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+
+
+
+<!-- ==================================================
+
+CLOSING SLOGAN
+
+\================================================== -->
+
+
+
+<!-- Slogan Section -->
+
+<div class="slogo">
+
+    <div class="slogan">
+
+        <div class="content">
+
+            <div class="heading2">
+
+
+
+                <span class="section-label">YOUR NEXT STEP</span>
+
+
+
+                <h1>Plan Your Farm with ORGO</h1>
+
+
+
+                <p>
+
+                    Manage your farm, crops and organic products through
+
+                    the ORGO farming management platform.
+
+                </p>
+
+
+
+                <a href="/html/loginpage.html"
+
+                   class="btn btn-outline-white search_btn">
+
+                    Explore Farmer Features
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </a>
+
+
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+
+
+<!-- Footer Section -->
+
+<footer class="orgo-footer">
+
+    <div class="ft">
+
+        <div class="fter">
+
+
+
+            <!-- Brand and Description -->
+
+            <div class="s9">
+
+                <div class="logofooter">
+
+                    <img src="/Images/logo.png"
+
+                         alt="ORGO Logo"
+
+                         class="footer-logo-img">
+
+                    <span>ORGO</span>
+
+                </div>
+
+
+
+                <p>
+
+                    Organic Farming Management Software connecting
+
+                    farmers, customers and administrators through
+
+                    one integrated platform.
+
+                </p>
+
+
+
+                <div class="footer-tagline">
+
+                    Rooted in Nature, Nourishing Lives.
+
+                </div>
+
+
+
+                <div class="social-icons">
+
+                    <a href="#" aria-label="Facebook">
+
+                        <i class="fab fa-facebook-f"></i>
+
+                    </a>
+
+                    <a href="#" aria-label="Instagram">
+
+                        <i class="fab fa-instagram"></i>
+
+                    </a>
+
+                    <a href="#" aria-label="Twitter">
+
+                        <i class="fab fa-twitter"></i>
+
+                    </a>
+
+                    <a href="#" aria-label="YouTube">
+
+                        <i class="fab fa-youtube"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- Best Category -->
+
+            <div class="best-category">
+
+                <h2>Best Category</h2>
+
+                <ul>
+
+                    <li>Fresh Fruits</li>
+
+                    <li>Vegetables</li>
+
+                    <li>Seeds</li>
+
+                    <li>Agricultural Products</li>
+
+                </ul>
+
+            </div>
+
+
+
+            <!-- Important Links -->
+
+            <div class="imp-links">
+
+                <h2>Important Links</h2>
+
+                <ul>
+
+                    <li><a href="index.html#intro">Home</a></li>
+
+                    <li><a href="index.html#about">About Us</a></li>
+
+                    <li><a href="index.html#products">Our Products</a></li>
+
+                    <li><a href="index.html#farming-guide">Farming Guide</a></li>
+
+                    <li><a href="index.html#contact">Contact Us</a></li>
+
+                </ul>
+
+            </div>
+
+
+
+            <!-- Contact Us -->
+
+            <div class="contact-us">
+
+                <h2>Contact Us</h2>
+
+                <ul>
+
+                    <li>
+
+                        <span>Platform:</span>
+
+                        ORGO Organic Farming
+
+                    </li>
+
+                    <li>
+
+                        <span>Email:</span>
+
+                        orgo@gmail.com
+
+                    </li>
+
+                    <li>
+
+                        <span>Location:</span>
+
+                        Pune, Maharashtra
+
+                    </li>
+
+                    <li>
+
+                        <span>Support:</span>
+
+                        Farmer &amp; Customer Help
+
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+
+        </div>
+
+
+
+        <!-- Copyright -->
+
+        <div class="copy">
+
+            <hr>
+
+            <p>
+
+                © 2026 <span>ORGO</span> —
+
+                Organic Farming Management Software.
+
+                All rights reserved.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+
+
+
+
+
+<script src="/js/farming-guide.js"></script>
+<script src="/js/commonnavbar.js"></script>
+</body>
+
+</html>

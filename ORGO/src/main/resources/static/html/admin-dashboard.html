@@ -1,0 +1,256 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#24262b">
+  <meta name="description" content="ORGO administrator dashboard for managing farmers, customers, farms, crops, products, orders, reviews and reports.">
+  <title>Admin Dashboard | ORGO</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="/css/admin-dashboard.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" defer></script>
+  <script src="/js/admin-dashboard.js?v=contact-messages-20261031-2" defer></script>
+</head>
+<body class="admin-dashboard-page">
+  <header class="orgo-header" id="sidebar">
+    <nav class="navbar navbar-expand-lg orgo-navbar">
+      <div class="container-fluid px-lg-4">
+        <a class="navbar-brand orgo-brand admin-brand" href="/html/index.html" aria-label="ORGO Home">
+          <img src="/Images/logo.png" alt="ORGO logo"><span>ORGO</span>
+        </a>
+        <button class="navbar-toggler" id="menuToggle" type="button" aria-controls="orgoAdminNav" aria-expanded="false" aria-label="Toggle navigation"><i class="fa-solid fa-bars"></i></button>
+        <div class="navbar-collapse admin-nav-collapse" id="orgoAdminNav">
+          <ul class="navbar-nav me-auto admin-main-links">
+            <li class="nav-item"><a class="nav-link" href="/html/index.html#intro">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="/html/index.html#about">About Us</a></li>
+            <li class="nav-item dropdown admin-shop-menu"><a class="nav-link dropdown-toggle admin-shop-trigger" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Shop</a><ul class="dropdown-menu"><li><a class="dropdown-item" href="/html/fruits.html">Fresh Fruits</a></li><li><a class="dropdown-item" href="/html/vegitables.html">Vegetables</a></li><li><a class="dropdown-item" href="/html/seeds.html">Seeds</a></li><li><a class="dropdown-item" href="/html/aggricultural.html">Agricultural Products</a></li></ul></li>
+            <li class="nav-item"><a class="nav-link" href="/html/farming-guide.html">Farming Guide</a></li>
+            <li class="nav-item"><a class="nav-link" href="/html/index.html#contact">Contact Us</a></li>
+          </ul>
+          <div class="navbar-admin-actions">
+            <span class="admin-mode"><i class="fa-solid fa-shield-halved"></i> Admin Panel</span>
+            <button class="nav-icon-button notification-trigger" type="button" data-section="notifications" title="Notifications" aria-label="Open notifications"><i class="fa-regular fa-bell"></i></button>
+            <div class="dropdown admin-profile admin-profile-dropdown">
+              <button class="profile-button dropdown-toggle" id="profileMenuButton" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Admin profile menu">
+                <span class="admin-profile-text"><strong id="adminDisplayName">Admin</strong></span>
+                <img class="avatar admin-avatar admin-profile-avatar" id="adminAvatarImage" src="/Images/profile1.png" alt="Admin profile avatar">
+              </button>
+              <ul class="dropdown-menu dropdown-menu-end" id="profileMenu">
+                <li><a class="dropdown-item" id="profileInfoButton" href="/html/admin-profile.html"><i class="fa-regular fa-user me-2"></i>My Profile</a></li>
+                <li><a class="dropdown-item" href="/html/admin-dashboard.html"><i class="fa-solid fa-gauge-high me-2"></i>Admin Dashboard</a></li>
+                <li><hr class="dropdown-divider"></li>
+                <li><button class="dropdown-item profile-logout-item" id="adminLogout" type="button"><i class="fa-solid fa-right-from-bracket me-2"></i>Logout</button></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <div class="dashboard-subnav">
+    <div class="container-fluid px-lg-4 subnav-inner">
+      <div class="subnav-title"><i class="fa-solid fa-shield-halved"></i> ADMIN MANAGEMENT</div>
+      <nav class="side-nav" aria-label="Admin dashboard sections">
+        <button class="side-link active" data-section="overview" type="button"><i class="fa-solid fa-gauge-high"></i><span>Overview</span></button>
+        <button class="side-link" data-section="farmers" type="button"><i class="fa-solid fa-tractor"></i><span>Farmers</span></button>
+        <button class="side-link" data-section="customers" type="button"><i class="fa-solid fa-users"></i><span>Customers</span></button>
+        <button class="side-link" data-section="farms" type="button"><i class="fa-solid fa-seedling"></i><span>Farms &amp; Crops</span></button>
+        <button class="side-link" data-section="products" type="button"><i class="fa-solid fa-box-open"></i><span>Products</span></button>
+        <button class="side-link" data-section="verifications" type="button"><i class="fa-solid fa-certificate"></i><span>Organic Verification</span></button>
+        <button class="side-link" data-section="orders" type="button"><i class="fa-solid fa-truck-fast"></i><span>Orders</span></button>
+        <button class="side-link" data-section="reviews" type="button"><i class="fa-solid fa-star"></i><span>Reviews</span></button>
+        <button class="side-link" data-section="categories" type="button"><i class="fa-solid fa-layer-group"></i><span>Categories</span></button>
+        <button class="side-link" data-section="guides" type="button"><i class="fa-solid fa-book-open"></i><span>Guides</span></button>
+        <button class="side-link" data-section="reports" type="button"><i class="fa-solid fa-chart-line"></i><span>Reports</span></button>
+        <button class="side-link" data-section="notifications" type="button"><i class="fa-regular fa-bell"></i><span>Notifications</span></button>
+        <button class="side-link" data-section="contactMessages" type="button"><i class="fa-regular fa-envelope"></i><span>Contact Messages</span></button>
+      </nav>
+    </div>
+  </div>
+  <div class="app-shell">
+    <span id="topbarSectionTitle" class="visually-hidden">Dashboard overview</span>
+    <main class="main-content">
+      <div class="toast-region" id="toastRegion" aria-live="polite"></div>
+      <div class="connection-banner" id="connectionBanner"><i class="fa-solid fa-circle-info"></i><span>Connecting to ORGO services… Dashboard values will come from the backend when available.</span></div>
+
+      <section class="dashboard-section active" id="section-overview">
+        <div class="page-heading"><div><p class="eyebrow green">PLATFORM SUMMARY</p><h1>Good day, <span id="welcomeName">Administrator</span></h1><p class="muted">Here’s what’s happening across your organic farming marketplace.</p></div><div class="heading-actions"><span class="date-chip"><i class="fa-regular fa-calendar"></i><span id="todayDate"></span></span><button class="primary-button" data-section="reports"><i class="fa-solid fa-chart-pie"></i> View reports</button></div></div>
+        <div class="stats-grid">
+          <article class="stat-card"><div class="stat-top"><span>Total Farmers</span><span class="stat-icon mint"><i class="fa-solid fa-tractor"></i></span></div><strong class="stat-value" id="statFarmers">—</strong><small><i class="fa-solid fa-database"></i> Registered farmer records</small></article>
+          <article class="stat-card"><div class="stat-top"><span>Total Customers</span><span class="stat-icon blue"><i class="fa-solid fa-users"></i></span></div><strong class="stat-value" id="statCustomers">—</strong><small><i class="fa-solid fa-database"></i> Registered customer records</small></article>
+          <article class="stat-card"><div class="stat-top"><span>Total Products</span><span class="stat-icon amber"><i class="fa-solid fa-box-open"></i></span></div><strong class="stat-value" id="statProducts">—</strong><small><i class="fa-solid fa-leaf"></i> Marketplace listings</small></article>
+          <article class="stat-card"><div class="stat-top"><span>Total Orders</span><span class="stat-icon violet"><i class="fa-solid fa-bag-shopping"></i></span></div><strong class="stat-value" id="statOrders">—</strong><small><i class="fa-solid fa-chart-simple"></i> All order records</small></article>
+          <article class="stat-card revenue-card"><div class="stat-top"><span>Delivered Sales</span><span class="stat-icon green"><i class="fa-solid fa-indian-rupee-sign"></i></span></div><strong class="stat-value" id="statSales">—</strong><small><i class="fa-solid fa-circle-info"></i> Revenue from delivered orders only</small></article>
+        </div>
+        <div class="overview-grid">
+          <article class="panel chart-panel"><div class="panel-heading"><div><p class="eyebrow green">ORDER HEALTH</p><h2>Order status overview</h2></div><span class="live-pill"><span></span> Backend summary</span></div><div class="status-summary" id="orderStatusSummary"><div class="status-empty">Order summary will appear after the backend responds.</div></div><div class="chart-wrap"><canvas id="ordersChart" aria-label="Orders by status chart"></canvas><div class="chart-fallback" id="ordersChartFallback">No order-status data available yet.</div></div></article>
+          <article class="panel action-panel"><div class="panel-heading"><div><p class="eyebrow green">QUICK ACTIONS</p><h2>Manage your platform</h2></div><i class="fa-solid fa-wand-magic-sparkles panel-heading-icon"></i></div><div class="quick-actions"><button data-section="farmers"><span class="quick-icon mint"><i class="fa-solid fa-user-check"></i></span><span><strong>Review farmers</strong><small>Approve, reject or block farmer records</small></span><i class="fa-solid fa-chevron-right"></i></button><button data-section="products"><span class="quick-icon amber"><i class="fa-solid fa-boxes-stacked"></i></span><span><strong>Product approvals</strong><small>Review organic marketplace listings</small></span><i class="fa-solid fa-chevron-right"></i></button><button data-section="orders"><span class="quick-icon blue"><i class="fa-solid fa-truck-fast"></i></span><span><strong>Order management</strong><small>Review and update order statuses</small></span><i class="fa-solid fa-chevron-right"></i></button><button data-section="reports"><span class="quick-icon violet"><i class="fa-solid fa-chart-column"></i></span><span><strong>Open reports</strong><small>View platform totals and order metrics</small></span><i class="fa-solid fa-chevron-right"></i></button></div></article>
+        </div>
+        <div class="overview-grid lower-grid"><article class="panel"><div class="panel-heading"><div><p class="eyebrow green">NEEDS ATTENTION</p><h2>Pending reviews</h2></div><button class="text-button" data-section="products">Manage all <i class="fa-solid fa-arrow-right"></i></button></div><div id="attentionList" class="attention-list"><div class="status-empty">Pending items will be listed when the API data is available.</div></div></article><article class="panel"><div class="panel-heading"><div><p class="eyebrow green">SYSTEM STATUS</p><h2>Service connections</h2></div></div><div class="service-list"><div><span class="service-indicator" id="serviceDashboardDot"></span><span><strong>Dashboard API</strong><small>/api/admin/dashboard/summary</small></span><b id="serviceDashboardStatus">Checking</b></div><div><span class="service-indicator" id="serviceRecordsDot"></span><span><strong>Management APIs</strong><small>Farmers, customers, products and orders</small></span><b id="serviceRecordsStatus">Checking</b></div></div><p class="panel-footnote">A status of “Unavailable” means the request failed; it does not mean the database is empty.</p></article></div>
+      </section>
+
+      <section class="dashboard-section" id="section-farmers"><div class="page-heading"><div><p class="eyebrow green">PEOPLE & FARMS</p><h1>Manage Farmers</h1><p class="muted">Review farmer records and handle approval, rejection or blocking actions.</p></div><button class="outline-button" data-refresh="farmers"><i class="fa-solid fa-rotate"></i> Refresh list</button></div><div class="toolbar"><label class="search-box"><i class="fa-solid fa-magnifying-glass"></i><input id="farmersSearch" type="search" placeholder="Search name, email, status…"></label><select id="farmersFilter" aria-label="Filter farmers"><option value="all">All farmers</option><option value="pending">Pending / unverified</option><option value="approved">Approved</option><option value="rejected">Rejected</option><option value="blocked">Blocked</option></select></div><div class="panel table-panel"><div class="table-scroll"><table><thead><tr><th>Farmer</th><th>Contact</th><th>Location</th><th>Status</th><th>Actions</th></tr></thead><tbody id="farmersTable"><tr><td colspan="5" class="table-empty">Loading farmer records…</td></tr></tbody></table></div><div class="table-footer" id="farmersFooter">No records loaded</div></div></section>
+
+      <section class="dashboard-section" id="section-customers"><div class="page-heading"><div><p class="eyebrow green">COMMUNITY</p><h1>Manage Customers</h1><p class="muted">View customer records and remove records when required.</p></div><button class="outline-button" data-refresh="customers"><i class="fa-solid fa-rotate"></i> Refresh list</button></div><div class="toolbar"><label class="search-box"><i class="fa-solid fa-magnifying-glass"></i><input id="customersSearch" type="search" placeholder="Search customer, email, phone…"></label></div><div class="panel table-panel"><div class="table-scroll"><table><thead><tr><th>Customer</th><th>Email</th><th>Phone</th><th>Location</th><th>Actions</th></tr></thead><tbody id="customersTable"><tr><td colspan="5" class="table-empty">Loading customer records…</td></tr></tbody></table></div><div class="table-footer" id="customersFooter">No records loaded</div></div></section>
+
+      <section class="dashboard-section" id="section-farms"><div class="page-heading"><div><p class="eyebrow green">FIELD OPERATIONS</p><h1>Farms & Crops</h1><p class="muted">Review farm locations, land area, crop details and crop status.</p></div><div class="heading-actions"><button class="outline-button" data-refresh="farms"><i class="fa-solid fa-rotate"></i> Refresh farms</button><button class="outline-button" data-refresh="crops"><i class="fa-solid fa-rotate"></i> Refresh crops</button></div></div><div class="subsection-title"><div><h2>Farm records</h2><p>Farm name, location, land area and farming method.</p></div></div><div class="panel table-panel"><div class="table-scroll"><table><thead><tr><th>Farm</th><th>Farmer ID</th><th>Location</th><th>Area</th><th>Method</th><th>Actions</th></tr></thead><tbody id="farmsTable"><tr><td colspan="6" class="table-empty">Loading farm records…</td></tr></tbody></table></div><div class="table-footer" id="farmsFooter">No records loaded</div></div><div class="subsection-title crop-subtitle"><div><h2>Crop records</h2><p>Crop type, soil, sowing and expected harvest dates.</p></div></div><div class="panel table-panel"><div class="table-scroll"><table><thead><tr><th>Crop</th><th>Farm</th><th>Area</th><th>Soil / Water</th><th>Expected harvest</th><th>Status</th><th>Actions</th></tr></thead><tbody id="cropsTable"><tr><td colspan="7" class="table-empty">Loading crop records…</td></tr></tbody></table></div><div class="table-footer" id="cropsFooter">No records loaded</div></div></section>
+
+      <section class="dashboard-section" id="section-products"><div class="page-heading"><div><p class="eyebrow green">MARKETPLACE QUALITY</p><h1>Manage Products</h1><p class="muted">Review organic product listings, approve or reject submissions, and remove listings.</p></div><button class="outline-button" data-refresh="products"><i class="fa-solid fa-rotate"></i> Refresh list</button></div><div class="toolbar"><label class="search-box"><i class="fa-solid fa-magnifying-glass"></i><input id="productsSearch" type="search" placeholder="Search product, category, farmer…"></label><select id="productsFilter" aria-label="Filter products"><option value="all">All products</option><option value="pending">Pending approval</option><option value="approved">Approved</option><option value="rejected">Rejected</option></select></div><div class="panel table-panel"><div class="table-scroll"><table><thead><tr><th>Product</th><th>Category</th><th>Price</th><th>Stock</th><th>Organic / Approval</th><th>Farmer</th><th>Actions</th></tr></thead><tbody id="productsTable"><tr><td colspan="7" class="table-empty">Loading products…</td></tr></tbody></table></div><div class="table-footer" id="productsFooter">No records loaded</div></div></section>
+
+      <section class="dashboard-section" id="section-orders"><div class="page-heading"><div><p class="eyebrow green">FULFILMENT</p><h1>Manage Orders</h1><p class="muted">Monitor order records and update the delivery workflow status.</p></div><button class="outline-button" data-refresh="orders"><i class="fa-solid fa-rotate"></i> Refresh list</button></div><div class="toolbar"><label class="search-box"><i class="fa-solid fa-magnifying-glass"></i><input id="ordersSearch" type="search" placeholder="Search order ID, customer, status…"></label><select id="ordersFilter" aria-label="Filter orders"><option value="all">All statuses</option><option value="PLACED">Placed</option><option value="CONFIRMED">Confirmed</option><option value="PACKED">Packed</option><option value="SHIPPED">Shipped</option><option value="DELIVERED">Delivered</option><option value="CANCELLED">Cancelled</option></select></div><div class="panel table-panel"><div class="table-scroll"><table><thead><tr><th>Order ID</th><th>Customer</th><th>Order date</th><th>Amount</th><th>Payment</th><th>Status</th><th>Update status</th></tr></thead><tbody id="ordersTable"><tr><td colspan="7" class="table-empty">Loading orders…</td></tr></tbody></table></div><div class="table-footer" id="ordersFooter">No records loaded</div></div></section>
+
+      <section class="dashboard-section" id="section-reviews"><div class="page-heading"><div><p class="eyebrow green">CUSTOMER FEEDBACK</p><h1>Reviews & Ratings</h1><p class="muted">Monitor product reviews and remove inappropriate or irrelevant feedback.</p></div><button class="outline-button" data-refresh="reviews"><i class="fa-solid fa-rotate"></i> Refresh list</button></div><div class="toolbar"><label class="search-box"><i class="fa-solid fa-magnifying-glass"></i><input id="reviewsSearch" type="search" placeholder="Search review, product or customer…"></label></div><div class="panel table-panel"><div class="table-scroll"><table><thead><tr><th>Review</th><th>Product ID</th><th>Customer</th><th>Rating</th><th>Comment</th><th>Actions</th></tr></thead><tbody id="reviewsTable"><tr><td colspan="6" class="table-empty">Loading reviews…</td></tr></tbody></table></div><div class="table-footer" id="reviewsFooter">No records loaded</div></div></section>
+
+      <section class="dashboard-section" id="section-categories"><div class="page-heading"><div><p class="eyebrow green">SHOP ORGANIZATION</p><h1>Product Categories</h1><p class="muted">Keep marketplace categories organized for customers and farmers.</p></div><button class="primary-button" id="addCategoryButton"><i class="fa-solid fa-plus"></i> Add category</button></div><div class="toolbar"><label class="search-box"><i class="fa-solid fa-magnifying-glass"></i><input id="categoriesSearch" type="search" placeholder="Search categories…"></label><button class="outline-button" data-refresh="categories"><i class="fa-solid fa-rotate"></i> Refresh</button></div><div class="panel table-panel"><div class="table-scroll"><table><thead><tr><th>Category</th><th>Description</th><th>Actions</th></tr></thead><tbody id="categoriesTable"><tr><td colspan="3" class="table-empty">Loading categories…</td></tr></tbody></table></div><div class="table-footer" id="categoriesFooter">No records loaded</div></div></section>
+
+      <section class="dashboard-section" id="section-guides"><div class="page-heading"><div><p class="eyebrow green">KNOWLEDGE CENTRE</p><h1>Organic Farming Guides</h1><p class="muted">Manage educational guide content published for the ORGO community.</p></div><button class="primary-button" id="addGuideButton"><i class="fa-solid fa-plus"></i> Add guide</button></div><div class="toolbar"><label class="search-box"><i class="fa-solid fa-magnifying-glass"></i><input id="guidesSearch" type="search" placeholder="Search guide title or topic…"></label><button class="outline-button" data-refresh="guides"><i class="fa-solid fa-rotate"></i> Refresh</button></div><div class="panel table-panel"><div class="table-scroll"><table><thead><tr><th>Guide title</th><th>Category / Topic</th><th>Summary</th><th>Actions</th></tr></thead><tbody id="guidesTable"><tr><td colspan="4" class="table-empty">Loading guides…</td></tr></tbody></table></div><div class="table-footer" id="guidesFooter">No records loaded</div></div></section>
+
+      <section class="dashboard-section" id="section-reports"><div class="page-heading"><div><p class="eyebrow green">DATA & INSIGHTS</p><h1>Reports & Analytics</h1><p class="muted">Review recorded sales and order status totals from the admin reporting API.</p></div><button class="outline-button" data-refresh="reports"><i class="fa-solid fa-rotate"></i> Refresh reports</button></div><div class="stats-grid report-stats"><article class="stat-card"><div class="stat-top"><span>Total Orders</span><span class="stat-icon blue"><i class="fa-solid fa-bag-shopping"></i></span></div><strong class="stat-value" id="reportOrders">—</strong><small>Recorded orders</small></article><article class="stat-card"><div class="stat-top"><span>Delivered Sales</span><span class="stat-icon green"><i class="fa-solid fa-indian-rupee-sign"></i></span></div><strong class="stat-value" id="reportSales">—</strong><small>Revenue from delivered orders only</small></article><article class="stat-card"><div class="stat-top"><span>Placed</span><span class="stat-icon amber"><i class="fa-regular fa-clock"></i></span></div><strong class="stat-value" id="reportPlaced">—</strong><small>Awaiting confirmation</small></article><article class="stat-card"><div class="stat-top"><span>Delivered</span><span class="stat-icon mint"><i class="fa-solid fa-check-double"></i></span></div><strong class="stat-value" id="reportDelivered">—</strong><small>Marked delivered</small></article></div><div class="overview-grid"><article class="panel chart-panel"><div class="panel-heading"><div><p class="eyebrow green">ORDER FLOW</p><h2>Orders by status</h2></div></div><div class="chart-wrap report-chart-wrap"><canvas id="reportChart" aria-label="Report order status chart"></canvas><div class="chart-fallback" id="reportChartFallback">Report chart appears when summary data is available.</div></div></article><article class="panel"><div class="panel-heading"><div><p class="eyebrow green">HOW TO READ</p><h2>Report notes</h2></div></div><ul class="report-notes"><li><i class="fa-solid fa-circle-check"></i><span>Totals are loaded from the existing Spring Boot reporting endpoint.</span></li><li><i class="fa-solid fa-circle-info"></i><span>Delivered sales includes only orders marked DELIVERED, matching the Admin Overview. It is not a profit calculation.</span></li><li><i class="fa-solid fa-shield-halved"></i><span>Keep administrative access restricted to authorized users.</span></li></ul></article></div></section>
+
+      <section class="dashboard-section" id="section-verifications">
+        <div class="page-heading">
+          <div><p class="eyebrow green">ORGANIC TRUST</p><h1>Organic Verification</h1><p class="muted">Review farmer certification documents and record approval decisions.</p></div>
+          <button class="outline-button" data-refresh="verifications" type="button"><i class="fa-solid fa-rotate"></i> Refresh list</button>
+        </div>
+        <div class="toolbar">
+          <label class="search-box"><i class="fa-solid fa-magnifying-glass"></i><input id="verificationsSearch" type="search" placeholder="Search document, farmer ID, status…" aria-label="Search organic verification records"></label>
+          <select id="verificationsFilter" aria-label="Filter verification status"><option value="all">All statuses</option><option value="PENDING">Pending</option><option value="APPROVED">Approved</option><option value="REJECTED">Rejected</option></select>
+        </div>
+        <div class="panel table-panel"><div class="table-scroll"><table><thead><tr><th>Document</th><th>Farmer ID</th><th>Product ID</th><th>Submitted</th><th>Remarks</th><th>Status</th><th>Actions</th></tr></thead><tbody id="verificationsTable"><tr><td colspan="7" class="table-empty">Loading verification records…</td></tr></tbody></table></div><div class="table-footer" id="verificationsFooter">No records loaded</div></div>
+        <p class="panel-footnote" style="margin-top:12px">Approve or reject only after reviewing the submitted document. The decision is saved through the Organic Verification API.</p>
+      </section>
+      <section class="dashboard-section" id="section-notifications"><div class="page-heading"><div><p class="eyebrow green">SYSTEM MESSAGES</p><h1>Notifications</h1><p class="muted">View system notifications exposed by the current API.</p></div><div class="heading-actions"><button class="outline-button" id="markAllNotificationsRead" type="button"><i class="fa-solid fa-check-double"></i> Mark all read</button><button class="outline-button" data-refresh="notifications"><i class="fa-solid fa-rotate"></i> Refresh</button></div></div><div class="panel notifications-panel" id="notificationsList"><div class="status-empty">Loading notifications…</div></div></section>
+      <section class="dashboard-section" id="section-contactMessages">
+        <div class="page-heading"><div><p class="eyebrow green">CUSTOMER & FARMER SUPPORT</p><h1>Contact Messages</h1><p class="muted">Messages submitted through the public Contact Us form, loaded from the ORGO database.</p></div><button class="outline-button" data-refresh="contactMessages" type="button"><i class="fa-solid fa-rotate"></i> Refresh messages</button></div>
+        <div class="toolbar"><label class="search-box"><i class="fa-solid fa-magnifying-glass"></i><input id="contactMessagesSearch" type="search" placeholder="Search name, email, mobile or message…" aria-label="Search contact messages"></label><select id="contactMessagesFilter" aria-label="Filter contact message status"><option value="all">All messages</option><option value="NEW">New / Unread</option><option value="READ">Read</option><option value="RESOLVED">Resolved</option></select></div>
+        <div class="panel table-panel"><div class="table-scroll"><table><thead><tr><th>Customer</th><th>Contact</th><th>Enquiry Type</th><th>Message</th><th>Received</th><th>Status</th><th>Update Status</th></tr></thead><tbody id="contactMessagesTable"><tr><td colspan="7" class="table-empty">Open Contact Messages to load submissions…</td></tr></tbody></table></div><div class="table-footer" id="contactMessagesFooter">No messages loaded</div></div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- ==================================================
+       CLOSING SLOGAN
+       ================================================== -->
+  <div class="slogo">
+    <div class="slogan">
+      <div class="content">
+        <div class="heading2">
+          <h1>GROWING A HEALTHIER FUTURE TOGETHER</h1>
+          <p>
+            ORGO connects farmers, customers and administrators
+            through one integrated organic farming management
+            platform. Discover fresh produce and support
+            sustainable agriculture.
+          </p>
+          <a href="/html/index.html#products" class="btn btn-outline-white search_btn">Discover More</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================================================
+       ORGO FOOTER
+       ================================================== -->
+  <footer class="orgo-footer">
+    <div class="ft">
+      <div class="fter">
+        <div class="s9">
+          <div class="logofooter">
+            <img src="/Images/logo.png" alt="ORGO Logo" class="footer-logo-img">
+            <span>ORGO</span>
+          </div>
+          <p>Organic Farming Management Software connecting farmers, customers and administrators through one integrated platform.</p>
+          <div class="footer-tagline">Rooted in Nature, Nourishing Lives.</div>
+          <div class="social-icons">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="best-category">
+          <h2>Best Category</h2>
+          <ul><li>Fresh Fruits</li><li>Vegetables</li><li>Seeds</li><li>Agricultural Products</li></ul>
+        </div>
+        <div class="imp-links">
+          <h2>Important Links</h2>
+          <ul>
+            <li><a href="/html/index.html#intro">Home</a></li>
+            <li><a href="/html/index.html#about">About Us</a></li>
+            <li><a href="/html/index.html#products">Our Products</a></li>
+            <li><a href="/html/farming-guide.html">Farming Guide</a></li>
+            <li><a href="/html/index.html#contact">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="contact-us">
+          <h2>Contact Us</h2>
+          <ul>
+            <li><span>Platform:</span> ORGO Organic Farming</li>
+            <li><span>Email:</span> orgo@gmail.com</li>
+            <li><span>Location:</span> Pune, Maharashtra</li>
+            <li><span>Support:</span> Farmer &amp; Customer Help</li>
+          </ul>
+        </div>
+      </div>
+      <div class="copy">
+        <hr>
+        <p>© <span id="footerYear">2026</span> <span>ORGO</span> — Organic Farming Management Software. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="adminModalBackdrop" hidden><section class="admin-modal" role="dialog" aria-modal="true" aria-labelledby="adminModalTitle"><div class="modal-heading"><div><p class="eyebrow green">ORGO ADMINISTRATION</p><h2 id="adminModalTitle">Edit details</h2></div><button class="modal-close" id="modalClose" aria-label="Close dialog"><i class="fa-solid fa-xmark"></i></button></div><form id="adminModalForm"><div id="adminModalFields" class="modal-fields"></div><div class="modal-actions"><button type="button" class="outline-button" id="modalCancel">Cancel</button><button type="submit" class="primary-button" id="modalSave"><i class="fa-solid fa-check"></i> Save changes</button></div></form></section></div>
+  <div class="modal-backdrop" id="orderStatusBackdrop" hidden aria-hidden="true">
+    <section class="admin-modal" role="dialog" aria-modal="true" aria-labelledby="orderStatusTitle">
+      <div class="modal-heading">
+        <div><p class="eyebrow">ORDER MANAGEMENT</p><h2 id="orderStatusTitle">Update order status</h2><p id="orderStatusOrderId" class="muted">Select a new status for this order.</p></div>
+        <button type="button" class="modal-close" id="closeOrderStatus" aria-label="Close dialog"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="modal-fields">
+        <div class="field-group full"><label for="orderStatusSelect">New status</label><select id="orderStatusSelect"><option value="PLACED">Placed</option></select><small class="field-hint">Choose the next valid status, then save.</small></div>
+      </div>
+      <div class="modal-actions"><button type="button" class="outline-button" id="cancelOrderStatus">Cancel</button><button type="button" class="primary-button" id="saveOrderStatus"><i class="fa-solid fa-check"></i> Save status</button></div>
+    </section>
+  </div>
+  <div class="modal-backdrop" id="categoryModalBackdrop" hidden>
+    <section class="admin-modal" role="dialog" aria-modal="true" aria-labelledby="categoryModalTitle">
+      <div class="modal-heading">
+        <div><p class="eyebrow green">SHOP ORGANIZATION</p><h2 id="categoryModalTitle">Add product category</h2><p class="muted">Create a category for the ORGO marketplace.</p></div>
+        <button type="button" class="modal-close" id="categoryModalClose" aria-label="Close dialog"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <form id="categoryModalForm">
+        <div class="modal-fields">
+          <div class="field-group full"><label for="categoryNameInput">Category name <span aria-hidden="true">*</span></label><input id="categoryNameInput" name="categoryName" type="text" maxlength="100" placeholder="e.g. Fruits" required autocomplete="off"><small class="field-hint">Enter a clear name customers and farmers will recognize.</small></div>
+          <div class="field-group full"><label for="categoryDescriptionInput">Description <span class="muted">(optional)</span></label><textarea id="categoryDescriptionInput" name="description" maxlength="500" placeholder="Briefly describe this category"></textarea></div>
+        </div>
+        <div class="modal-actions"><button type="button" class="outline-button" id="categoryModalCancel">Cancel</button><button type="submit" class="primary-button" id="categoryModalSave"><i class="fa-solid fa-plus"></i> Add category</button></div>
+      </form>
+    </section>
+  </div>
+  <div class="modal-backdrop" id="guideModalBackdrop" hidden>
+    <section class="admin-modal" role="dialog" aria-modal="true" aria-labelledby="guideModalTitle">
+      <div class="modal-heading">
+        <div><p class="eyebrow green">KNOWLEDGE CENTRE</p><h2 id="guideModalTitle">Add farming guide</h2><p class="muted">Publish practical organic farming knowledge for the ORGO community.</p></div>
+        <button type="button" class="modal-close" id="guideModalClose" aria-label="Close dialog"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <form id="guideModalForm">
+        <div class="modal-fields">
+          <div class="field-group full"><label for="guideTitleInput">Guide title <span aria-hidden="true">*</span></label><input id="guideTitleInput" name="title" type="text" maxlength="150" placeholder="e.g. Natural Pest Management" required autocomplete="off"></div>
+          <div class="field-group full"><label for="guideCategoryInput">Category / Topic <span aria-hidden="true">*</span></label><input id="guideCategoryInput" name="category" type="text" maxlength="100" placeholder="e.g. Pest Control, Soil Health, Water Management" required autocomplete="off"></div>
+          <div class="field-group full"><label for="guideContentInput">Guide content <span aria-hidden="true">*</span></label><textarea id="guideContentInput" name="content" maxlength="5000" rows="7" placeholder="Write useful steps and advice for farmers…" required></textarea><small class="field-hint">Maximum 5,000 characters. This content will be shown on the public Farming Guide page.</small></div>
+        </div>
+        <div class="modal-actions"><button type="button" class="outline-button" id="guideModalCancel">Cancel</button><button type="submit" class="primary-button" id="guideModalSave"><i class="fa-solid fa-plus"></i> Add guide</button></div>
+      </form>
+    </section>
+  </div>
+  <div class="confirm-backdrop" id="confirmBackdrop" hidden><section class="confirm-dialog" role="alertdialog" aria-modal="true" aria-labelledby="confirmTitle"><span class="confirm-icon"><i class="fa-solid fa-triangle-exclamation"></i></span><h2 id="confirmTitle">Confirm action</h2><p id="confirmText">Are you sure you want to continue?</p><div class="modal-actions"><button class="outline-button" id="confirmCancel">Cancel</button><button class="danger-button" id="confirmAccept">Confirm</button></div></section></div>
+</body>
+</html>

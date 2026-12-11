@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="utf-8"/>
+
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+
+<meta content="Shop seeds on ORGO. Explore seed varieties, compare sample pack prices and discover seed products in the ORGO marketplace." name="description"/>
+
+<meta content="#24272c" name="theme-color"/>
+
+<title>Organic Seeds Marketplace | ORGO</title>
+
+<!-- Bootstrap -->
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+
+<!-- Font Awesome -->
+
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet"/>
+
+<!-- Seeds Page CSS -->
+
+<link href="../css/seeds.css" rel="stylesheet"/>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar navbar-expand-lg nav fixed-top" id="mainHeader">
+
+<div class="container-fluid">
+
+<a class="navbar-brand navcontent" href="/html/index.html">
+
+<img alt="ORGO Logo" id="logo" src="/Images/logo.png"/>
+
+<span>ORGO</span>
+
+</a>
+
+<button aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler" data-bs-target="#mainNavbar" data-bs-toggle="collapse" type="button">
+
+<i class="fas fa-bars"></i>
+
+</button>
+
+<div class="collapse navbar-collapse" id="mainNavbar">
+
+<ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+<li class="nav-item navli">
+
+<a class="nav-link navcontent" href="/html/index.html">Home</a>
+
+</li>
+
+<li class="nav-item navli">
+
+<a class="nav-link navcontent" href="/html/aboutus.html">About Us</a>
+
+</li>
+
+<li class="nav-item dropdown navli">
+
+<a aria-expanded="false" class="nav-link navcontent dropdown-toggle active" data-bs-toggle="dropdown" href="#" id="shopDropdown" role="button">
+
+                            Shop
+
+                        </a>
+
+<ul aria-labelledby="shopDropdown" class="dropdown-menu profile">
+
+<li>
+
+<a class="dropdown-item btn-login" href="/html/fruits.html">
+
+<i class="fa-solid fa-apple-whole me-2"></i>Fruits
+
+</a>
+
+</li>
+
+<li>
+
+<a class="dropdown-item btn-login" href="/html/vegitables.html">
+
+<i class="fa-solid fa-carrot me-2"></i>Vegetables
+
+</a>
+
+</li>
+
+<li>
+
+<a aria-current="page" class="dropdown-item btn-login active" href="/html/seeds.html">
+
+<i class="fa-solid fa-seedling me-2"></i>Seeds
+
+</a>
+
+</li>
+
+<li>
+
+<a class="dropdown-item btn-login" href="/html/aggricultural.html">
+
+<i class="fa-solid fa-tractor me-2"></i>Agricultural Products
+
+</a>
+
+</li>
+
+</ul>
+
+</li>
+
+<li class="nav-item navli">
+
+<a class="nav-link navcontent" href="/html/farming-guide.html">Farming Guide</a>
+
+</li>
+
+<li class="nav-item navli">
+
+<a class="nav-link navcontent" href="/html/contactus.html">Contact Us</a>
+
+</li>
+
+</ul>
+
+<div class="d-flex align-items-center flex-wrap gap-2 nav-right">
+
+<button class="btn btn-outline-success search_btn" id="focusSeedSearch" type="button" aria-label="Search seeds">
+
+<i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i> Search
+
+</button>
+
+<a aria-label="Shopping cart" class="nav-action-btn" href="/html/shopingcard.html">
+
+<i class="fa-solid fa-basket-shopping"></i>
+
+<span>Cart</span>
+
+<span class="nav-count" id="cartCount">0</span>
+
+</a>
+
+<a aria-label="Wishlist" class="nav-action-btn" href="/html/wishlist.html">
+
+<i class="fa-solid fa-heart"></i>
+
+<span>Wishlist</span>
+
+<span class="nav-count" id="wishlistCount">0</span>
+
+</a>
+
+<div class="dropdown">
+
+<button aria-expanded="false" class="nav-action-btn orgo-profile-toggle" data-bs-toggle="dropdown" id="profileDropdown" type="button" aria-label="Profile menu">
+
+<span>Profile</span>
+
+<i class="fa-solid fa-user" aria-hidden="true"></i>
+
+</button>
+
+<ul class="dropdown-menu dropdown-menu-end profile" id="orgo-profile-menu">
+
+                                    <li id="orgo-guest-login"><a class="dropdown-item btn-login" href="/html/customer-login.html"><i class="fas fa-sign-in-alt me-2" aria-hidden="true"></i>Login</a></li>
+
+                                    <li id="orgo-guest-customer-signup"><a class="dropdown-item btn-login" href="/html/customer-registration.html"><i class="fas fa-user-plus me-2" aria-hidden="true"></i>Customer Sign Up</a></li>
+
+                                    <li id="orgo-guest-farmer-signup"><a class="dropdown-item btn-login" href="/html/farmer-registration.html"><i class="fas fa-tractor me-2" aria-hidden="true"></i>Farmer Sign Up</a></li>
+
+                                    <li id="orgo-account-link" class="d-none"><a class="dropdown-item" id="orgo-account-anchor" href="/html/customer-profile.html"><i class="fas fa-id-card me-2" aria-hidden="true"></i>My Profile</a></li>
+
+                                    <li id="orgo-farmer-profile-link" class="d-none"><a class="dropdown-item" id="orgo-farmer-profile-anchor" href="/html/farmer-profile.html"><i class="fas fa-id-card me-2" aria-hidden="true"></i>My Profile</a></li>
+
+                                    <li id="orgo-orders-link" class="d-none"><a class="dropdown-item" id="orgo-orders-anchor" href="/html/my-orders.html"><i class="fas fa-box me-2" aria-hidden="true"></i>My Orders</a></li>
+
+                                    <li id="orgo-dashboard-link" class="d-none"><a class="dropdown-item" id="orgo-dashboard-anchor" href="#"><i class="fas fa-gauge-high me-2" aria-hidden="true"></i><span id="orgo-dashboard-label">Dashboard</span></a></li>
+
+                                    <li id="orgo-profile-divider" class="d-none"><hr class="dropdown-divider"></li>
+
+                                    <li id="orgo-logout-row" class="d-none"><button type="button" class="dropdown-item orgo-logout-item" id="orgo-logout-button"><i class="fas fa-right-from-bracket me-2" aria-hidden="true"></i>Logout</button></li>
+
+                                </ul>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</nav>
+
+<main>
+
+<!-- SEEDS HERO -->
+
+<section aria-labelledby="seedHeroTitle" class="seed-hero">
+
+<div class="seed-hero-overlay"></div>
+
+<div class="seed-hero-content container">
+
+<h1 id="seedHeroTitle">Quality Seeds for Every Growing Season</h1>
+
+<p>Explore seed varieties for gardens and farms, compare pack prices and find the right seeds for your next growing season.</p>
+
+<div class="seed-hero-actions">
+
+<a class="seed-primary-btn" href="#seedsMarketplace">Explore Seeds <i class="fa-solid fa-arrow-right"></i></a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- SEEDS MARKETPLACE -->
+
+<section class="seeds-marketplace section-wrap" id="seedsMarketplace">
+
+<div class="container">
+
+<div class="seed-marketplace-heading">
+
+<div>
+
+<span class="seed-section-label">QUALITY SEEDS FOR YOUR FARM</span>
+
+<h2>Seeds Marketplace</h2>
+
+<p>Explore seed varieties, compare pack prices and choose seeds for your growing needs.</p>
+
+</div>
+
+<div aria-live="polite" class="seed-result-summary">
+
+<i class="fa-solid fa-basket-shopping"></i>
+
+<span id="seedsResultCount">12 seed products</span>
+
+</div>
+
+</div>
+
+<!-- SEARCH AND FILTERS -->
+
+<div class="seed-filter-panel">
+
+<div class="seed-search-field">
+
+<label for="seedSearch">Search Seeds</label>
+
+<div class="seed-input-wrapper">
+
+<i class="fa-solid fa-magnifying-glass"></i>
+
+<input aria-label="Search seeds by name or farmer" autocomplete="off" id="seedSearch" placeholder="Search seed or farmer..." type="search"/>
+
+</div>
+
+</div>
+
+<div class="seed-filter-field">
+
+<label for="seedPriceFilter">Price Range</label>
+
+<select id="seedPriceFilter">
+
+<option value="">Any Price</option>
+
+<option value="50">Up to ₹50</option>
+
+<option value="100">Up to ₹100</option>
+
+<option value="150">Up to ₹150</option>
+
+<option value="250">Up to ₹250</option>
+
+<option value="500">Up to ₹500</option>
+
+</select>
+
+</div>
+
+<div class="seed-filter-field">
+
+<label for="seedFarmerFilter">Farmer</label>
+
+<select id="seedFarmerFilter">
+
+<option value="">All Farmers</option>
+
+</select>
+
+</div>
+
+<div class="seed-filter-field">
+
+<label for="seedRatingFilter">Minimum Rating</label>
+
+<select id="seedRatingFilter">
+
+<option value="">Any Rating</option>
+
+<option value="4">4 Stars & Above</option>
+
+<option value="3">3 Stars & Above</option>
+
+<option value="2">2 Stars & Above</option>
+
+</select>
+
+</div>
+
+<div class="seed-filter-field">
+
+<label for="seedOrganicFilter">Organic Status</label>
+
+<select id="seedOrganicFilter">
+
+<option value="">All Products</option>
+
+<option value="organic">Organic Only</option>
+
+<option value="non-organic">Non-Organic / Unspecified</option>
+
+</select>
+
+</div>
+
+<div class="seed-filter-actions">
+
+<button class="seed-reset-btn" id="resetSeedFilters" type="button">
+
+<i class="fa-solid fa-rotate-left"></i>
+
+                            Reset Filters
+
+                        </button>
+
+</div>
+
+</div>
+
+<!-- SORTING -->
+
+<div class="seed-sortbar">
+
+<div aria-live="polite" class="seed-active-filter-note">
+
+<i class="fa-solid fa-leaf"></i>
+
+<span>Explore available seed products</span>
+
+</div>
+
+<div class="seed-sort-field">
+
+<label for="seedSort">Sort By</label>
+
+<select id="seedSort">
+
+<option value="featured">Featured</option>
+
+<option value="price-low">Price: Low to High</option>
+
+<option value="price-high">Price: High to Low</option>
+
+<option value="name">Name: A to Z</option>
+
+<option value="rating">Highest Rated</option>
+
+</select>
+
+</div>
+
+</div>
+
+<!-- PRODUCT GRID CONTINUES IN PART 2 -->
+
+<div class="seeds-grid" id="seedsGrid" aria-live="polite"></div>
+
+<!-- ================= PRODUCT GRID CLOSE ================= -->
+
+</div>
+
+<!-- ================= EMPTY STATE ================= -->
+
+<div class="seeds-empty-state" hidden="" id="seedsEmptyState">
+
+<div class="seed-empty-icon">
+
+<i class="fa-solid fa-magnifying-glass"></i>
+
+</div>
+
+<h3>No Seeds Found</h3>
+
+<p>
+
+					                        We couldn't find any seeds matching your search
+
+					                        or selected filters.
+
+					                    </p>
+
+<button class="seed-primary-btn" id="emptyResetFilters" type="button">Explore Seeds <i class="fa-solid fa-arrow-right"></i></button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= SUPPORT FARMERS ================= -->
+
+<!-- Slogan Section -->
+
+<div class="slogo">
+
+<div class="slogan">
+
+<div class="content">
+
+<div class="heading2">
+
+<div class="support-farmers-icon">
+
+<i class="fa-solid fa-people-group"></i>
+
+</div>
+
+<span class="seed-section-label">QUALITY SEEDS FOR YOUR FARM</span>
+
+<h1>Support Local Farmers</h1>
+
+<p>
+
+							                    Explore farm produce, learn about participating
+
+							                    farmers and support a more connected farming
+
+							                    community through ORGO.
+
+							                </p>
+
+<a class="btn btn-outline-white search_btn" href="/html/aboutus.html">
+
+							                    Discover ORGO
+
+							                    <i class="fa-solid fa-arrow-right"></i>
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="orgo-footer">
+
+<div class="ft">
+
+<div class="fter">
+
+<!-- Brand and Description -->
+
+<div class="s9">
+
+<div class="logofooter">
+
+<img alt="ORGO Logo" class="footer-logo-img" src="/Images/logo.png"/>
+
+<span>ORGO</span>
+
+</div>
+
+<p>
+
+						                    Organic Farming Management Software connecting
+
+						                    farmers, customers and administrators through
+
+						                    one integrated platform.
+
+						                </p>
+
+<div class="footer-tagline">
+
+						                    Rooted in Nature, Nourishing Lives.
+
+						                </div>
+
+<div class="social-icons">
+
+<a aria-label="Facebook" href="#">
+
+<i class="fab fa-facebook-f"></i>
+
+</a>
+
+<a aria-label="Instagram" href="#">
+
+<i class="fab fa-instagram"></i>
+
+</a>
+
+<a aria-label="Twitter" href="#">
+
+<i class="fab fa-twitter"></i>
+
+</a>
+
+<a aria-label="YouTube" href="#">
+
+<i class="fab fa-youtube"></i>
+
+</a>
+
+</div>
+
+</div>
+
+<!-- Best Category -->
+
+<div class="best-category">
+
+<h2>Best Category</h2>
+
+<ul>
+
+<li>Organic Seeds</li>
+
+<li>Seed Varieties</li>
+
+<li>Garden Seeds</li>
+
+<li>Agricultural Products</li>
+
+</ul>
+
+</div>
+
+<!-- Important Links -->
+
+<div class="imp-links">
+
+<h2>Important Links</h2>
+
+<ul>
+
+<li><a href="index.html#intro">Home</a></li>
+
+<li><a href="index.html#about">About Us</a></li>
+
+<li><a href="index.html#products">Our Products</a></li>
+
+<li><a href="index.html#farming-guide">Farming Guide</a></li>
+
+<li><a href="index.html#contact">Contact Us</a></li>
+
+</ul>
+
+</div>
+
+<!-- Contact Us -->
+
+<div class="contact-us">
+
+<h2>Contact Us</h2>
+
+<ul>
+
+<li>
+
+<span>Platform:</span>
+
+						                        ORGO Organic Farming
+
+						                    </li>
+
+<li>
+
+<span>Email:</span>
+
+						                        orgo@gmail.com
+
+						                    </li>
+
+<li>
+
+<span>Location:</span>
+
+						                        Pune, Maharashtra
+
+						                    </li>
+
+<li>
+
+<span>Support:</span>
+
+						                        Farmer & Customer Help
+
+						                    </li>
+
+</ul>
+
+</div>
+
+</div>
+
+<!-- Copyright -->
+
+<div class="copy">
+
+<hr/>
+
+<p>
+
+						                © 2026 <span>ORGO</span> —
+
+						                Organic Farming Management Software.
+
+						                All rights reserved.
+
+						            </p>
+
+</div>
+
+</div>
+
+</footer>
+
+<!-- ================= BOOTSTRAP JS ================= -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- ================= SEEDS PAGE JS ================= -->
+
+<script src="/js/orgo-wishlist-bridge.js"></script>
+<script src="/js/orgo-cart-bridge.js"></script>
+<script src="/js/seeds.js"></script>
+
+<script src="/js/commonnavbar.js"></script>
+
+</main><script src="/js/orgo-category-cart-popup.js"></script>
+</body>
+
+</html>

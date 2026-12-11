@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#24262b">
+
+    <meta name="description" content="Sign in to your ORGO farmer account to manage your farm, crops, products and orders.">
+
+    <title>Farmer Login | ORGO</title>
+
+
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="/css/farmer-login.css">
+
+</head>
+
+<body class="farmer-login-page">
+
+
+
+    <!-- ORGO project-matched header; kept in this file so it always appears -->
+
+
+
+    <header class="orgo-header">
+
+
+
+        <nav class="navbar navbar-expand-xl orgo-navbar" aria-label="Main navigation">
+
+
+
+            <div class="container-fluid orgo-nav-container">
+
+
+
+                <a class="navbar-brand orgo-brand" href="/html/index.html" aria-label="ORGO Home">
+
+
+
+                    <img src="/Images/logo.png" alt="" class="orgo-brand-logo" onerror="this.style.display='none'">
+
+
+
+                    <span>ORGO</span>
+
+
+
+                </a>
+
+
+
+
+
+
+
+                <button class="navbar-toggler orgo-toggler" type="button" data-bs-toggle="collapse"
+
+
+
+                        data-bs-target="#orgoRegistrationNav" aria-controls="orgoRegistrationNav"
+
+
+
+                        aria-expanded="false" aria-label="Toggle navigation">
+
+
+
+                    <span class="navbar-toggler-icon"></span>
+
+
+
+                </button>
+
+
+
+
+
+
+
+                <div class="collapse navbar-collapse" id="orgoRegistrationNav">
+
+
+
+                    <ul class="navbar-nav orgo-main-links me-auto">
+
+
+
+                        <li class="nav-item"><a class="nav-link" href="/html/index.html">Home</a></li>
+
+
+
+                        <li class="nav-item"><a class="nav-link" href="/html/aboutus.html">About Us</a></li>
+
+
+
+                        <li class="nav-item dropdown orgo-shop-dropdown">
+
+                            <a class="nav-link dropdown-toggle" href="#" id="registrationShopDropdown"
+
+                               role="button" data-bs-toggle="dropdown" aria-expanded="false">
+
+                                Shop
+
+                            </a>
+
+                            <ul class="dropdown-menu orgo-shop-menu" aria-labelledby="registrationShopDropdown">
+
+                                <li><a class="dropdown-item" href="/html/fruits.html">Fruits</a></li>
+
+                                <li><a class="dropdown-item" href="/html/vegitables.html">Vegetables</a></li>
+
+                                <li><a class="dropdown-item" href="/html/seeds.html">Seeds</a></li>
+
+                                <li><a class="dropdown-item" href="/html/aggricultural.html">Agricultural Products</a></li>
+
+                            </ul>
+
+                        </li>
+
+
+
+                        <li class="nav-item"><a class="nav-link" href="/html/farming-guide.html">Farming Guide</a></li>
+
+
+
+                        <li class="nav-item"><a class="nav-link" href="/html/contact.html">Contact Us</a></li>
+
+
+
+                    </ul>
+
+
+
+
+
+
+
+                    <div class="orgo-nav-actions">
+
+
+
+                        <a class="nav-action" href="/html/cart.html">
+
+
+
+                            <i class="fa-solid fa-basket-shopping"></i><span>Cart</span><b class="nav-count" id="headerCartCount">0</b>
+
+
+
+                        </a>
+
+
+
+                        <a class="nav-action" href="/html/wishlist.html">
+
+
+
+                            <i class="fa-solid fa-heart"></i><span>Wishlist</span><b class="nav-count" id="headerWishlistCount">0</b>
+
+
+
+                        </a>
+
+
+
+                        <div class="dropdown">
+
+
+
+                            <button class="nav-action profile-action dropdown-toggle" type="button"
+
+
+
+                                    data-bs-toggle="dropdown" aria-expanded="false">
+
+
+
+                                <i class="fa-solid fa-user"></i><span>Profile</span>
+
+
+
+                            </button>
+
+
+
+                            <ul class="dropdown-menu dropdown-menu-end orgo-profile-menu">
+
+
+
+                                <li><a class="dropdown-item active" href="/html/farmer-login.html"><i class="fa-solid fa-right-to-bracket"></i> Login</a></li>
+
+
+
+                                <li><a class="dropdown-item" href="/html/farmer-registration.html"><i class="fa-solid fa-user-plus"></i> Farmer Registration</a></li>
+
+
+
+                                <li><a class="dropdown-item" href="/html/farmer-registration.html"><i class="fa-solid fa-tractor"></i> Farmer Registration</a></li>
+
+
+
+                            </ul>
+
+
+
+                        </div>
+
+
+
+                        <button class="orgo-search-button" id="headerSearchButton" type="button" aria-label="Search products">
+
+
+
+                            <i class="fa-solid fa-magnifying-glass"></i><span>Search</span>
+
+
+
+                        </button>
+
+
+
+                    </div>
+
+
+
+                </div>
+
+
+
+            </div>
+
+
+
+        </nav>
+
+
+
+    </header>
+
+
+
+<main class="registration-main login-main">
+
+    <section class="registration-layout login-layout" aria-labelledby="loginTitle">
+
+<section class="registration-card login-card">
+
+            <div class="registration-heading">
+
+                <span class="heading-icon login-heading-icon"><i class="fa-solid fa-user"></i></span>
+
+                <div>
+
+                    <p class="heading-eyebrow">WELCOME BACK</p>
+
+                    <h2 id="loginTitle">Farmer <span>Login</span></h2>
+
+                    <p>Enter your registered farmer account details to sign in to ORGO.</p>
+
+                </div>
+
+            </div>
+
+
+
+            <div id="farmerLoginMessage" class="registration-message" role="status" aria-live="polite" hidden></div>
+
+
+
+            <form id="farmerLoginForm" novalidate>
+
+                <div class="login-fields">
+
+                    <div class="form-field">
+
+                        <label for="farmerLoginEmail">Email Address <span>*</span></label>
+
+                        <div class="input-wrap">
+
+                            <i class="fa-regular fa-envelope"></i>
+
+                            <input type="email" id="farmerLoginEmail" name="email"
+
+                                   placeholder="Enter your registered email"
+
+                                   autocomplete="username" maxlength="150" required>
+
+                        </div>
+
+                        <small class="field-error" id="farmerLoginEmailError"></small>
+
+                    </div>
+
+
+
+                    <div class="form-field">
+
+                        <label for="farmerLoginPassword">Password <span>*</span></label>
+
+                        <div class="input-wrap">
+
+                            <i class="fa-solid fa-lock"></i>
+
+                            <input type="password" id="farmerLoginPassword" name="password"
+
+                                   placeholder="Enter your password"
+
+                                   autocomplete="current-password" maxlength="72" required>
+
+                            <button type="button" class="password-toggle" data-password-target="farmerLoginPassword"
+
+                                    aria-label="Show password" aria-pressed="false">
+
+                                <i class="fa-regular fa-eye"></i>
+
+                            </button>
+
+                        </div>
+
+                        <small class="field-error" id="farmerLoginPasswordError"></small>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="login-options">
+
+                    <label class="remember-row" for="rememberMe">
+
+                        <input type="checkbox" id="rememberMe" name="rememberMe">
+
+                        <span>Remember me</span>
+
+                    </label>
+
+                    <a href="#forgotPassword" id="forgotPasswordLink" class="forgot-link">Forgot password?</a>
+
+                </div>
+
+
+
+                <button type="submit" id="loginButton" class="register-button login-submit">
+
+                    <span>Login to ORGO</span>
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </button>
+
+
+
+                <div class="login-row login-register-row">
+
+                    <span>New to ORGO?</span>
+
+                    <a class="login-link" href="/html/farmer-registration.html">
+
+                        <i class="fa-solid fa-user-plus"></i> Create Account
+
+                    </a>
+
+                </div>
+
+
+
+                <p class="farmer-row login-farmer-row">
+
+                    <i class="fa-solid fa-seedling"></i> Are you a customer?
+
+                    <a href="/html/customer-login.html">Customer Login</a>
+
+                </p>
+
+            </form>
+
+        </section>
+
+    </section>
+
+</main>
+
+
+
+
+
+<section class="slogo login-slogo" aria-labelledby="loginSlogan">
+
+    <div class="slogan">
+
+        <div class="content">
+
+            <div class="heading2">
+
+                <h1 id="loginSlogan">GROWING A HEALTHIER FARMING FUTURE TOGETHER</h1>
+
+                <p>
+
+                    Welcome back to ORGO. Discover fresh organic produce, support local farmers,
+
+                    and make healthier choices every day.
+
+                </p>
+
+                <a href="/html/farming-guide.html" class="btn btn-outline-white search_btn">
+
+                    Explore Farming Guide
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- Footer Section -->
+
+
+
+    <footer class="orgo-footer">
+
+
+
+        <div class="ft">
+
+
+
+            <div class="fter">
+
+
+
+
+
+
+
+                <!-- Brand and Description -->
+
+
+
+                <div class="s9">
+
+
+
+                    <div class="logofooter">
+
+
+
+                        <img src="/Images/logo.png"
+
+
+
+                             alt="ORGO Logo"
+
+
+
+                             class="footer-logo-img">
+
+
+
+                        <span>ORGO</span>
+
+
+
+                    </div>
+
+
+
+
+
+
+
+                    <p>
+
+
+
+                        Organic Farming Management Software connecting
+
+
+
+                        farmers, customers and administrators through
+
+
+
+                        one integrated platform.
+
+
+
+                    </p>
+
+
+
+
+
+
+
+                    <div class="footer-tagline">
+
+
+
+                        Rooted in Nature, Nourishing Lives.
+
+
+
+                    </div>
+
+
+
+
+
+
+
+                    <div class="social-icons">
+
+
+
+                        <a href="#" aria-label="Facebook">
+
+
+
+                            <i class="fab fa-facebook-f"></i>
+
+
+
+                        </a>
+
+
+
+                        <a href="#" aria-label="Instagram">
+
+
+
+                            <i class="fab fa-instagram"></i>
+
+
+
+                        </a>
+
+
+
+                        <a href="#" aria-label="Twitter">
+
+
+
+                            <i class="fab fa-twitter"></i>
+
+
+
+                        </a>
+
+
+
+                        <a href="#" aria-label="YouTube">
+
+
+
+                            <i class="fab fa-youtube"></i>
+
+
+
+                        </a>
+
+
+
+                    </div>
+
+
+
+                </div>
+
+
+
+
+
+
+
+                <!-- Best Category -->
+
+
+
+                <div class="best-category">
+
+
+
+                    <h2>Best Category</h2>
+
+
+
+                    <ul>
+
+
+
+                        <li>Fresh Fruits</li>
+
+
+
+                        <li>Vegetables</li>
+
+
+
+                        <li>Seeds</li>
+
+
+
+                        <li>Agricultural Products</li>
+
+
+
+                    </ul>
+
+
+
+                </div>
+
+
+
+
+
+
+
+                <!-- Important Links -->
+
+
+
+                <div class="imp-links">
+
+
+
+                    <h2>Important Links</h2>
+
+
+
+                    <ul>
+
+
+
+                        <li><a href="index.html#intro">Home</a></li>
+
+
+
+                        <li><a href="index.html#about">About Us</a></li>
+
+
+
+                        <li><a href="index.html#products">Our Products</a></li>
+
+
+
+                        <li><a href="index.html#farming-guide">Farming Guide</a></li>
+
+
+
+                        <li><a href="index.html#contact">Contact Us</a></li>
+
+
+
+                    </ul>
+
+
+
+                </div>
+
+
+
+
+
+
+
+                <!-- Contact Us -->
+
+
+
+                <div class="contact-us">
+
+
+
+                    <h2>Contact Us</h2>
+
+
+
+                    <ul>
+
+
+
+                        <li>
+
+
+
+                            <span>Platform:</span>
+
+
+
+                            ORGO Organic Farming
+
+
+
+                        </li>
+
+
+
+                        <li>
+
+
+
+                            <span>Email:</span>
+
+
+
+                            orgo@gmail.com
+
+
+
+                        </li>
+
+
+
+                        <li>
+
+
+
+                            <span>Location:</span>
+
+
+
+                            Pune, Maharashtra
+
+
+
+                        </li>
+
+
+
+                        <li>
+
+
+
+                            <span>Support:</span>
+
+
+
+                            Farmer & Customer Help
+
+
+
+                        </li>
+
+
+
+                    </ul>
+
+
+
+                </div>
+
+
+
+
+
+
+
+            </div>
+
+
+
+
+
+
+
+            <!-- Copyright -->
+
+
+
+            <div class="copy">
+
+
+
+                <hr>
+
+
+
+                <p>
+
+
+
+                    © 2026 <span>ORGO</span> —
+
+
+
+                    Organic Farming Management Software.
+
+
+
+                    All rights reserved.
+
+
+
+                </p>
+
+
+
+            </div>
+
+
+
+        </div>
+
+
+
+    </footer>
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="/js/farmer-login.js"></script>
+
+</body>
+
+</html>
